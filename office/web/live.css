@@ -1,0 +1,26 @@
+.mode.real,.tag.working{background:#e1f3ea;color:#1e6b4f;border-color:#cae4d5}
+.mode.real:before{background:#248361}
+.tag.stale,.tag.waiting{background:#fceccc;color:#895919}
+#follow{width:auto;max-width:100%;padding:10px 14px}
+.liveSplit{align-items:start}
+#floor{height:clamp(470px,40vw,600px);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;position:relative;overflow:hidden;background:linear-gradient(#9e734117 1px,transparent 1px),linear-gradient(90deg,#9e734117 1px,transparent 1px),conic-gradient(#f5e4ca 25%,#faedd9 0 50%,#f5e4ca 0 75%,#faedd9 0);background-size:36px 36px,36px 36px,72px 72px;box-shadow:inset 0 0 0 7px #dfc49e,inset 0 0 45px #af85442e}
+.station{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:22px;isolation:isolate;position:relative}
+.station:after{content:'';position:absolute;inset:7% 5% 9%;border-radius:26px;z-index:-1;transition:background .4s}
+.station.lit:after{background:#fffcee99;box-shadow:0 0 20px #fffae6b0}
+.station b{font-size:12px;background:#fffaf0;border-radius:6px;color:#624e32;box-shadow:0 2px 0 #b8967050;padding:3px 10px}
+.station.lit b{color:white;background:#22634e}
+.station svg{width:75%;max-width:170px;max-height:45%}
+.walker{position:absolute;display:grid;justify-items:center;transform:translate(-50%,-50%);transition:top 1s ease-in-out,left 1s ease-in-out;z-index:1}
+.walker svg{width:clamp(55px,4.7vw,75px);overflow:visible;filter:drop-shadow(0 3px 2px #764d2e26)}
+.walker b{background:#193e32;color:white;font-size:11px;border:2px solid #fff9ed;border-radius:20px;padding:2px 10px;white-space:nowrap}
+.walker .body,.stride{transform-origin:center;transform-box:fill-box}
+.busy .body{animation:work 1.35s ease-in-out infinite}
+.walking .body{animation:work .22s ease-in-out infinite}
+.walking .stride{animation:step .18s ease-in-out alternate infinite}
+@keyframes work{50%{transform:translateY(-3px) rotate(3deg)}}
+@keyframes step{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.castline+.castline{margin-top:12px}
+#signals .row{padding:12px 18px;gap:6px}
+#signals time{font-size:11px}
+@media(max-width:600px){.station b{font-size:11px;padding:2px 5px}.walker b{font-size:9px;padding:2px 4px}.walker svg{width:45px}.station svg{width:87%}#floor{height:430px}.station{gap:17px}.station:after{inset:6% 2%}}
+@media(prefers-reduced-motion:reduce){.walker,.walker *{animation:none!important;transition:none!important}}

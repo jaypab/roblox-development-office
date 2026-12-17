@@ -1,0 +1,27 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {identify,consume,snapshot}=require('./observer.cjs');
+const cwd=require('node:path').resolve(__dirname,'..');
+const root=identify({id:'root',cwd});
+const child=identify({id:'child',cwd,source:{subagent:{thread_spawn:{parent_thread_id:'root',agent_role:'worker'}}}});
+assert.equal(root.id,child.parent);
+assert.equal(child.role,'worker');
+assert(!identify({id:'guardian',cwd,source:{subagent:{other:'guardian'}}}));
+assert(!identify({id:'other',cwd:'C:\\Other'}));
+const now=Date.now();
+function accept(a,type,payload){consume(a,{timestamp:new Date(now).toISOString(),type,payload})}
+accept(root,'event_msg',{type:'task_started'});
+accept(child,'event_msg',{type:'task_started'});
+accept(child,'response_item',{type:'function_call',name:'apply_patch',arguments:'PRIVATE PATCH'});
+assert.equal(child.station,'build');
+accept(root,'response_item',{type:'custom_tool_call',name:'exec',input:"await tools.web__run({query:'PRIVATE QUERY'})"});
+assert.equal(root.station,'library');
+accept(root,'response_item',{type:'message',content:'PRIVATE MESSAGE'});
+accept(root,'response_item',{type:'function_call_output',output:'PRIVATE OUTPUT'});
+assert.equal(snapshot([root,child],now).length,2);
+assert(snapshot([root,child],now+181000).every(a=>a.state==='stale'));
+accept(child,'event_msg',{type:'task_complete'});
+assert.equal(child.state,'idle');assert.equal(root.state,'working');
+assert(!JSON.stringify(snapshot([root,child])).includes('PRIVATE'));
+assert(!JSON.stringify(snapshot([root,child])).includes(cwd));
+console.log('PASS: scoped parent/child identity, stations, idle, stale, excluded internal sessions and redaction');

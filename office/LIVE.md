@@ -1,0 +1,11 @@
+# Live Office
+
+Double-click **Open Kitchen Office.vbs**. Keep the local service running and use Live Office in the browser. If an older copy of the service is still running, stop it from the sidebar and reopen it. No Codex restart, hooks, new keys or paid service required. Choose **Follow latest activity** or pin a thread by its short local ID. Other pages still use the simulation database.
+
+The read-only worker watches local Codex session JSONL files under CODEX_HOME or the current user's .codex/sessions. It checks recent session headers and selects this repository and Windows folders under C:\roblox stuff\AI BRAIN\ROBLOX or C:\roblox stuff\game. Folder labels are based on session working directory, not guesses from messages. The tracker has no way to infer which game an instruction in a general workspace refers to. Internal guardian reviews are excluded.
+
+The worker parses local records in memory. Tool names and a short prefix of tool input can be inspected for classification. No conversation, command text, source code, raw identifier, full filesystem path or tool output goes to the dashboard or its database. Only hashed IDs, known role categories, workspace labels, states, station labels and times go to the authenticated browser. Stop local service to stop observation. Local history stays in Codex. There is no writeback, provider API, prompt injection or polling of a model.
+
+The view covers threads with signals during the last 24 hours, up to 16 recent activity labels per thread. Initial reads use at most the last 8 MiB after the session header. Large records above 2 MiB are skipped. The worker checks local changes about once a second and reconciles periodically. Session records may arrive late. A silent active thread moves to the briefing station after 30 seconds, then shows a stale signal after 3 minutes. Turn ended means the thread is idle, not a verified deliverable.
+
+Only child threads that Codex persists with subagent.thread_spawn metadata and an observable lifecycle can appear independently. Their parent must be observable to show the family together. Cloud-only, temporary, unrecorded or out-of-scope sessions may be invisible. The local format is version-dependent. Tests use synthetic child metadata. No real subagent is created just to animate the floor.
