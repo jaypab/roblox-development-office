@@ -1,0 +1,63 @@
+[
+  {
+    "name": "overview",
+    "mime": "image/jpeg",
+    "scope": "Existing edit-time overview camera; no animation timing test",
+    "preserved": "Raw Sources/Screenshots and Videos/Blade Strikers/2026-10-30 - Elemental pack inspection/overview.jpg",
+    "sha256": "39370c16e59463e9e1609ac415d50480cb69dccbf3940a69e32fec89b268e2bf"
+  },
+  {
+    "name": "water-m1",
+    "mime": "image/jpeg",
+    "path": "Workspace.VFX-STRXPE.WaterBreathing.M1s.M1-1",
+    "camera": [
+      -32.6115837097168,
+      20.286595106124878,
+      -403.8473205566406
+    ],
+    "look": [
+      -50.6115837097168,
+      5.286595106124878,
+      -425.8473205566406
+    ],
+    "scope": "Static edit-time continuous showroom appearance; not authored burst playback",
+    "preserved": "Raw Sources/Screenshots and Videos/Blade Strikers/2026-10-30 - Elemental pack inspection/water-m1.jpg",
+    "sha256": "f919797bd16227b955c2d86cca52bcd33db84db675d29d1401c9bce15169b6ef"
+  },
+  {
+    "name": "flame-m1",
+    "mime": "image/jpeg",
+    "path": "Workspace.VFX-STRXPE.FlameBreathing.M1s.M1-1",
+    "camera": [
+      195.8361358642578,
+      20.286595106124878,
+      -403.8473205566406
+    ],
+    "look": [
+      177.8361358642578,
+      5.286595106124878,
+      -425.8473205566406
+    ],
+    "scope": "Static edit-time continuous showroom appearance; not authored burst playback",
+    "preserved": "Raw Sources/Screenshots and Videos/Blade Strikers/2026-10-30 - Elemental pack inspection/flame-m1.jpg",
+    "sha256": "54eb6c8312b7bc588b5af9e52d619bbee782bb798aa2cfe008b1dbf022e29a39"
+  },
+  {
+    "name": "thunder-m1",
+    "mime": "image/jpeg",
+    "path": "Workspace.VFX-STRXPE.ThunderBreathing.M1s.M1-1",
+    "camera": [
+      85.87200164794922,
+      20.285966873168945,
+      -851.73974609375
+    ],
+    "look": [
+      67.87200164794922,
+      5.285966873168945,
+      -873.73974609375
+    ],
+    "scope": "Static edit-time continuous showroom appearance; not authored burst playback",
+    "preserved": "Raw Sources/Screenshots and Videos/Blade Strikers/2026-10-30 - Elemental pack inspection/thunder-m1.jpg",
+    "sha256": "2e1b1b9f0e464f24489e065f71ad6a1e9b65fdc432c477eb1e9d711587487caf"
+  }
+]

@@ -1,0 +1,1 @@
+{"passed":true,"checks":[{"name":"Failed extraction preserves active run","passed":true},{"name":"Failed extraction rolls back banked eggs","passed":true},{"name":"Death cancels pending extraction","passed":true},{"name":"Death during extraction retains shards","passed":true}]}

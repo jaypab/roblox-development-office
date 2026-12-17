@@ -1,0 +1,28 @@
+{
+  "deviceLandscape": "Samsung Galaxy A06",
+  "devicePortrait": "iPhone 17 Pro",
+  "orientationSetting": "Sensor",
+  "screenInsets": "DeviceSafeInsets",
+  "checks": {
+    "inventoryOpenedByEmulatedTouch": true,
+    "petSelectedByEmulatedTouch": true,
+    "inventoryClosedByEmulatedTouch": true,
+    "hatchConfirmationClosedByEmulatedTouch": true,
+    "fallbackJoystickMovementStuds": 37.485992431640625,
+    "duplicateDefaultStickHidden": true,
+    "jumpButtonRetained": true,
+    "portraitHatchConfirmationHeight": 51.20000076293945
+  },
+  "changes": [
+    "Shared button minimum 64 logical pixels (44.8px at minimum UI scale 0.7)",
+    "Larger inventory actions and close button",
+    "Adopt PlayerModule if it appears after startup",
+    "Hide default thumbsticks while custom movement fallback is active"
+  ],
+  "limitations": [
+    "Emulated touch, not physical mobile hardware",
+    "Late PlayerModule adoption not observed naturally in this session",
+    "MCP coordinates required device viewport offset correction"
+  ],
+  "endState": "Play stopped; landscape/default viewport; FitToWindow restored"
+}

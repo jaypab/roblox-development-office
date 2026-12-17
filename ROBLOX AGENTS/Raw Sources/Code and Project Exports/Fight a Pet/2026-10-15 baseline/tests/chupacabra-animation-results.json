@@ -1,0 +1,15 @@
+{
+  "WalkId": "rbxassetid://101839855521067",
+  "WalkLength": 0.800000011920929,
+  "Playing": true,
+  "TimeBefore": 0.21666646003723145,
+  "TimeAfter": 0.6208330988883972,
+  "ClientBoneMotionObserved": true,
+  "OriginalIdleLength": 0,
+  "ProceduralIdleTest": "passed in published fight a pet Studio session",
+  "PlaceId": 138632412329123,
+  "IdleHeadChangeDegrees": 1.3940930494617891,
+  "WalkTransition": "passed: Walk active during movement; stopped afterward",
+  "IdleReturned": true,
+  "ReturnedIdleHeadChangeDegrees": 0.5692390111254111
+}

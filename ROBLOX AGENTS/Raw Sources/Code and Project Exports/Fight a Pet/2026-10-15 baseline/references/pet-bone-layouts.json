@@ -1,0 +1,2171 @@
+{
+  "Bunny": [
+    {
+      "parent": "A_45",
+      "name": "joint1",
+      "pos": [
+        0,
+        -1.1,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.76,
+        -1.5,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.76,
+        -2.09,
+        0.54
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.76,
+        -2.69,
+        0.7
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.76,
+        -2.93,
+        0.55
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.76,
+        -2.93,
+        0.24
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        -1.12,
+        -0.11
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        -0.96,
+        -0.93
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        0.76,
+        -1.5,
+        -0.9
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.76,
+        -2.18,
+        -1.01
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.76,
+        -2.7,
+        -0.89
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.76,
+        -2.88,
+        -1.09
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        -0.75,
+        -1.77
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -0.76,
+        -1.5,
+        -0.9
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -0.76,
+        -2.18,
+        -1.01
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -0.76,
+        -2.7,
+        -0.89
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -0.76,
+        -2.88,
+        -1.09
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.76,
+        -1.5,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.76,
+        -2.09,
+        0.54
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.76,
+        -2.69,
+        0.7
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.76,
+        -2.93,
+        0.55
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.76,
+        -2.93,
+        0.24
+      ]
+    }
+  ],
+  "Chupacabra": [
+    {
+      "parent": "Chupacabra",
+      "name": "joint1",
+      "pos": [
+        0,
+        0.2,
+        2.3
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        1.28,
+        -0.47,
+        2.3
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        1.28,
+        -1.47,
+        2.2
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        1.28,
+        -2.48,
+        2.46
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        1.28,
+        -2.89,
+        2.21
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        1.28,
+        -2.89,
+        1.7
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        0.16,
+        1.11
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        0.44,
+        -0.27
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        1.28,
+        -0.46,
+        -0.22
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        1.28,
+        -1.61,
+        -0.41
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        1.28,
+        -2.49,
+        -0.2
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        1.28,
+        -2.79,
+        -0.54
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        1.28,
+        -2.79,
+        -1.06
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        0.79,
+        -1.69
+      ]
+    },
+    {
+      "parent": "joint9",
+      "name": "joint10",
+      "pos": [
+        0,
+        0.91,
+        -3.08
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -1.28,
+        -0.46,
+        -0.22
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -1.28,
+        -1.61,
+        -0.41
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -1.28,
+        -2.49,
+        -0.2
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -1.28,
+        -2.79,
+        -0.54
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        -1.28,
+        -2.79,
+        -1.06
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -1.28,
+        -0.47,
+        2.3
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -1.28,
+        -1.47,
+        2.2
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -1.28,
+        -2.48,
+        2.46
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -1.28,
+        -2.89,
+        2.21
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -1.28,
+        -2.89,
+        1.7
+      ]
+    }
+  ],
+  "T-Rex": [
+    {
+      "parent": "A_21",
+      "name": "root",
+      "pos": [
+        0,
+        0.37,
+        0.03
+      ]
+    },
+    {
+      "parent": "root",
+      "name": "R_Leg",
+      "pos": [
+        0.72,
+        0.05,
+        0.03
+      ]
+    },
+    {
+      "parent": "R_Leg",
+      "name": "R_Knee",
+      "pos": [
+        0.8,
+        -0.61,
+        -0.03
+      ]
+    },
+    {
+      "parent": "R_Knee",
+      "name": "R_Hock",
+      "pos": [
+        0.79,
+        -0.78,
+        0.33
+      ]
+    },
+    {
+      "parent": "R_Hock",
+      "name": "R_Feet",
+      "pos": [
+        0.81,
+        -1.35,
+        0.26
+      ]
+    },
+    {
+      "parent": "R_Feet",
+      "name": "R_Toe",
+      "pos": [
+        0.87,
+        -1.5,
+        -0.28
+      ]
+    },
+    {
+      "parent": "root",
+      "name": "L_Leg",
+      "pos": [
+        -0.72,
+        0.05,
+        0.03
+      ]
+    },
+    {
+      "parent": "L_Leg",
+      "name": "L_Knee",
+      "pos": [
+        -0.78,
+        -0.61,
+        -0.03
+      ]
+    },
+    {
+      "parent": "L_Knee",
+      "name": "L_Hock",
+      "pos": [
+        -0.79,
+        -0.78,
+        0.33
+      ]
+    },
+    {
+      "parent": "L_Hock",
+      "name": "L_Feet",
+      "pos": [
+        -0.81,
+        -1.35,
+        0.26
+      ]
+    },
+    {
+      "parent": "L_Feet",
+      "name": "L_Toe",
+      "pos": [
+        -0.87,
+        -1.5,
+        -0.28
+      ]
+    },
+    {
+      "parent": "root",
+      "name": "Spine_1",
+      "pos": [
+        0,
+        0.41,
+        -0.59
+      ]
+    },
+    {
+      "parent": "Spine_1",
+      "name": "R_Shoulder",
+      "pos": [
+        0.67,
+        0.21,
+        -1.12
+      ]
+    },
+    {
+      "parent": "R_Shoulder",
+      "name": "R_Elbow",
+      "pos": [
+        0.67,
+        -0.16,
+        -0.97
+      ]
+    },
+    {
+      "parent": "R_Elbow",
+      "name": "R_Hand",
+      "pos": [
+        0.67,
+        -0.35,
+        -1.4
+      ]
+    },
+    {
+      "parent": "Spine_1",
+      "name": "L_Shoulder",
+      "pos": [
+        -0.67,
+        0.21,
+        -1.12
+      ]
+    },
+    {
+      "parent": "L_Shoulder",
+      "name": "L_Elbow",
+      "pos": [
+        -0.67,
+        -0.16,
+        -0.97
+      ]
+    },
+    {
+      "parent": "L_Elbow",
+      "name": "L_Hand",
+      "pos": [
+        -0.67,
+        -0.35,
+        -1.4
+      ]
+    },
+    {
+      "parent": "Spine_1",
+      "name": "Spine_2",
+      "pos": [
+        0,
+        0.67,
+        -1.17
+      ]
+    },
+    {
+      "parent": "Spine_2",
+      "name": "Neck",
+      "pos": [
+        0,
+        1.06,
+        -1.61
+      ]
+    },
+    {
+      "parent": "Neck",
+      "name": "Jaw_1",
+      "pos": [
+        0,
+        0.76,
+        -1.8
+      ]
+    },
+    {
+      "parent": "Neck",
+      "name": "Head_Nub",
+      "pos": [
+        0,
+        1.46,
+        -2.67
+      ]
+    },
+    {
+      "parent": "root",
+      "name": "Tail_1",
+      "pos": [
+        0,
+        0.31,
+        0.63
+      ]
+    },
+    {
+      "parent": "Tail_1",
+      "name": "Tail_2",
+      "pos": [
+        0,
+        0.37,
+        1.5
+      ]
+    },
+    {
+      "parent": "Tail_2",
+      "name": "Tail_3",
+      "pos": [
+        0,
+        0.64,
+        2.09
+      ]
+    },
+    {
+      "parent": "Tail_3",
+      "name": "Tail_4",
+      "pos": [
+        0,
+        0.67,
+        2.61
+      ]
+    }
+  ],
+  "Cat": [
+    {
+      "parent": "A_46",
+      "name": "joint1",
+      "pos": [
+        0,
+        -0.14,
+        0.66
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        -0.16,
+        -0.14
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        0.03,
+        -1.06
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -0.86,
+        -0.58,
+        -1.03
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -0.86,
+        -1.35,
+        -1.16
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -0.86,
+        -1.94,
+        -1.01
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -0.86,
+        -2.14,
+        -1.25
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        -0.86,
+        -2.14,
+        -1.59
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        0.26,
+        -2.01
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        0.86,
+        -0.58,
+        -1.03
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.86,
+        -1.35,
+        -1.16
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.86,
+        -1.94,
+        -1.01
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.86,
+        -2.14,
+        -1.25
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.86,
+        -2.14,
+        -1.59
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint17",
+      "pos": [
+        0,
+        0.08,
+        1.67
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        -0.08,
+        2.62
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.86,
+        -0.59,
+        0.66
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.86,
+        -1.26,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.86,
+        -1.93,
+        0.77
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.86,
+        -2.21,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.86,
+        -2.21,
+        0.26
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.86,
+        -0.59,
+        0.66
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.86,
+        -1.26,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.86,
+        -1.93,
+        0.77
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.86,
+        -2.21,
+        0.6
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.86,
+        -2.21,
+        0.26
+      ]
+    }
+  ],
+  "GRIFFIN": [
+    {
+      "parent": "GRIFFIN",
+      "name": "joint1",
+      "pos": [
+        0,
+        -0.12,
+        0.42
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint16",
+      "pos": [
+        0,
+        -0.18,
+        0.89
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint17",
+      "pos": [
+        0,
+        -0.18,
+        1.3
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        -0.18,
+        1.77
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.46,
+        -0.32,
+        0.46
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.48,
+        -0.59,
+        0.35
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.48,
+        -0.97,
+        0.46
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.48,
+        -1.15,
+        0.39
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.48,
+        -1.15,
+        0.25
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint12",
+      "pos": [
+        0,
+        -0.13,
+        0
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        0,
+        -0.22,
+        -0.78
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint30",
+      "pos": [
+        -0.3,
+        0.04,
+        -0.42
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint33",
+      "pos": [
+        0.3,
+        0.04,
+        -0.42
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint24",
+      "pos": [
+        0.34,
+        -0.33,
+        -0.74
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.34,
+        -0.74,
+        -0.59
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.34,
+        -1.07,
+        -0.66
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.34,
+        -1.17,
+        -0.72
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.34,
+        -1.17,
+        -0.84
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        0,
+        -0.1,
+        -1.22
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint7",
+      "pos": [
+        -0.34,
+        -0.33,
+        -0.74
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint8",
+      "pos": [
+        -0.34,
+        -0.74,
+        -0.59
+      ]
+    },
+    {
+      "parent": "joint8",
+      "name": "joint9",
+      "pos": [
+        -0.34,
+        -1.07,
+        -0.66
+      ]
+    },
+    {
+      "parent": "joint9",
+      "name": "joint10",
+      "pos": [
+        -0.34,
+        -1.17,
+        -0.72
+      ]
+    },
+    {
+      "parent": "joint10",
+      "name": "joint11",
+      "pos": [
+        -0.34,
+        -1.17,
+        -0.84
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.46,
+        -0.32,
+        0.46
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.48,
+        -0.59,
+        0.35
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.48,
+        -0.97,
+        0.46
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.48,
+        -1.15,
+        0.39
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.48,
+        -1.15,
+        0.25
+      ]
+    }
+  ],
+  "Bear": [
+    {
+      "parent": "A_01",
+      "name": "joint1",
+      "pos": [
+        0,
+        -0.46,
+        1.2
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.75,
+        -0.86,
+        1.2
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.75,
+        -1.44,
+        1.14
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.75,
+        -2.04,
+        1.3
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.75,
+        -2.28,
+        1.15
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.75,
+        -2.28,
+        0.85
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.75,
+        -0.86,
+        1.2
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.75,
+        -1.44,
+        1.14
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.75,
+        -2.04,
+        1.3
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.75,
+        -2.28,
+        1.15
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.75,
+        -2.28,
+        0.85
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint17",
+      "pos": [
+        0,
+        -0.28,
+        2.08
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        -0.41,
+        2.91
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        -0.48,
+        0.5
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        -0.32,
+        -0.31
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -0.75,
+        -0.85,
+        -0.29
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -0.75,
+        -1.53,
+        -0.4
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -0.75,
+        -2.04,
+        -0.27
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -0.75,
+        -2.22,
+        -0.47
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        -0.75,
+        -2.22,
+        -0.78
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        0.75,
+        -0.85,
+        -0.29
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.75,
+        -1.53,
+        -0.4
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.75,
+        -2.04,
+        -0.27
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.75,
+        -2.22,
+        -0.47
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.75,
+        -2.22,
+        -0.78
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        -0.11,
+        -1.15
+      ]
+    },
+    {
+      "parent": "joint9",
+      "name": "joint10",
+      "pos": [
+        0,
+        -0.05,
+        -1.97
+      ]
+    }
+  ],
+  "Wolf": [
+    {
+      "parent": "A_50",
+      "name": "joint1",
+      "pos": [
+        0,
+        0.01,
+        0.58
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        -0.01,
+        -0.19
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        0.17,
+        -1.09
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        0.83,
+        -0.41,
+        -1.06
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.83,
+        -1.16,
+        -1.18
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.83,
+        -1.72,
+        -1.04
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.83,
+        -1.92,
+        -1.26
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.83,
+        -1.92,
+        -1.59
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        0.4,
+        -2
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -0.83,
+        -0.41,
+        -1.06
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -0.83,
+        -1.16,
+        -1.18
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -0.83,
+        -1.72,
+        -1.04
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -0.83,
+        -1.92,
+        -1.26
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        -0.83,
+        -1.92,
+        -1.59
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.83,
+        -0.42,
+        0.58
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.83,
+        -1.07,
+        0.51
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.83,
+        -1.72,
+        0.68
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.83,
+        -1.98,
+        0.52
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.83,
+        -1.98,
+        0.19
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint17",
+      "pos": [
+        0,
+        0.22,
+        1.54
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        0.07,
+        2.46
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.83,
+        -0.42,
+        0.58
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.83,
+        -1.07,
+        0.51
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.83,
+        -1.72,
+        0.68
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.83,
+        -1.98,
+        0.52
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.83,
+        -1.98,
+        0.19
+      ]
+    }
+  ],
+  "CLASSICDRAGON": [
+    {
+      "parent": "CLASSICDRAGON",
+      "name": "joint1",
+      "pos": [
+        0,
+        -0.46,
+        0.23
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint16",
+      "pos": [
+        0,
+        -0.52,
+        0.77
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint17",
+      "pos": [
+        0,
+        -0.52,
+        1.22
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        -0.52,
+        1.76
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.53,
+        -0.69,
+        0.27
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.54,
+        -1,
+        0.15
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.54,
+        -1.43,
+        0.27
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.54,
+        -1.63,
+        0.19
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.54,
+        -1.63,
+        0.04
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.53,
+        -0.69,
+        0.27
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.54,
+        -1,
+        0.15
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.54,
+        -1.43,
+        0.27
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.54,
+        -1.63,
+        0.19
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.54,
+        -1.63,
+        0.04
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint12",
+      "pos": [
+        0,
+        -0.48,
+        -0.25
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        0,
+        -0.57,
+        -1.14
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint7",
+      "pos": [
+        -0.39,
+        -0.7,
+        -1.08
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint8",
+      "pos": [
+        -0.39,
+        -1.17,
+        -0.92
+      ]
+    },
+    {
+      "parent": "joint8",
+      "name": "joint9",
+      "pos": [
+        -0.39,
+        -1.54,
+        -1
+      ]
+    },
+    {
+      "parent": "joint9",
+      "name": "joint10",
+      "pos": [
+        -0.39,
+        -1.66,
+        -1.07
+      ]
+    },
+    {
+      "parent": "joint10",
+      "name": "joint11",
+      "pos": [
+        -0.39,
+        -1.66,
+        -1.2
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        0,
+        -0.44,
+        -1.63
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        0,
+        -0.25,
+        -2.11
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint24",
+      "pos": [
+        0.39,
+        -0.7,
+        -1.08
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.39,
+        -1.17,
+        -0.92
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.39,
+        -1.54,
+        -1
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.39,
+        -1.66,
+        -1.07
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.39,
+        -1.66,
+        -1.2
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint33",
+      "pos": [
+        0.34,
+        -0.27,
+        -0.73
+      ]
+    },
+    {
+      "parent": "joint33",
+      "name": "joint34",
+      "pos": [
+        0.83,
+        0.14,
+        -0.73
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint30",
+      "pos": [
+        -0.34,
+        -0.27,
+        -0.73
+      ]
+    },
+    {
+      "parent": "joint30",
+      "name": "joint31",
+      "pos": [
+        -0.83,
+        0.14,
+        -0.73
+      ]
+    }
+  ],
+  "Lion": [
+    {
+      "parent": "A_39",
+      "name": "joint1",
+      "pos": [
+        0,
+        0.06,
+        0.76
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint2",
+      "pos": [
+        -0.76,
+        -0.34,
+        0.76
+      ]
+    },
+    {
+      "parent": "joint2",
+      "name": "joint3",
+      "pos": [
+        -0.76,
+        -0.93,
+        0.71
+      ]
+    },
+    {
+      "parent": "joint3",
+      "name": "joint4",
+      "pos": [
+        -0.76,
+        -1.52,
+        0.86
+      ]
+    },
+    {
+      "parent": "joint4",
+      "name": "joint5",
+      "pos": [
+        -0.76,
+        -1.76,
+        0.71
+      ]
+    },
+    {
+      "parent": "joint5",
+      "name": "joint6",
+      "pos": [
+        -0.76,
+        -1.76,
+        0.41
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint7",
+      "pos": [
+        0,
+        0.04,
+        0.06
+      ]
+    },
+    {
+      "parent": "joint7",
+      "name": "joint16",
+      "pos": [
+        0,
+        0.2,
+        -0.75
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint11",
+      "pos": [
+        -0.76,
+        -0.33,
+        -0.73
+      ]
+    },
+    {
+      "parent": "joint11",
+      "name": "joint12",
+      "pos": [
+        -0.76,
+        -1.01,
+        -0.84
+      ]
+    },
+    {
+      "parent": "joint12",
+      "name": "joint13",
+      "pos": [
+        -0.76,
+        -1.53,
+        -0.71
+      ]
+    },
+    {
+      "parent": "joint13",
+      "name": "joint14",
+      "pos": [
+        -0.76,
+        -1.7,
+        -0.91
+      ]
+    },
+    {
+      "parent": "joint14",
+      "name": "joint15",
+      "pos": [
+        -0.76,
+        -1.7,
+        -1.22
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint24",
+      "pos": [
+        0.76,
+        -0.33,
+        -0.73
+      ]
+    },
+    {
+      "parent": "joint24",
+      "name": "joint25",
+      "pos": [
+        0.76,
+        -1.01,
+        -0.84
+      ]
+    },
+    {
+      "parent": "joint25",
+      "name": "joint26",
+      "pos": [
+        0.76,
+        -1.53,
+        -0.71
+      ]
+    },
+    {
+      "parent": "joint26",
+      "name": "joint27",
+      "pos": [
+        0.76,
+        -1.7,
+        -0.91
+      ]
+    },
+    {
+      "parent": "joint27",
+      "name": "joint28",
+      "pos": [
+        0.76,
+        -1.7,
+        -1.22
+      ]
+    },
+    {
+      "parent": "joint16",
+      "name": "joint9",
+      "pos": [
+        0,
+        0.41,
+        -1.59
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint19",
+      "pos": [
+        0.76,
+        -0.34,
+        0.76
+      ]
+    },
+    {
+      "parent": "joint19",
+      "name": "joint20",
+      "pos": [
+        0.76,
+        -0.93,
+        0.71
+      ]
+    },
+    {
+      "parent": "joint20",
+      "name": "joint21",
+      "pos": [
+        0.76,
+        -1.52,
+        0.86
+      ]
+    },
+    {
+      "parent": "joint21",
+      "name": "joint22",
+      "pos": [
+        0.76,
+        -1.76,
+        0.71
+      ]
+    },
+    {
+      "parent": "joint22",
+      "name": "joint23",
+      "pos": [
+        0.76,
+        -1.76,
+        0.41
+      ]
+    },
+    {
+      "parent": "joint1",
+      "name": "joint17",
+      "pos": [
+        0,
+        0.24,
+        1.64
+      ]
+    },
+    {
+      "parent": "joint17",
+      "name": "joint18",
+      "pos": [
+        0,
+        0.11,
+        2.48
+      ]
+    }
+  ]
+}

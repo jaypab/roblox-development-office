@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Blocked enemy waits for navigation path",
+      "passed": true
+    },
+    {
+      "name": "Pathfinding computes route around stone obstacle",
+      "passed": true
+    },
+    {
+      "name": "Enemy follows an off-axis waypoint",
+      "passed": true
+    },
+    {
+      "name": "Close enemy returns to idle",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,1666 @@
+[
+  {
+    "Index": 1,
+    "Species": "Australian Cattle Dog",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "All three mutations place the pelvis on the upper back with a clear forward riding silhouette. Walk bones and physical motion observed. Client rider clip loaded (0.917 s), played and advanced on the actual re-ride."
+  },
+  {
+    "Index": 2,
+    "Species": "Boston Terrier",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Existing saddle correction still aligns all three pelvises on the back at 2x. Clear head and limb silhouette; walking bones move. Client rider clip loaded (0.917 s), played and advanced on the actual re-ride."
+  },
+  {
+    "Index": 3,
+    "Species": "Bunny",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Existing lowered rear-body saddle supports the rider behind the tall head across all mutations. Hop-like body motion measured, no severe contact clipping visible. Client rider clip loaded (0.917 s), played and advanced on the actual re-ride."
+  },
+  {
+    "Index": 4,
+    "Species": "Capybara",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Broad back and stable forward seated pose. Normal rider partly hidden by the large head in the primary side photo; reverse view required before final visual acceptance. Reverse view now verifies supported pelvis contact in all three mutations.",
+    "Alternates": [
+      "004-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 5,
+    "Species": "Cat",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "All mutations have supported pelvises on the back, clear forward posture and visible leg motion. Actual client rider clip loaded and advanced."
+  },
+  {
+    "Index": 6,
+    "Species": "Chicken",
+    "Rarity": "Common",
+    "Status": "Keep after fix",
+    "Reason": "Original anatomy point placed the rider against the head/neck. Corrected saddle to normalized (0,.24,.10), re-rode all mutations and inspected both sides. Rider now rests behind head above body. Before and reverse photos retained.",
+    "Fix": "MountConfig.SeatOverrides.Chicken=Vector3.new(0,.24,.10)",
+    "Alternates": [
+      "006-before-walk.jpg",
+      "006-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 7,
+    "Species": "Cow",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Broad back supports rider across all mutations. Legs and tail remain readable during procedural motion; actual rider clip plays."
+  },
+  {
+    "Index": 8,
+    "Species": "English Bulldog",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Supported centered pelvis, clear head and tail, consistent posture across all three mutations. No severe geometry defect seen."
+  },
+  {
+    "Index": 9,
+    "Species": "Frog",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Broad upper body can carry rider behind the head. Normal rider partly hidden in primary side view; reverse view pending. A more distinct hop is an optional gait enhancement, not evidence of a broken mesh. Reverse view now verifies supported pelvis contact in all three mutations.",
+    "Alternates": [
+      "009-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 10,
+    "Species": "Goat",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Rider supported on broad back behind horns in all three variants; forward alignment and limb movement are readable."
+  },
+  {
+    "Index": 11,
+    "Species": "GoldenRetriver",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Rider supported between shoulders and raised tail across mutations; no tail/head intersection visible. Actual client clip advanced."
+  },
+  {
+    "Index": 12,
+    "Species": "Goldfish",
+    "Rarity": "Common",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Central dorsal fin occupies the normal saddle area; default placement perches rider at the fin. A lower forward saddle trial (0,.24,-.20) avoids the fin by putting rider on the head. Side and overhead views do not show a convincing broad body seat. Recommend collection/garden use unless the mesh or a proper saddle is redesigned. This is a visual design recommendation, not a technical mount failure or asset deletion.",
+    "Alternates": [
+      "012-before-overhead.jpg",
+      "012-seat-attempt-muted.jpg"
+    ],
+    "Fix": "Live trial only; no production Goldfish override or asset changes.",
+    "ExcludedEvidence": {
+      "012-seat-attempt.jpg": "Diagnostic superseded by the selected muted-effects trial; not accepted final evidence."
+    }
+  },
+  {
+    "Index": 13,
+    "Species": "GuiennaPig",
+    "Rarity": "Common",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle buried torso inside body. Raised to normalized (0,.24,.10), re-rode all mutations; rider now sits above broad back behind head. Reverse contact view pending. Reverse view now verifies all three contacts.",
+    "Fix": "MountConfig.SeatOverrides.GuiennaPig=Vector3.new(0,.24,.10)",
+    "Alternates": [
+      "013-before-walk.jpg",
+      "013-attempt1.jpg",
+      "013-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 14,
+    "Species": "Hamster",
+    "Rarity": "Common",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright mesh has no convincing horizontal back for this seated riding pose. Default point perches on top of the head. Lower/rear trial (0,.15,.18) hides rider inside body from both side and reverse views. Requires an alternate piggyback/shoulder pose or mesh redesign rather than another height offset. Recommend collection/garden use; no production override or deletion.",
+    "Alternates": [
+      "014-before-walk.jpg",
+      "014-attempt1.jpg",
+      "014-attempt1-reverse.jpg"
+    ],
+    "Fix": "Live trial rejected; returned to original normalized (0,.5,0) for baseline re-ride; no production override."
+  },
+  {
+    "Index": 15,
+    "Species": "Muscovy Duck",
+    "Rarity": "Common",
+    "Status": "Keep after fix",
+    "Reason": "Default point floated rider far above the rendered back. Lowered to normalized (0,.14,.03); rider is now supported on back behind neck, consistent across all mutations. First lower trial was inside body and was rejected.",
+    "Fix": "MountConfig.SeatOverrides['Muscovy Duck']=Vector3.new(0,.14,.03)",
+    "Alternates": [
+      "015-before-walk.jpg",
+      "015-attempt1.jpg",
+      "015-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 16,
+    "Species": "Pigeon",
+    "Rarity": "Common",
+    "Status": "Keep after fix",
+    "Reason": "Original attachment was offset toward neck/side. Centered on broad back at normalized (0,0,.12), re-rode all three mutations. First raised trial floated slightly and was rejected.",
+    "Fix": "MountConfig.SeatOverrides.Pigeon=Vector3.new(0,0,.12)",
+    "Alternates": [
+      "016-before-walk.jpg",
+      "016-attempt1.jpg",
+      "016-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 17,
+    "Species": "Pony",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Typed MeshPart preloading resolved the earlier invisible render. Fresh all-mutation re-rides show a supported back seat and clear rider silhouette. Earlier mesh repair recommendation is withdrawn.",
+    "Alternates": [
+      "017-preload-before-walk.jpg"
+    ],
+    "Resolution": "Mesh fetch and rendering succeeded after actual MeshPart preload; generic URL failure was not proof of a corrupt mesh."
+  },
+  {
+    "Index": 18,
+    "Species": "Quokka",
+    "Rarity": "Common",
+    "Status": "Keep \u00e2\u20ac\u201d body proportion caution",
+    "Reason": "Typed MeshPart preloading resolved the earlier invisible render. All mutations now show a supported back seat, clear forward posture and unobstructed tail. Long tail reduces torso size at 2x but no severe clipping is visible. Earlier mesh repair recommendation is withdrawn.",
+    "Alternates": [
+      "018-preload-before-walk.jpg"
+    ],
+    "Resolution": "No asset replacement or deletion needed; actual MeshPart preloading succeeded."
+  },
+  {
+    "Index": 19,
+    "Species": "Snail",
+    "Rarity": "Common",
+    "Status": "Keep",
+    "Reason": "Broad flat shell supports the rider cleanly across mutations; head and shell spiral remain readable. Slow body/shell procedural motion is consistent with its silhouette and actual motion/clip advancement is recorded."
+  },
+  {
+    "Index": 20,
+    "Species": "Aardvark",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Existing raised saddle still supports the rider on the rear back at 2x; snout, ears and moving legs remain clear in all mutations."
+  },
+  {
+    "Index": 21,
+    "Species": "Akita",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad central back supports a clean forward seated pose; curled tail does not intersect the rider across mutations."
+  },
+  {
+    "Index": 22,
+    "Species": "Anglerfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Rounded broad body has a clear top seat and no obstructing dorsal fin at the rider. Light lure projects forward away from torso. All three mutations retain readable support and silhouette."
+  },
+  {
+    "Index": 23,
+    "Species": "Anteater",
+    "Rarity": "Uncommon",
+    "Status": "Keep \u00e2\u20ac\u201d body proportion caution",
+    "Reason": "Rider is supported near the shoulders with no obvious floating gap or deep torso burial. Long snout and tail make the torso small at the required 2x longest-dimension fit; this is a stylistic proportion caveat rather than a proven broken model."
+  },
+  {
+    "Index": 24,
+    "Species": "Badger",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad low back supports the rider; head, limbs and tail remain readable across all three mutations. No severe clipping seen."
+  },
+  {
+    "Index": 25,
+    "Species": "Bat",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Current upright, folded-wing model puts the seated rider on its head. Lower/rear trial (0,.02,.28) pushes legs into the head/torso rather than providing a horizontal back seat; reverse view confirms the upright carry silhouette. Needs a proper flight/riding body pose, piggyback pose or replacement. Do not treat procedural bone motion alone as approval.",
+    "Fix": "Trial rejected; existing production Bat offset (0,.24,.12) restored live. No asset deletion or hatch changes.",
+    "Alternates": [
+      "025-attempt1.jpg",
+      "025-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 26,
+    "Species": "BichonFrise",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Supported central seat and clear forward rider silhouette across all mutations; tail stays behind the rider."
+  },
+  {
+    "Index": 27,
+    "Species": "Binturong",
+    "Rarity": "Uncommon",
+    "Status": "Keep \u00e2\u20ac\u201d body proportion caution",
+    "Reason": "Long tail reduces torso size at the 2x longest-dimension fit, but pelvis remains supported on the back without major clipping. Keep with a proportion-polish note."
+  },
+  {
+    "Index": 28,
+    "Species": "Blobfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad domed body supports the rider cleanly across all mutations. Existing height override avoids burying the rider; no obstructing dorsal fin at the saddle."
+  },
+  {
+    "Index": 29,
+    "Species": "Boxfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad flat cuboid top gives a clean supported seat. Fins project away from rider; all mutations remain readable without spine clipping."
+  },
+  {
+    "Index": 30,
+    "Species": "Butterflyfish",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Overhead view confirms a very thin sail-shaped body. Original seat balances on its narrow upper rim; lowering the point to (0,.24,.05) embeds the rider's legs in the tall body/fin rather than creating a clear saddle. Recommend collection/garden use or a redesigned broad saddle/body.",
+    "Fix": "Lower saddle trial rejected; existing production offset (0,.46,-.05) restored. No asset deletion.",
+    "Alternates": [
+      "030-overhead-verified.jpg",
+      "030-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 31,
+    "Species": "Caracal",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Supported back seat, clear head/ears and tail, consistent forward posture across all three mutations."
+  },
+  {
+    "Index": 32,
+    "Species": "Cavalier King Charles Spaniel",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Clear supported central back seat across all variants; hanging ears and raised tail do not obstruct the rider."
+  },
+  {
+    "Index": 33,
+    "Species": "ChowChow",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle sank the hips/lower torso into the thick back. Raised and centered at normalized (0,.25,.02); all three mutations re-ridden with a clear waist above the back. R6 corrected-seat constraint/scale checks also pass.",
+    "Fix": "MountConfig.SeatOverrides.ChowChow=Vector3.new(0,.25,.02)",
+    "Alternates": [
+      "033-before-walk.jpg",
+      "033-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 34,
+    "Species": "CoralGoby",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Elongated body provides a supported seat ahead of the dorsal fin; fin is behind, rather than under, the seated pelvis. Rider remains readable across mutations."
+  },
+  {
+    "Index": 35,
+    "Species": "Crab",
+    "Rarity": "Uncommon",
+    "Status": "Keep \u00e2\u20ac\u201d sideways orientation note",
+    "Reason": "Broad shell supports the rider cleanly across mutations. The crab's body faces sideways relative to rider travel, matching a stylized sideways-crab silhouette; flag this for a forward-facing design preference rather than calling it a broken mesh."
+  },
+  {
+    "Index": 36,
+    "Species": "Cuttlefish",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Original mantle seat partly buried the waist. Raised to normalized (0,.48,.20), keeping the rider above the mantle crest with clear support. All three mutations re-ridden; targeted R6 checks pass.",
+    "Fix": "MountConfig.SeatOverrides.Cuttlefish=Vector3.new(0,.48,.20)",
+    "Alternates": [
+      "036-before-walk.jpg",
+      "036-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 37,
+    "Species": "Dingo",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Clear supported back seat, forward rider posture and readable head/legs/tail across all mutations."
+  },
+  {
+    "Index": 38,
+    "Species": "DumboOctopus",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Mesh loaded after typed preloading, revealing the original rider buried inside the mantle. Raised the saddle to normalized (0,.46,.05); rider now sits on the broad mantle dome, with ears/tentacles clear. All mutations re-ridden and targeted R6 checks pass.",
+    "Fix": "MountConfig.SeatOverrides.DumboOctopus=Vector3.new(0,.46,.05)",
+    "Alternates": [
+      "038-before-walk.jpg",
+      "038-attempt1.jpg",
+      "038-preload-before-walk.jpg"
+    ]
+  },
+  {
+    "Index": 39,
+    "Species": "Fossa",
+    "Rarity": "Uncommon",
+    "Status": "Keep \u00e2\u20ac\u201d body proportion caution",
+    "Reason": "Typed preload resolved invisibility. Fresh mutation views show a supported back seat. Long tail leaves a smaller torso at 2x; retain with proportion note.",
+    "Alternates": [
+      "039-preload-before-walk.jpg"
+    ]
+  },
+  {
+    "Index": 40,
+    "Species": "GiantIsopod",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad segmented shell provides a supported seat in all mutations. Head and many legs remain readable; no severe saddle obstruction is visible."
+  },
+  {
+    "Index": 41,
+    "Species": "Great Dane",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Typed preload resolved invisibility. All three variants have clear tall-leg anatomy and a supported central rider seat.",
+    "Alternates": [
+      "041-preload-before-walk.jpg"
+    ]
+  },
+  {
+    "Index": 42,
+    "Species": "HoneyBadger",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Typed instance preload resolved gray/missing materials. Fresh views show distinct Normal/Gold/Diamond appearance and supported back contact.",
+    "Alternates": [
+      "042-preload-before-walk.jpg"
+    ]
+  },
+  {
+    "Index": 43,
+    "Species": "Jackal",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Typed preload resolved invisibility. Fresh all-mutation views show clear supported forward rider posture and leg/tail silhouette.",
+    "Alternates": [
+      "043-preload-before-walk.jpg"
+    ]
+  },
+  {
+    "Index": 44,
+    "Species": "Jackalope",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Back supports the rider behind the antlers and ears across all mutations. Rendered correctly without fixture preloading after the production mesh warmup update."
+  },
+  {
+    "Index": 45,
+    "Species": "Jellyfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle buried rider inside the bell. Raised to normalized (0,.5,0); wide bell roof now supports rider cleanly in all mutations. Fresh cold-mesh production warmup probe and nine animation regressions pass; targeted R6 corrected-seat checks pass.",
+    "Fix": "MountConfig.SeatOverrides.Jellyfish=Vector3.new(0,.5,0)",
+    "Alternates": [
+      "045-before-walk.jpg",
+      "045-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 46,
+    "Species": "Koala",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Default rider was obscured/embedded behind the head. Rear saddle at normalized (0,-.03,.28) sits on the broad rump/back ledge; side and reverse trials verify visible support. All mutations re-ridden and targeted R6 checks pass.",
+    "Fix": "MountConfig.SeatOverrides.Koala=Vector3.new(0,-.03,.28)",
+    "Alternates": [
+      "046-before-walk.jpg",
+      "046-attempt1-reverse.jpg",
+      "046-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 47,
+    "Species": "Kookaburra",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Default point floated rider over the head/back. Lowered to normalized (0,.14,.08); rider is now supported behind the neck with wings clear. All mutations re-ridden and targeted R6 checks pass.",
+    "Fix": "MountConfig.SeatOverrides.Kookaburra=Vector3.new(0,.14,.08)",
+    "Alternates": [
+      "047-before-walk.jpg",
+      "047-attempt1.jpg",
+      "047-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 48,
+    "Species": "LeafySeaDragon",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Thin curved spine and leaf-like appendages dominate the model. Original seat perches among the appendages; lower centered trial (0,.16,.08) still puts branches through rider torso/legs without a broad support surface. Overhead confirms the thin body. Recommend collection/garden use or a redesigned saddle/body.",
+    "Fix": "Trial rejected; original automatic point restored to the same normalized position live. No production override or deletion.",
+    "Alternates": [
+      "048-overhead.jpg",
+      "048-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 49,
+    "Species": "Lionfish",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Dorsal spines occupy the saddle region and overlap the rider. Forward/lower trial (0,.20,-.20) avoids some spines by placing rider over the head, with remaining spines beside/through the seated silhouette. Overhead confirms there is no clear broad back seat at 2x. Recommend collection/garden use or a raised physical saddle/mesh redesign.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or asset deletion.",
+    "Alternates": [
+      "049-overhead.jpg",
+      "049-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 50,
+    "Species": "Lizard",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad back between head and raised tail supports rider; limbs and tail remain readable across mutations. No severe clipping/floating seen."
+  },
+  {
+    "Index": 51,
+    "Species": "Llama",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad horizontal back behind long neck gives clear supported seating in all mutations; neck does not intersect rider."
+  },
+  {
+    "Index": 52,
+    "Species": "Maltese",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad fluffy back supports the rider with clear waist and forward pose across all mutations."
+  },
+  {
+    "Index": 53,
+    "Species": "Mandarinfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep \u00e2\u20ac\u201d fin clearance note",
+    "Reason": "Primary and overhead views show rider seated in the body region between the dorsal fins. No severe torso/leg penetration is apparent at the reviewed pose; preserve this gap if a future saddle or avatar pose changes.",
+    "Alternates": [
+      "053-overhead.jpg"
+    ]
+  },
+  {
+    "Index": 54,
+    "Species": "MantisShrimp",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle floated above the carapace. Lowered to normalized (0,.17,.16) so rider rests on back plates, clear of eye stalks and limbs. All mutations re-ridden; targeted R6 checks pass.",
+    "Fix": "MountConfig.SeatOverrides.MantisShrimp=Vector3.new(0,.17,.16)",
+    "Alternates": [
+      "054-before-walk.jpg",
+      "054-attempt1.jpg",
+      "054-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 55,
+    "Species": "Moorish idol",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Very thin tall body and long dorsal banner occupy the saddle line. Original placement balances on the upper rim; forward/lower trial (0,.20,-.15) shifts rider to the head with banner beside/through the seated silhouette. Recommend a broader saddle/body redesign for riding.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "055-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 56,
+    "Species": "Nautilus",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Original animal faced opposite the rider and seat was near the shell/head join. Applied a mount-only visual half-turn and centered seat on shell at normalized (0,.5,.24). All mutations re-ridden with animal and rider facing the same travel direction; R6 scale/attachment/flip checks pass.",
+    "Fix": "MountConfig.ReverseFacingSpecies.Nautilus=true; MountConfig.SeatOverrides.Nautilus=Vector3.new(0,.5,.24); MountManager rotates only the visual model by 180 degrees before building the fixed rider/physics root.",
+    "Alternates": [
+      "056-before-walk.jpg",
+      "056-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 57,
+    "Species": "Owl",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Current upright folded-wing model perches rider on the head. Lower/rear trial (0,.12,.28) buries rider against the vertical head/body with no clear horizontal back seat; reverse view confirms. Needs a flight-body/carry pose or replacement rather than a height tweak.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "057-attempt1.jpg",
+      "057-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 58,
+    "Species": "Papillon",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad central back supports rider between ears and curled tail; clean all-mutation silhouette."
+  },
+  {
+    "Index": 59,
+    "Species": "Parrot",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Original attachment put rider against the head/neck. Centered at normalized (0,0,.12), placing rider on back ahead of tail. All mutations re-ridden; R6 correction checks pass.",
+    "Fix": "MountConfig.SeatOverrides.Parrot=Vector3.new(0,0,.12)",
+    "Alternates": [
+      "059-before-walk.jpg",
+      "059-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 60,
+    "Species": "Regal",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Thin vertical body provides an upper rim rather than a broad saddle. Overhead confirms narrow carrying region; lower trial (0,.20,.10) buries waist/legs in the tall body/fin and obscures the rider. Recommend collection/garden use or a broader physical saddle/body redesign at 2x.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "060-overhead.jpg",
+      "060-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 61,
+    "Species": "Seahorse",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright narrow silhouette leaves rider perched on forehead. Lower/rear trial (0,.10,.25) buries rider torso in the neck/body. Recommend collection/garden use or an explicit redesigned saddle and riding pose.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "061-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 62,
+    "Species": "Surgeonfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Low oval body supports the rider ahead of the tail with no tall spine through the torso. All three mutation silhouettes remain readable; slim-body proportion is a style consideration."
+  },
+  {
+    "Index": 63,
+    "Species": "Tanuki",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright straw-hat model embeds the default rider in the chest/head. Rear trial (0,.10,.30) floats behind the body; closer/lower (0,-.02,.15) still lacks a broad supporting saddle. Needs a carry pose or model redesign rather than a seat offset.",
+    "Fix": "Trials rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "063-attempt1.jpg",
+      "063-attempt1-reverse.jpg",
+      "063-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 64,
+    "Species": "Turtle",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad shell roof supports the saddle; rider clears the square head and leg movement in all three mutations."
+  },
+  {
+    "Index": 65,
+    "Species": "Wrasse",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Low rounded upper body supports rider; no tall dorsal spike crosses torso. Normal pattern and mutation silhouettes remain clear."
+  },
+  {
+    "Index": 66,
+    "Species": "archerfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Rider sits ahead of the short rear dorsal fin, with torso clear and legs straddling the upper body. No tall banner or spike through the saddle."
+  },
+  {
+    "Index": 67,
+    "Species": "barracuda",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Long thin body makes the rider visually large at 2x, but central seat has contact and clears the small rear fins. Keep with proportion caution."
+  },
+  {
+    "Index": 68,
+    "Species": "cowfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad box-shaped upper body supports rider between front horns and rear fin spikes; no torso obstruction in any mutation."
+  },
+  {
+    "Index": 69,
+    "Species": "hawkfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Central saddle lies in the gap between raised head and rear dorsal fin; rider torso remains visible across all mutations."
+  },
+  {
+    "Index": 70,
+    "Species": "pufferfish",
+    "Rarity": "Uncommon",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle buried rider waist/legs in the inflated sphere. Raised normalized seat to (0,.5,0), exposing torso and legs above the crown. Sphere provides support; visible spikes remain a stylized comfort consideration. All mutations re-ridden and three R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.pufferfish=Vector3.new(0,.5,0)",
+    "Alternates": [
+      "070-before-walk.jpg",
+      "070-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 71,
+    "Species": "sailfish",
+    "Rarity": "Uncommon",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Default saddle perches rider on the narrow dorsal sail. Lower/front trial (0,.03,-.12) moves rider onto the tiny head/front body with sail immediately against the back; overhead confirms little carrying surface at 2x. Recommend a physical saddle/model redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "071-attempt1.jpg",
+      "071-attempt1-overhead.jpg"
+    ]
+  },
+  {
+    "Index": 72,
+    "Species": "stingray",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Wide flat body supports saddle ahead of tail with no dorsal obstacle. Rider remains clear and distinct in all mutations."
+  },
+  {
+    "Index": 73,
+    "Species": "trumpet",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Very slender elongated body gives a broom-like silhouette at 2x. Saddle remains centered and clear of rear fins; keep with strong proportion/style caution rather than a technical exclusion."
+  },
+  {
+    "Index": 74,
+    "Species": "tuna",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Central back carries rider between front dorsal region and small rear finlets. Torso clears the fins; all three versions have a readable horizontal riding silhouette."
+  },
+  {
+    "Index": 75,
+    "Species": "wobbegong",
+    "Rarity": "Uncommon",
+    "Status": "Keep",
+    "Reason": "Broad low central back supports rider ahead of rear dorsal fin and tail. Tail-length scaling makes the body relatively small at 2x; proportion caution only."
+  },
+  {
+    "Index": 76,
+    "Species": "Albatross",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Existing normalized saddle places rider on the folded-wing/back region behind long neck; torso and head remain clear at 2.5x."
+  },
+  {
+    "Index": 77,
+    "Species": "Bear",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Existing saddle supports rider on broad central back behind head; all mutations show clear torso and stable fit at 2.5x."
+  },
+  {
+    "Index": 78,
+    "Species": "Bull",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Existing seat lies on broad back behind shoulder hump, clear of horns and neck. Clean all-mutation silhouette at 2.5x."
+  },
+  {
+    "Index": 79,
+    "Species": "Cassowary",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Fresh 2026-10-18 typed mesh retry now returns Success and all three mutations visibly render. Existing saddle (0,.12,.12) supports rider on back behind long neck. All mutations re-ridden and three Rare-size R6 checks pass. Earlier mesh-loading blocker is resolved and withdrawn.",
+    "Fix": "Existing seat retained; no replacement or deletion. Loading retry resolution only.",
+    "Alternates": [
+      "079-before-mesh-retry.jpg"
+    ],
+    "Evidence": [
+      "final-mesh-retry-2026-10-18.json"
+    ]
+  },
+  {
+    "Index": 80,
+    "Species": "Cobra",
+    "Rarity": "Rare",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Default saddle places rider against upright neck. Lower/rear trial (0,-.12,.06) clears neck but rides a very thin body with feet close to ground and little supporting surface at 2.5x. Recommend a thicker/coiled saddle region or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "080-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 81,
+    "Species": "Crocodile",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Low wide central back supports saddle behind head and ahead of tail ridges. Rider is clear in all mutations; elongated tail reduces body proportion at 2.5x but no seat obstruction."
+  },
+  {
+    "Index": 82,
+    "Species": "Elephant",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Wide upper back supports rider behind the tall head/ears; saddle clears trunk and tusks in all mutations."
+  },
+  {
+    "Index": 83,
+    "Species": "Emu",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default point put rider on head. Moved normalized saddle to (0,.24,.12), placing rider on upper back behind long neck. First low trial buried rider and was rejected. All mutations re-ridden and three Rare-size R6 checks passed; body rocking makes contact vary slightly over walk cycle.",
+    "Fix": "MountConfig.SeatOverrides.Emu=Vector3.new(0,.24,.12)",
+    "Alternates": [
+      "083-before-walk.jpg",
+      "083-attempt1.jpg",
+      "083-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 84,
+    "Species": "FangtoothFish",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Rounded rear upper body supports rider behind the broad head, with no tall fin through torso. Mutation silhouettes remain readable."
+  },
+  {
+    "Index": 85,
+    "Species": "Giraffee",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Rider sits at upper back behind neck. Long neck makes torso small at 2.5x; preserve as proportion caution, with clear saddle and no torso obstruction."
+  },
+  {
+    "Index": 86,
+    "Species": "GoblinShark",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Central back carries rider ahead of rear fins; long snout/tail shrink body proportion but rider remains clear and supported across mutations."
+  },
+  {
+    "Index": 87,
+    "Species": "Gorilla",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle hid rider behind/inside massive shoulders. High front trial perched on shoulder crown; shifted to rear sloped back at normalized (0,.30,.28). Side/reverse confirm rider clears shoulders and rests on back. All mutations re-ridden and three Rare-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Gorilla=Vector3.new(0,.30,.28)",
+    "Alternates": [
+      "087-before-walk.jpg",
+      "087-attempt1.jpg",
+      "087-attempt2.jpg",
+      "087-attempt3.jpg",
+      "087-attempt3-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 88,
+    "Species": "Horse",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default attachment buried rider waist in broad back. Raised normalized seat to (0,.16,.03), exposing torso and legs behind neck. All three mutations re-ridden; targeted R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Horse=Vector3.new(0,.16,.03)",
+    "Alternates": [
+      "088-before-walk.jpg",
+      "088-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 89,
+    "Species": "Hyena",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Back covered rider waist at default height. Raised normalized seat to (0,.25,.02), keeping rider clear of mane and supported by central back. All three mutations re-ridden; targeted R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Hyena=Vector3.new(0,.25,.02)",
+    "Alternates": [
+      "089-before-walk.jpg",
+      "089-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 90,
+    "Species": "Kangaroo",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle perched rider against head. Lower rear point (0,-.08,.12) uses sloped rear body/tail-root support. Higher rear trial floated and was rejected. Side/reverse show clear rider; all mutations re-ridden and targeted R6 cases passed. Unusual rear riding silhouette is a style consideration.",
+    "Fix": "MountConfig.SeatOverrides.Kangaroo=Vector3.new(0,-.08,.12)",
+    "Alternates": [
+      "090-before-walk.jpg",
+      "090-attempt1.jpg",
+      "090-attempt2.jpg",
+      "090-attempt2-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 91,
+    "Species": "Lion",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default seat crowds rider against the large mane. Shifted back/up to normalized (0,.24,.12), exposing torso and legs behind mane. All mutations re-ridden and three Rare-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Lion=Vector3.new(0,.24,.12)",
+    "Alternates": [
+      "091-before-walk.jpg",
+      "091-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 92,
+    "Species": "Ostrich",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Broad rectangular back supports rider behind the neck. Rider clears head/neck and remains readable in all mutations at 2.5x."
+  },
+  {
+    "Index": 93,
+    "Species": "Polar Bear",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Broad flat central back supports rider clear of head and shoulders. Clean silhouette in all three mutations."
+  },
+  {
+    "Index": 94,
+    "Species": "Seal",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle sank rider waist/legs into wide block body. Initial raised point (.48Y) still hid legs; normalized (0,.78,0) clears the wide crown. All mutations re-ridden and three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Seal=Vector3.new(0,.78,0)",
+    "Alternates": [
+      "094-before-walk.jpg",
+      "094-attempt1.jpg",
+      "094-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 95,
+    "Species": "SecretaryBird",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default point floated rider above crest feathers. Lower/rear saddle (0,.12,.14) rests on folded-wing/back region clear of long neck. Side/reverse checked, all mutations re-ridden, three R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.SecretaryBird=Vector3.new(0,.12,.14)",
+    "Alternates": [
+      "095-before-walk.jpg",
+      "095-attempt1.jpg",
+      "095-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 96,
+    "Species": "Serval",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default back height covered rider waist. Raised normalized saddle to (0,.24,.02), clearing torso and legs while keeping central back support. All mutations re-ridden and three R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Serval=Vector3.new(0,.24,.02)",
+    "Alternates": [
+      "096-before-walk.jpg",
+      "096-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 97,
+    "Species": "Shark",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Fresh typed mesh retry returns Success and all mutations visibly render. Default rider perched on dorsal fin; rear/lower saddle (0,.16,.12) rests on back behind fin. All mutations re-ridden and three Rare-size R6 checks passed. Earlier mesh-loading blocker resolved and withdrawn.",
+    "Fix": "MountConfig.SeatOverrides.Shark=Vector3.new(0,.16,.12)",
+    "Alternates": [
+      "097-before-mesh-retry.jpg",
+      "097-before-seat-fix.jpg",
+      "097-mesh-resolved-seat-attempt.jpg"
+    ],
+    "Evidence": [
+      "final-mesh-retry-2026-10-18.json"
+    ]
+  },
+  {
+    "Index": 98,
+    "Species": "Shoebill",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default seat perched rider on head. Moved to back at normalized (0,.18,.14); first low trial buried legs and was rejected. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Shoebill=Vector3.new(0,.18,.14)",
+    "Alternates": [
+      "098-before-walk.jpg",
+      "098-attempt1.jpg",
+      "098-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 99,
+    "Species": "Snake",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Flat low horizontal body carries the rider with torso clear and no neck obstruction. Keep with strong proportion/style caution: elongated body gives a plank-like silhouette and feet close to body/floor at 2.5x. A coiled saddle would improve presentation."
+  },
+  {
+    "Index": 100,
+    "Species": "Swordfish",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle crowds front dorsal fin. Shifted rear/up to normalized (0,.22,.12), placing rider behind fin on block body, ahead of tail. Low first trial buried legs. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Swordfish=Vector3.new(0,.22,.12)",
+    "Alternates": [
+      "100-before-walk.jpg",
+      "100-attempt1.jpg",
+      "100-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 101,
+    "Species": "Tiger",
+    "Rarity": "Rare",
+    "Status": "Keep",
+    "Reason": "Central back supports rider behind head; torso clear and distinct across all mutations, including animated stride."
+  },
+  {
+    "Index": 102,
+    "Species": "TripleCobra",
+    "Rarity": "Rare",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Default saddle crowds rider against raised multi-head necks. Lower/rear trial (0,-.12,.06) clears them but leaves a very thin carrying body and feet near ground at 2.5x. Recommend thicker/coiled saddle region or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "102-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 103,
+    "Species": "Whale",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default point floated rider behind dorsal fin. Lower/rear saddle (0,.24,.14) uses back behind fin; lowest trial buried legs and was rejected. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Whale=Vector3.new(0,.24,.14)",
+    "Alternates": [
+      "103-before-walk.jpg",
+      "103-attempt1.jpg",
+      "103-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 104,
+    "Species": "Wolf",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle crowds shoulders. Shifted rear to (0,.14,.10), clearing torso on central back. Higher trial floated and was lowered. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Wolf=Vector3.new(0,.14,.10)",
+    "Alternates": [
+      "104-before-walk.jpg",
+      "104-attempt1.jpg",
+      "104-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 105,
+    "Species": "Yak",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default wide back hid rider waist and legs. Raised saddle to normalized (0,.50,.05), keeping rider behind hump and clear of horns. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Yak=Vector3.new(0,.50,.05)",
+    "Alternates": [
+      "105-before-walk.jpg",
+      "105-attempt1.jpg",
+      "105-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 106,
+    "Species": "Zebra",
+    "Rarity": "Rare",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle buried rider legs/waist in block back. Raised normalized point to (0,.18,.03), clearing torso and legs behind neck. All mutations re-ridden; three Rare-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Zebra=Vector3.new(0,.18,.03)",
+    "Alternates": [
+      "106-before-walk.jpg",
+      "106-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 107,
+    "Species": "Bunyip",
+    "Rarity": "Epic",
+    "Status": "Keep",
+    "Reason": "Existing raised saddle places rider on broad upper back behind head, clear of tusks. Upright body gives a shoulder-riding style; torso remains visible in all mutations at 3x."
+  },
+  {
+    "Index": 108,
+    "Species": "CERBERUS",
+    "Rarity": "Epic",
+    "Status": "Keep",
+    "Reason": "Central canine back supports rider behind three heads and neck spikes. Rider torso remains clear across mutations at 3x."
+  },
+  {
+    "Index": 109,
+    "Species": "CHIREMA",
+    "Rarity": "Epic",
+    "Status": "Keep",
+    "Reason": "Rider sits behind front head cluster, with torso clear of goat horns and snake tail. Horn-to-rider clearance is visually close, so preserve as a presentation caution."
+  },
+  {
+    "Index": 110,
+    "Species": "COCKATRICE",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle hid rider in body/wing roots. Raised normalized point to (0,.14,-.08), exposing rider above back; higher trial floated and was rejected. Wings still partially occlude legs in raised pose, a presentation caution. All mutations re-ridden and three Epic-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.COCKATRICE=Vector3.new(0,.14,-.08)",
+    "Alternates": [
+      "110-before-walk.jpg",
+      "110-attempt1.jpg",
+      "110-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 111,
+    "Species": "Chupacabra",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Default point buried waist/legs among back spines. Raised to (0,.25,.18), clearing torso while retaining contact; high first trial floated. Spiked carrying region remains a style/comfort caution and would benefit from a visible saddle. All mutations re-ridden and three Epic-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Chupacabra=Vector3.new(0,.25,.18)",
+    "Alternates": [
+      "111-before-walk.jpg",
+      "111-attempt1.jpg",
+      "111-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 112,
+    "Species": "Fenrir",
+    "Rarity": "Epic",
+    "Status": "Keep",
+    "Reason": "Central canine back supports rider behind head and clear of front chains. Torso remains readable across all mutations at 3x."
+  },
+  {
+    "Index": 113,
+    "Species": "GARUDA",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wing-span scaling leaves small upright carrying body. Default rider is inside body/wing roots; raised rear trial (0,.24,.18) perches on wing region and loses support as wings flap. Recommend a dedicated carry/flying pose or redesigned saddle/body.",
+    "Fix": "Trial rejected; original automatic point restored live. No deletion or production override.",
+    "Alternates": [
+      "113-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 114,
+    "Species": "HARPY",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Small upright body and large moving wings do not provide a clear horizontal saddle. Default rider is embedded among wing roots; raised rear trial (0,.24,.18) perches among wings. Needs dedicated carry pose/model redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No deletion or production override.",
+    "Alternates": [
+      "114-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 115,
+    "Species": "Kappa",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Default rider embedded in front torso. Moved to upper shell/shoulder roof at normalized (0,.40,.20). Side/reverse show clear rider behind head plate, supported by shell crown. All mutations re-ridden; three Epic-size R6 checks passed. Shoulder-carry style remains a presentation consideration.",
+    "Fix": "MountConfig.SeatOverrides.Kappa=Vector3.new(0,.40,.20)",
+    "Alternates": [
+      "115-before-walk.jpg",
+      "115-attempt1.jpg",
+      "115-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 116,
+    "Species": "Kitsune",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Original rider crowded angular neck plates. Shifted to (0,.10,.06), on back behind collar and ahead of tail fan. Higher trial floated. All mutations re-ridden and three Epic-size R6 checks passed. Large tail fan remains a proportion/occlusion consideration.",
+    "Fix": "MountConfig.SeatOverrides.Kitsune=Vector3.new(0,.10,.06)",
+    "Alternates": [
+      "116-before-walk.jpg",
+      "116-attempt1.jpg",
+      "116-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 117,
+    "Species": "MANTICORE",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Adjusted saddle to (0,.30,-.20) over actual back behind mane, lifting torso above wing roots. Rearward trial placed rider on tail and was rejected; side/reverse confirm final back position. Wings partly occlude legs as they rise, a presentation caution. All mutations re-ridden and three Epic-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.MANTICORE=Vector3.new(0,.30,-.20)",
+    "Alternates": [
+      "117-before-walk.jpg",
+      "117-attempt1.jpg",
+      "117-attempt2.jpg",
+      "117-attempt2-reverse.jpg",
+      "117-attempt3.jpg",
+      "117-attempt3-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 118,
+    "Species": "MINOTAUR",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright humanoid body has no horizontal back saddle. Original rider is hidden inside torso. Raised trial (0,.40,.20) perches near head; lower rear (0,.26,.28) buries rider behind shoulders. Needs dedicated shoulder-carry pose or model redesign.",
+    "Fix": "Trials rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "118-attempt1.jpg",
+      "118-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 119,
+    "Species": "ROC",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "At requested 3x longest-dimension sizing, wing span dominates and rider is nearly as large as upright carrying body. Default clips into wing/body region; trial (0,.14,-.08) perches on upper neck/wing roots and wings still surround rider. Recommend proportion/saddle or carrying-pose redesign before riding.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "119-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 120,
+    "Species": "Raiju",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Original point crowds rider against shoulder crystals and covers waist. Rear raised saddle (0,.24,.08) clears crystal cluster on central back. All mutations re-ridden and three Epic-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Raiju=Vector3.new(0,.24,.08)",
+    "Alternates": [
+      "120-before-walk.jpg",
+      "120-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 121,
+    "Species": "SIMURGH",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wings and tail dominate 3x scaling, leaving small upright core beneath rider. Trial (0,.14,-.08) raises rider but wings occlude/closely surround torso and legs instead of producing a clear back saddle. Recommend carry-pose/proportion redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "121-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 122,
+    "Species": "SPHINX",
+    "Rarity": "Epic",
+    "Status": "Keep",
+    "Reason": "Broad lion back provides saddle behind tall headdress, with rider torso clear. All mutation silhouettes remain readable at 3x."
+  },
+  {
+    "Index": 123,
+    "Species": "STYMPHALIANBIRD",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wing-dominated 3x scaling leaves small upright body. Default saddle embeds rider among wing roots; raised trial (0,.14,-.08) still surrounds/occludes rider with large wings and does not create a convincing back-carry silhouette. Recommend carry-pose/proportion redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "123-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 124,
+    "Species": "THUNDERBIRD",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Large wings dominate size while rider nearly matches upright core. Trial (0,.14,-.08) raises rider but remains among moving wings with torso/leg occlusion. Recommend a dedicated flying carry pose or broader carrying body.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "124-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 125,
+    "Species": "Unicorn",
+    "Rarity": "Epic",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle buried rider legs in wide horse back. Raised normalized point to (0,.16,.03), clearing rider behind mane and horn. All mutations re-ridden; three Epic-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.Unicorn=Vector3.new(0,.16,.03)",
+    "Alternates": [
+      "125-before-walk.jpg",
+      "125-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 126,
+    "Species": "WINGED_IMP",
+    "Rarity": "Epic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright humanoid body lacks a back saddle. Original rider is inside chest; rear raised trial (0,.30,.20) remains hidden among wing roots instead of supported on a broad surface. Needs dedicated carry pose or model redesign.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "126-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 127,
+    "Species": "ARCHAEOPTERYX",
+    "Rarity": "Legendary",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Large wings dominate requested 3x size and dwarf small upright carrying body. Default rider embedded in body/wing roots; raised trial (0,.18,0) perches among wings rather than giving clear back support through flap cycle. Recommend carry-pose/proportion redesign.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "127-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 128,
+    "Species": "ARGENTAVIS",
+    "Rarity": "Legendary",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wing-dominated 3x scaling leaves upright core nearly rider-sized. Default and raised trial (0,.14,-.08) surround rider with moving wings and obscure lower body. Recommend carrying-pose/body proportion redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "128-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 129,
+    "Species": "AZHDARCHID",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default rider was buried near chest. Raised/rear point (0,.15,.28) uses actual back behind long neck, between wing roots. First high trial sat on neck and was rejected. Side/reverse checked; all mutations re-ridden and three Legendary-size R6 cases passed. Wing-span scaling leaves small core, a strong proportion caution.",
+    "Fix": "MountConfig.SeatOverrides.AZHDARCHID=Vector3.new(0,.15,.28)",
+    "Alternates": [
+      "129-before-walk.jpg",
+      "129-attempt1.jpg",
+      "129-attempt2.jpg",
+      "129-attempt2-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 130,
+    "Species": "Ankylosaurus",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Existing saddle places rider over armor crown between spike rows, clear of head and club tail. All mutation silhouettes readable; broad armor support with a spiked-style comfort caution."
+  },
+  {
+    "Index": 131,
+    "Species": "Brachiosaurus",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Rider rests at shoulder/back behind long neck and ahead of dorsal spike row. Torso clear across mutations at 3x; spikes close behind saddle remain a presentation caution."
+  },
+  {
+    "Index": 132,
+    "Species": "DIMETRODON",
+    "Rarity": "Legendary",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Large sail occupies central carrying region and passes through default rider. Forward trial (0,.12,-.25) puts rider on neck/head with sail immediately behind back; does not produce a convincing saddle. Recommend sail/saddle redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "132-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 133,
+    "Species": "Gallimimus",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Rider sits at back/neck base with clear torso and broad body beneath. Long tail reduces core proportion at 3x but does not obstruct saddle."
+  },
+  {
+    "Index": 134,
+    "Species": "MEGALODON",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original high point hovered rider at dorsal-fin height. Lower/rear normalized saddle (0,.16,.12) rests on actual back behind fin and ahead of tail. All mutations re-ridden and three Legendary-size R6 checks passed.",
+    "Fix": "MountConfig.SeatOverrides.MEGALODON=Vector3.new(0,.16,.12)",
+    "Alternates": [
+      "134-before-walk.jpg",
+      "134-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 135,
+    "Species": "MICRORAPTOR",
+    "Rarity": "Legendary",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wing/tail dominated 3x scale leaves small upright core. Original saddle hides rider inside wing/body region; raised trial (0,.18,0) still perches among moving wings without a clear carrying back. Recommend proportion/carry-pose redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "135-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 136,
+    "Species": "Mamoth",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default rider buried in broad rectangular back. Raised to (0,.36,.05); earlier higher trials floated and were lowered. Rider now clear behind head cap and tusks. All mutations re-ridden and three Legendary-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Mamoth=Vector3.new(0,.36,.05)",
+    "Alternates": [
+      "136-before-walk.jpg",
+      "136-attempt1.jpg",
+      "136-attempt2.jpg",
+      "136-attempt3.jpg"
+    ]
+  },
+  {
+    "Index": 137,
+    "Species": "Mosasaurus",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Rider rests on broad front back behind head and before small dorsal ridge. Torso clear across mutations; long tail makes core relatively small at 3x."
+  },
+  {
+    "Index": 138,
+    "Species": "PLESIOSAUR",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default seat floated above back at long-neck height. Lowered to body at (0,.02,.08); lowest trial buried legs and was rejected. All mutations re-ridden and three Legendary-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.PLESIOSAUR=Vector3.new(0,.02,.08)",
+    "Alternates": [
+      "138-before-walk.jpg",
+      "138-attempt1.jpg",
+      "138-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 139,
+    "Species": "PREHISTORIC_DRAGONFLY",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle sat on slender abdomen. Shifted forward to thorax at normalized (0,.50,-.16); lower trial hid legs and was raised. All mutations re-ridden and nine-case group includes three passing Legendary-size R6 cases. Earlier black interrupted frame is invalid and excluded.",
+    "Fix": "MountConfig.SeatOverrides.PREHISTORIC_DRAGONFLY=Vector3.new(0,.50,-.16)",
+    "Alternates": [
+      "139-before-walk.jpg",
+      "139-attempt1-retake.jpg",
+      "139-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 140,
+    "Species": "PREHISTORIC_MOTH",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle floated rider above body. Intermediate normalized point (0,.25,-.10) contacts upper body behind head; lowest trial buried legs. Wings still partly occlude lower rider during flap, a presentation caution. All mutations re-ridden and three Legendary-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.PREHISTORIC_MOTH=Vector3.new(0,.25,-.10)",
+    "Alternates": [
+      "140-before-walk.jpg",
+      "140-attempt1.jpg",
+      "140-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 141,
+    "Species": "PTERANODON",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle crowded chest/wing roots. Rear raised point (0,.15,.28) uses back behind long neck and crest. Side/reverse confirm torso clear; all mutations re-ridden and three Legendary-size R6 cases passed. Small core at wing-span scaling remains a proportion caution.",
+    "Fix": "MountConfig.SeatOverrides.PTERANODON=Vector3.new(0,.15,.28)",
+    "Alternates": [
+      "141-before-walk.jpg",
+      "141-attempt1-retake.jpg",
+      "141-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 142,
+    "Species": "PTERODACTYL",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default saddle buried rider by chest/wing roots. Rear raised point (0,.15,.28) uses back behind neck; torso clear across mutations. All mutations re-ridden and three Legendary-size R6 cases passed. Wing-span sizing leaves small core, a proportion caution.",
+    "Fix": "MountConfig.SeatOverrides.PTERODACTYL=Vector3.new(0,.15,.28)",
+    "Alternates": [
+      "142-before-walk.jpg",
+      "142-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 143,
+    "Species": "QUETZALCOATLUS",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Moved rider from low chest/wing-root point to upper rear back at (0,.15,.28). Torso clears long neck and wings. All mutations re-ridden and three Legendary-size R6 cases passed. Small core beneath rider remains a proportion caution.",
+    "Fix": "MountConfig.SeatOverrides.QUETZALCOATLUS=Vector3.new(0,.15,.28)",
+    "Alternates": [
+      "143-before-walk.jpg",
+      "143-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 144,
+    "Species": "SABER_TOOTHED_TIGER",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Broad central feline back supports rider clear of head and teeth. Clean all-mutation riding silhouette at 3x."
+  },
+  {
+    "Index": 145,
+    "Species": "STEGOSAURUS",
+    "Rarity": "Legendary",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Large plates occupy saddle region and hide/intersect default rider. Forward raised trial (0,.38,-.22) perches near neck with plates still at carrying area. Recommend plate/saddle redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "145-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 146,
+    "Species": "Spinosaurus",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original rider waist hidden at sail/body. Forward raised point (0,.30,-.12) uses front shoulder/neck base ahead of sail. All mutations re-ridden and three Legendary-size R6 checks passed; sail proximity remains a presentation caution.",
+    "Fix": "MountConfig.SeatOverrides.Spinosaurus=Vector3.new(0,.30,-.12)",
+    "Alternates": [
+      "146-before-walk.jpg",
+      "146-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 147,
+    "Species": "T-Rex",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default rider crowded tall shoulder spikes. Front trials crowded head; rear normalized saddle (0,.32,.06) uses back behind tall shoulder spines, lifting torso clear of smaller ridge. Side/reverse checked; all mutations re-ridden and three Legendary-size R6 checks passed. Spiked back would benefit from a visible saddle.",
+    "Fix": "MountConfig.SeatOverrides['T-Rex']=Vector3.new(0,.32,.06)",
+    "Alternates": [
+      "147-before-walk.jpg",
+      "147-attempt1.jpg",
+      "147-attempt2.jpg",
+      "147-attempt3.jpg",
+      "147-attempt4.jpg",
+      "147-attempt4-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 148,
+    "Species": "Triceratops",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Original rider waist and legs buried in block back. Raised normalized point to (0,.30,.03), clear behind frill and ahead of tail spikes. Higher trial floated. All mutations re-ridden and three Legendary-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.Triceratops=Vector3.new(0,.30,.03)",
+    "Alternates": [
+      "148-before-walk.jpg",
+      "148-attempt1.jpg",
+      "148-attempt2.jpg"
+    ]
+  },
+  {
+    "Index": 149,
+    "Species": "Velicoraptor",
+    "Rarity": "Legendary",
+    "Status": "Keep",
+    "Reason": "Rider sits at neck/back base with visible torso and carrying body beneath. Back ridge is close behind rider, a presentation caution; no major saddle obstruction observed across mutations."
+  },
+  {
+    "Index": 150,
+    "Species": "YI_QI",
+    "Rarity": "Legendary",
+    "Status": "Keep after fix",
+    "Reason": "Default rider hidden among wing arms/body. Rear raised saddle (0,.25,.12) uses upper rump behind wing roots and clears torso. Side/reverse checked; wings still partially occlude legs. All mutations re-ridden and three Legendary-size R6 cases passed.",
+    "Fix": "MountConfig.SeatOverrides.YI_QI=Vector3.new(0,.25,.12)",
+    "Alternates": [
+      "150-before-walk.jpg",
+      "150-attempt1.jpg",
+      "150-attempt1-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 151,
+    "Species": "Amphiptere",
+    "Rarity": "Mythic",
+    "Status": "Keep",
+    "Reason": "Existing low back saddle supports rider behind wing roots on broad curved serpent body. Torso clear in all mutations at 3.5x. Wings partly occlude legs, a presentation caution."
+  },
+  {
+    "Index": 152,
+    "Species": "GRIFFIN",
+    "Rarity": "Mythic",
+    "Status": "Keep",
+    "Reason": "Quadruped back supports rider behind head/neck and between wing roots. Torso readable across mutations at 3.5x; raised wings partially occlude lower rider."
+  },
+  {
+    "Index": 153,
+    "Species": "HYDRA",
+    "Rarity": "Mythic",
+    "Status": "Recommend excluding from riding",
+    "Reason": "User explicitly confirmed HYDRA is unsuitable for riding (2026-10-18). Default seat embeds rider in neck; rear trial (0,-.12,.06) floats above narrow low carrying body. Keep for collection/garden use unless separately redesigned.",
+    "Fix": "User-confirmed exclusion recommendation. Trial rejected; original automatic point restored live. No asset deletion or production seat override.",
+    "Alternates": [
+      "153-attempt1.jpg"
+    ],
+    "DecisionAuthority": "Explicit user instruction: hydra is not suitable for pet riding"
+  },
+  {
+    "Index": 154,
+    "Species": "KRAKEN",
+    "Rarity": "Mythic",
+    "Status": "Keep after fix",
+    "Reason": "Default rider embedded in mantle side. Raised normalized saddle to (0,.50,0), supported by broad mantle crown clear of tentacles. All mutations re-ridden; three Mythic-size R6 checks passed. This is stylized mantle-roof riding rather than a conventional back saddle.",
+    "Fix": "MountConfig.SeatOverrides.KRAKEN=Vector3.new(0,.50,0)",
+    "Alternates": [
+      "154-before-walk.jpg",
+      "154-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 155,
+    "Species": "Lindworm",
+    "Rarity": "Mythic",
+    "Status": "Keep after fix",
+    "Reason": "Original seat embedded at neck base. Rear point (0,-.12,.06) uses raised body hump, clearing neck and horns. All mutations re-ridden; three Mythic-size R6 cases passed. Borderline presentation: low serpentine hump saddle should receive user art review; unlike HYDRA trial it has visible raised support.",
+    "Fix": "MountConfig.SeatOverrides.Lindworm=Vector3.new(0,-.12,.06)",
+    "Alternates": [
+      "155-before-walk.jpg",
+      "155-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 156,
+    "Species": "LEVIATHAN",
+    "Rarity": "Ancient",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Extremely long thin body becomes small under rider at requested 3.5x longest dimension. Original saddle beyond head; rear trial (0,.28,-.25) leaves rider on narrow spiked front body with little supporting surface. Recommend broader carrying body/saddle redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "156-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 157,
+    "Species": "CALADRIUS",
+    "Rarity": "Divine",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Wing-dominated sizing leaves small upright carrying core. Raised trial (0,.14,-.08) remains among wing roots, with lower rider surrounded/occluded through flap cycle. Recommend body-proportion/carry-pose redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "157-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 158,
+    "Species": "PEGASUS",
+    "Rarity": "Divine",
+    "Status": "Keep after fix",
+    "Reason": "Rear saddle (0,.08,.16) uses actual horse back behind wing roots. Higher trials floated and were rejected. Side/reverse checked; all mutations re-ridden and three Divine-size R6 checks passed. Strong presentation caution: raised wings can substantially hide rider from side angles; user art review recommended.",
+    "Fix": "MountConfig.SeatOverrides.PEGASUS=Vector3.new(0,.08,.16)",
+    "Alternates": [
+      "158-before-walk.jpg",
+      "158-attempt1.jpg",
+      "158-attempt2.jpg",
+      "158-attempt2-reverse.jpg",
+      "158-attempt3.jpg",
+      "158-attempt3-reverse.jpg"
+    ]
+  },
+  {
+    "Index": 159,
+    "Species": "QILIN",
+    "Rarity": "Divine",
+    "Status": "Keep",
+    "Reason": "Quadruped back supports rider behind long neck and ahead of most dorsal ridge. Torso clear across mutations at 3.5x; back ridge proximity remains a presentation caution."
+  },
+  {
+    "Index": 160,
+    "Species": "Dullahan",
+    "Rarity": "Void",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Existing mounted armor/cape and scythe assembly crowds player saddle area. Default hides rider; rear/lower trial (0,.18,.15) leaves avatar awkwardly offset around existing assembly. Scythe-dominated 4x bounds also leave small horse core. Recommend a horse-only riding variant/remodeled saddle or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "160-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 161,
+    "Species": "GARGOYLE_BAT",
+    "Rarity": "Void",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright humanoid body lacks horizontal carrying back. Default rider embedded in chest; raised rear trial (0,.30,.20) hides rider among wing roots. Needs dedicated carry pose/model redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "161-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 162,
+    "Species": "MOTHMAN",
+    "Rarity": "Void",
+    "Status": "Recommend excluding from riding",
+    "Reason": "Upright humanoid core and large folded wings lack horizontal carrying back. Raised rear trial (0,.30,.20) floats behind shoulders or hides rider in wings. Recommend dedicated carrying pose/model redesign or collection/garden use.",
+    "Fix": "Trial rejected; original automatic point restored live. No production override or deletion.",
+    "Alternates": [
+      "162-attempt1.jpg"
+    ]
+  },
+  {
+    "Index": 163,
+    "Species": "CLASSICDRAGON",
+    "Rarity": "Celestial",
+    "Status": "Keep after fix",
+    "Reason": "Original saddle hid rider at wing roots. Forward-neck saddle (0,.12,-.18) uses broad neck base ahead of roots; high and rear trials rejected for float/poor contact. All mutations re-ridden and three Celestial-size R6 checks passed. Strong presentation caveat: large wings still hide rider from some side angles; art/wing-pose review recommended.",
+    "Fix": "MountConfig.SeatOverrides.CLASSICDRAGON=Vector3.new(0,.12,-.18)",
+    "Alternates": [
+      "163-before-walk.jpg",
+      "163-attempt1.jpg",
+      "163-attempt2.jpg",
+      "163-attempt3.jpg"
+    ]
+  },
+  {
+    "Index": 164,
+    "Species": "WYVERN",
+    "Rarity": "Celestial",
+    "Status": "Keep after fix",
+    "Reason": "Forward-neck saddle (0,.12,-.18) improves support ahead of wing roots. Higher/rear trials rejected for float or poor back contact. Side/reverse checked; all mutations re-ridden and three Celestial-size R6 checks passed. Strong presentation caveat: wings still occlude rider from some side angles; art/wing-pose review recommended.",
+    "Fix": "MountConfig.SeatOverrides.WYVERN=Vector3.new(0,.12,-.18)",
+    "Alternates": [
+      "164-before-walk.jpg",
+      "164-attempt1.jpg",
+      "164-attempt1-reverse.jpg",
+      "164-attempt2.jpg",
+      "164-attempt3.jpg",
+      "164-attempt3-reverse.jpg"
+    ]
+  }
+]

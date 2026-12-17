@@ -1,0 +1,1974 @@
+{
+  "models": 164,
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "ChowChow Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MICRORAPTOR Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CoralGoby Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "hawkfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Elephant Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "archerfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Binturong Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Frog Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Capybara Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "wobbegong Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mamoth Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Boxfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Seahorse Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mosasaurus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Albatross Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Unicorn Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Chupacabra Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Ostrich Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Serval Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "tuna Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Triceratops Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Australian Cattle Dog Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Great Dane Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Caracal Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Crab Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HYDRA Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GARGOYLE_BAT Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Shoebill Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Anglerfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kappa Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MOTHMAN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "KRAKEN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ARGENTAVIS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cow Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Blobfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ROC Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "QUETZALCOATLUS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Hyena Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cassowary Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Spinosaurus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "YI_QI Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Hamster Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jellyfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "sailfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Emu Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Wrasse Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Seal Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bunyip Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GRIFFIN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cavalier King Charles Spaniel Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MINOTAUR Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Koala Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "cowfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Pony Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "AZHDARCHID Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Boston Terrier Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bull Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PLESIOSAUR Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "STEGOSAURUS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "LEVIATHAN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Aardvark Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HARPY Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PEGASUS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "TripleCobra Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PTERANODON Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Owl Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Gorilla Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "STYMPHALIANBIRD Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Horse Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Velicoraptor Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ARCHAEOPTERYX Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CLASSICDRAGON Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Whale Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CALADRIUS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Crocodile Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Zebra Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "QILIN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "THUNDERBIRD Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "WINGED_IMP Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "English Bulldog Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PTERODACTYL Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "WYVERN Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Dullahan Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SABER_TOOTHED_TIGER Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GiantIsopod Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Nautilus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lionfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Shark Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HoneyBadger Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Papillon Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lindworm Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "DIMETRODON Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CERBERUS Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "T-Rex Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Fenrir Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jackalope Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Raiju Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Brachiosaurus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jackal Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "DumboOctopus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SIMURGH Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Surgeonfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Akita Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Wolf Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Gallimimus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Tanuki Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mandarinfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Quokka Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Fossa Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Llama Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GuiennaPig Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "BichonFrise Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Goat Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Maltese Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Pigeon Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Polar Bear Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SecretaryBird Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kookaburra Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_MOTH Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Regal Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Goldfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "stingray Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Snail Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Butterflyfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "pufferfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lizard Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GARUDA Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Parrot Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Chicken Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GoldenRetriver Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Badger Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Anteater Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cat Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bat Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bear Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_DRAGONFLY Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Muscovy Duck Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bunny Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "barracuda Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "trumpet Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Moorish idol Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cobra Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Yak Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kitsune Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Turtle Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MANTICORE Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "COCKATRICE Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Ankylosaurus Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Snake Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SPHINX Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CHIREMA Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Tiger Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lion Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MEGALODON Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "FangtoothFish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cuttlefish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Swordfish Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MantisShrimp Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "LeafySeaDragon Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GoblinShark Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Amphiptere Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kangaroo Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Dingo Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Giraffee Idle moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ChowChow Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MICRORAPTOR Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CoralGoby Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "hawkfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Elephant Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "archerfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Binturong Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Frog Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Capybara Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "wobbegong Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mamoth Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Boxfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Seahorse Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mosasaurus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Albatross Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Unicorn Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Chupacabra Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Ostrich Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Serval Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "tuna Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Triceratops Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Australian Cattle Dog Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Great Dane Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Caracal Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Crab Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HYDRA Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GARGOYLE_BAT Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Shoebill Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Anglerfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kappa Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MOTHMAN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "KRAKEN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ARGENTAVIS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cow Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Blobfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ROC Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "QUETZALCOATLUS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Hyena Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cassowary Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Spinosaurus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "YI_QI Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Hamster Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jellyfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "sailfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Emu Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Wrasse Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Seal Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bunyip Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GRIFFIN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cavalier King Charles Spaniel Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MINOTAUR Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Koala Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "cowfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Pony Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "AZHDARCHID Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Boston Terrier Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bull Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PLESIOSAUR Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "STEGOSAURUS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "LEVIATHAN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Aardvark Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HARPY Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PEGASUS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "TripleCobra Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PTERANODON Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Owl Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Gorilla Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "STYMPHALIANBIRD Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Horse Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Velicoraptor Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ARCHAEOPTERYX Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CLASSICDRAGON Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Whale Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CALADRIUS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Crocodile Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Zebra Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "QILIN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "THUNDERBIRD Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "WINGED_IMP Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "English Bulldog Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PTERODACTYL Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "WYVERN Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Dullahan Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SABER_TOOTHED_TIGER Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GiantIsopod Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Nautilus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lionfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Shark Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "HoneyBadger Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Papillon Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lindworm Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "DIMETRODON Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CERBERUS Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "T-Rex Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Fenrir Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jackalope Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Raiju Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Brachiosaurus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Jackal Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "DumboOctopus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SIMURGH Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Surgeonfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Akita Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Wolf Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Gallimimus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Tanuki Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Mandarinfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Quokka Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Fossa Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Llama Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GuiennaPig Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "BichonFrise Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Goat Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Maltese Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Pigeon Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Polar Bear Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SecretaryBird Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kookaburra Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_MOTH Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Regal Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Goldfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "stingray Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Snail Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Butterflyfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "pufferfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lizard Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GARUDA Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Parrot Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Chicken Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GoldenRetriver Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Badger Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Anteater Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cat Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bat Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bear Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_DRAGONFLY Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Muscovy Duck Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Bunny Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "barracuda Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "trumpet Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Moorish idol Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cobra Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Yak Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kitsune Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Turtle Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MANTICORE Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "COCKATRICE Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Ankylosaurus Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Snake Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "SPHINX Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "CHIREMA Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Tiger Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Lion Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MEGALODON Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "FangtoothFish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Cuttlefish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Swordfish Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "MantisShrimp Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "LeafySeaDragon Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "GoblinShark Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Amphiptere Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Kangaroo Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Dingo Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "Giraffee Walk moves bones"
+    },
+    {
+      "passed": true,
+      "name": "ChowChow returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MICRORAPTOR returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "CoralGoby returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "hawkfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Elephant returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "archerfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Binturong returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Frog returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Capybara returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "wobbegong returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Mamoth returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Boxfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Seahorse returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Mosasaurus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Albatross returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Unicorn returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Chupacabra returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Ostrich returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Serval returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "tuna returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Triceratops returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Australian Cattle Dog returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Great Dane returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Caracal returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Crab returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "HYDRA returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GARGOYLE_BAT returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Shoebill returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Anglerfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Kappa returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MOTHMAN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "KRAKEN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "ARGENTAVIS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cow returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Blobfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "ROC returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "QUETZALCOATLUS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Hyena returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cassowary returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Spinosaurus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "YI_QI returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Hamster returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Jellyfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "sailfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Emu returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Wrasse returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Seal returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Bunyip returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GRIFFIN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cavalier King Charles Spaniel returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MINOTAUR returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Koala returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "cowfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Pony returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "AZHDARCHID returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Boston Terrier returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Bull returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PLESIOSAUR returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "STEGOSAURUS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "LEVIATHAN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Aardvark returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "HARPY returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PEGASUS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "TripleCobra returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PTERANODON returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Owl returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Gorilla returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "STYMPHALIANBIRD returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Horse returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Velicoraptor returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "ARCHAEOPTERYX returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "CLASSICDRAGON returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Whale returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "CALADRIUS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Crocodile returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Zebra returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "QILIN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "THUNDERBIRD returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "WINGED_IMP returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "English Bulldog returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PTERODACTYL returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "WYVERN returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Dullahan returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "SABER_TOOTHED_TIGER returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GiantIsopod returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Nautilus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Lionfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Shark returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "HoneyBadger returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Papillon returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Lindworm returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "DIMETRODON returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "CERBERUS returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "T-Rex returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Fenrir returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Jackalope returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Raiju returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Brachiosaurus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Jackal returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "DumboOctopus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "SIMURGH returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Surgeonfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Akita returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Wolf returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Gallimimus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Tanuki returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Mandarinfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Quokka returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Fossa returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Llama returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GuiennaPig returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "BichonFrise returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Goat returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Maltese returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Pigeon returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Polar Bear returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "SecretaryBird returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Kookaburra returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_MOTH returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Regal returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Goldfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "stingray returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Snail returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Butterflyfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "pufferfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Lizard returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GARUDA returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Parrot returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Chicken returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GoldenRetriver returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Badger returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Anteater returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cat returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Bat returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Bear returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "PREHISTORIC_DRAGONFLY returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Muscovy Duck returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Bunny returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "barracuda returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "trumpet returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Moorish idol returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cobra returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Yak returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Kitsune returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Turtle returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MANTICORE returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "COCKATRICE returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Ankylosaurus returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Snake returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "SPHINX returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "CHIREMA returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Tiger returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Lion returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MEGALODON returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "FangtoothFish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Cuttlefish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Swordfish returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "MantisShrimp returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "LeafySeaDragon returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "GoblinShark returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Amphiptere returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Kangaroo returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Dingo returns to Idle"
+    },
+    {
+      "passed": true,
+      "name": "Giraffee returns to Idle"
+    }
+  ]
+}

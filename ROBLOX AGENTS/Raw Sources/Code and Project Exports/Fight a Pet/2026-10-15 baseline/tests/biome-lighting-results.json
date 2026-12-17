@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "clock": 17.29972267150879,
+      "passed": true,
+      "stage": 5,
+      "haze": 2
+    },
+    {
+      "clock": 12,
+      "passed": true,
+      "stage": 6,
+      "haze": 2.4000000953674316
+    },
+    {
+      "clock": 15,
+      "passed": true,
+      "stage": 10,
+      "haze": 1.100000023841858
+    }
+  ],
+  "serverLightingUnchanged": true
+}

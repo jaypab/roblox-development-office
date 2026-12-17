@@ -1,0 +1,899 @@
+[
+  {
+    "Index": 1,
+    "Walk": {
+      "1": {
+        "BoneAngle": 0.4325859248638153,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Normal",
+        "Speed": 27.89845848083496,
+        "Mode": "Procedural",
+        "RiderError": 9.5367431640625e-07,
+        "Displacement": 19.242218017578125
+      },
+      "2": {
+        "BoneAngle": 0.5519005060195923,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Gold",
+        "Speed": 27.898456573486328,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 19.242218017578125
+      },
+      "3": {
+        "BoneAngle": 0.6143826246261597,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Diamond",
+        "Speed": 27.89847183227539,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 19.24222183227539
+      }
+    },
+    "Idle": {
+      "1": {
+        "BoneAngle": 0.030025461688637733,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.029989702627062798,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.029902111738920212,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      }
+    },
+    "Species": "ARCHAEOPTERYX",
+    "Variants": {
+      "1": {
+        "Seat": {
+          "1": -1.6421928027253593e-16,
+          "2": -0.6016278266906738,
+          "3": -2.3138561248779297
+        },
+        "Tier": "Normal",
+        "Authored": false,
+        "Size": {
+          "1": 21.89700698852539,
+          "2": 12.775056838989258,
+          "3": 18.1196231842041
+        }
+      },
+      "2": {
+        "Seat": {
+          "1": -1.6421928027253593e-16,
+          "2": -0.6016278266906738,
+          "3": -2.3138561248779297
+        },
+        "Tier": "Gold",
+        "Authored": false,
+        "Size": {
+          "1": 21.89700698852539,
+          "2": 12.775056838989258,
+          "3": 18.1196231842041
+        }
+      },
+      "3": {
+        "Seat": {
+          "1": -1.6421928027253593e-16,
+          "2": -0.6016278266906738,
+          "3": -2.3138561248779297
+        },
+        "Tier": "Diamond",
+        "Authored": false,
+        "Size": {
+          "1": 21.89700698852539,
+          "2": 12.775056838989258,
+          "3": 18.1196231842041
+        }
+      }
+    },
+    "InitialIdle": {
+      "1": {
+        "BoneAngle": 0.030025461688637733,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.029989702627062798,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.029902111738920212,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 0
+      }
+    },
+    "Stopped": {
+      "1": {
+        "BoneAngle": 0.32836395502090454,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.577667236328125
+      },
+      "2": {
+        "BoneAngle": 0.4005340337753296,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.5776519775390625
+      },
+      "3": {
+        "BoneAngle": 0.42694413661956787,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.5776519775390625
+      }
+    }
+  },
+  {
+    "Index": 2,
+    "Walk": {
+      "1": {
+        "BoneAngle": 0.5954886078834534,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Normal",
+        "Speed": 27.689369201660156,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 25.665210723876953
+      },
+      "2": {
+        "BoneAngle": 0.6910293102264404,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Gold",
+        "Speed": 27.689369201660156,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 25.66520881652832
+      },
+      "3": {
+        "BoneAngle": 0.7481515407562256,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Diamond",
+        "Speed": 27.689271926879883,
+        "Mode": "Procedural",
+        "RiderError": 7.62939453125e-06,
+        "Displacement": 25.665206909179688
+      }
+    },
+    "Idle": {
+      "1": {
+        "BoneAngle": 0.03379194065928459,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.03354048728942871,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.033236950635910034,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      }
+    },
+    "Species": "ARGENTAVIS",
+    "Variants": {
+      "1": {
+        "Seat": {
+          "1": -1.3893805999032338e-06,
+          "2": 0.08101272583007812,
+          "3": -0.8742948174476624
+        },
+        "Tier": "Normal",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 10.92671012878418,
+          "3": 11.789472579956055
+        }
+      },
+      "2": {
+        "Seat": {
+          "1": -1.3893805999032338e-06,
+          "2": 0.08101272583007812,
+          "3": -0.8742948174476624
+        },
+        "Tier": "Gold",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 10.926709175109863,
+          "3": 11.789472579956055
+        }
+      },
+      "3": {
+        "Seat": {
+          "1": -1.3893805999032338e-06,
+          "2": 0.08101272583007812,
+          "3": -0.8742948174476624
+        },
+        "Tier": "Diamond",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 10.926709175109863,
+          "3": 11.789472579956055
+        }
+      }
+    },
+    "InitialIdle": {
+      "1": {
+        "BoneAngle": 0.03379194065928459,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.03354048728942871,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.033236950635910034,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      }
+    },
+    "Stopped": {
+      "1": {
+        "BoneAngle": 0.29939040541648865,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.34067535400390625
+      },
+      "2": {
+        "BoneAngle": 0.19320234656333923,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.3406829833984375
+      },
+      "3": {
+        "BoneAngle": 0.16342408955097198,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.340667724609375
+      }
+    }
+  },
+  {
+    "Index": 3,
+    "Walk": {
+      "1": {
+        "BoneAngle": 0.5924144387245178,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Normal",
+        "Speed": 27.848005294799805,
+        "Mode": "Procedural",
+        "RiderError": 4.76837158203125e-07,
+        "Displacement": 27.109012603759766
+      },
+      "2": {
+        "BoneAngle": 0.659630537033081,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Gold",
+        "Speed": 27.847970962524414,
+        "Mode": "Procedural",
+        "RiderError": 4.76837158203125e-07,
+        "Displacement": 27.109012603759766
+      },
+      "3": {
+        "BoneAngle": 0.7423018217086792,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Diamond",
+        "Speed": 27.848037719726562,
+        "Mode": "Procedural",
+        "RiderError": 4.76837158203125e-07,
+        "Displacement": 27.109004974365234
+      }
+    },
+    "Idle": {
+      "1": {
+        "BoneAngle": 0.034170884639024734,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      },
+      "2": {
+        "BoneAngle": 0.033197466284036636,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      },
+      "3": {
+        "BoneAngle": 0.032176122069358826,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      }
+    },
+    "Species": "AZHDARCHID",
+    "Variants": {
+      "1": {
+        "Seat": {
+          "1": -4.772078909809352e-07,
+          "2": -0.9785646200180054,
+          "3": 3.069589376449585
+        },
+        "Tier": "Normal",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 8.853202819824219,
+          "3": 13.057649612426758
+        }
+      },
+      "2": {
+        "Seat": {
+          "1": -4.772078909809352e-07,
+          "2": -0.9785646200180054,
+          "3": 3.069589376449585
+        },
+        "Tier": "Gold",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 8.853202819824219,
+          "3": 13.057649612426758
+        }
+      },
+      "3": {
+        "Seat": {
+          "1": -4.772078909809352e-07,
+          "2": -0.9785646200180054,
+          "3": 3.069589376449585
+        },
+        "Tier": "Diamond",
+        "Authored": false,
+        "Size": {
+          "1": 21.897008895874023,
+          "2": 8.853202819824219,
+          "3": 13.057649612426758
+        }
+      }
+    },
+    "InitialIdle": {
+      "1": {
+        "BoneAngle": 0.034170884639024734,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      },
+      "2": {
+        "BoneAngle": 0.033197466284036636,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      },
+      "3": {
+        "BoneAngle": 0.032176122069358826,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 6.103701889514923e-05,
+        "Displacement": 4.76837158203125e-07
+      }
+    },
+    "Stopped": {
+      "1": {
+        "BoneAngle": 0.26851412653923035,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.2750701904296875
+      },
+      "2": {
+        "BoneAngle": 0.18303701281547546,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.4836273193359375e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.2750701904296875
+      },
+      "3": {
+        "BoneAngle": 0.07685614377260208,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.543231964111328e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0.2750701904296875
+      }
+    }
+  },
+  {
+    "Index": 4,
+    "Walk": {
+      "1": {
+        "BoneAngle": 0.579736590385437,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Normal",
+        "Speed": 28.01453971862793,
+        "Mode": "Procedural",
+        "RiderError": 9.5367431640625e-07,
+        "Displacement": 18.94854164123535
+      },
+      "2": {
+        "BoneAngle": 0.6180423498153687,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Gold",
+        "Speed": 28.014490127563477,
+        "Mode": "Procedural",
+        "RiderError": 3.932099843950709e-06,
+        "Displacement": 18.948543548583984
+      },
+      "3": {
+        "BoneAngle": 0.7309433221817017,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Walk",
+        "AnimationReady": true,
+        "Walking": true,
+        "Tier": "Diamond",
+        "Speed": 28.014488220214844,
+        "Mode": "Procedural",
+        "RiderError": 3.932099843950709e-06,
+        "Displacement": 18.95779800415039
+      }
+    },
+    "Idle": {
+      "1": {
+        "BoneAngle": 0.025065232068300247,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.025727154687047005,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.026367951184511185,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 6.103515625e-05
+      }
+    },
+    "Species": "Aardvark",
+    "Variants": {
+      "1": {
+        "Seat": {
+          "1": 0,
+          "2": 3.965811014175415,
+          "3": 0.1313820481300354
+        },
+        "Tier": "Normal",
+        "Authored": false,
+        "Size": {
+          "1": 8.313443183898926,
+          "2": 9.442407608032227,
+          "3": 21.89700698852539
+        }
+      },
+      "2": {
+        "Seat": {
+          "1": 0,
+          "2": 3.965811014175415,
+          "3": 0.1313820481300354
+        },
+        "Tier": "Gold",
+        "Authored": false,
+        "Size": {
+          "1": 8.313443183898926,
+          "2": 9.442407608032227,
+          "3": 21.89700698852539
+        }
+      },
+      "3": {
+        "Seat": {
+          "1": 0,
+          "2": 3.965811014175415,
+          "3": 0.1313820481300354
+        },
+        "Tier": "Diamond",
+        "Authored": false,
+        "Size": {
+          "1": 8.313443183898926,
+          "2": 9.442407608032227,
+          "3": 21.89700698852539
+        }
+      }
+    },
+    "InitialIdle": {
+      "1": {
+        "BoneAngle": 0.025065232068300247,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Normal",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "2": {
+        "BoneAngle": 0.025727154687047005,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Gold",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 0
+      },
+      "3": {
+        "BoneAngle": 0.026367951184511185,
+        "RideLength": 0.9170833230018616,
+        "RidePlaying": true,
+        "PlatformStand": true,
+        "BoneTranslation": 0,
+        "State": "@Idle",
+        "AnimationReady": true,
+        "Walking": false,
+        "Tier": "Diamond",
+        "Speed": 5.424022674560547e-06,
+        "Mode": "Procedural",
+        "RiderError": 0,
+        "Displacement": 6.103515625e-05
+      }
+    }
+  }
+]

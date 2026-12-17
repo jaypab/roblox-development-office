@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "behaviorChecks": 128,
+  "studioPackageBuildSources": 72,
+  "podiums": 96,
+  "fixturesRemoved": true,
+  "normalServerAndClientEnabled": true
+}

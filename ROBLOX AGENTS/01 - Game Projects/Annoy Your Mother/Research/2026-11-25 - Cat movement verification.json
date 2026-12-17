@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-25",
+  "placeId": 105169976116855,
+  "scope": "Imported cat model wired as StarterCharacter; standard controls and camera",
+  "installed": true,
+  "sourceModelPreserved": true,
+  "animationSourceUnchanged": true,
+  "newGameScriptSources": 0,
+  "settings": "cat-settings.json",
+  "walk": {
+    "motorMotion": true,
+    "maxSpeed": 10.138181686401367,
+    "health": 100,
+    "samples": 30,
+    "tracks": [
+      {
+        "id": "http://www.roblox.com/asset/?id=180426354",
+        "length": 0.6666669845581055,
+        "playing": true
+      }
+    ],
+    "displacement": 19.794118881225586
+  },
+  "jump": {
+    "rise": 7.4871615171432495,
+    "sawJumpTrack": true,
+    "health": 100,
+    "landY": 1.375,
+    "useJumpPower": true,
+    "tracks": {
+      "http://www.roblox.com/asset/?id=180435571": true,
+      "http://www.roblox.com/asset/?id=125750702": true,
+      "http://www.roblox.com/asset/?id=180436148": true
+    },
+    "state": "Running",
+    "states": {
+      "Running": true,
+      "Landed": true,
+      "Freefall": true,
+      "Jumping": true
+    }
+  },
+  "camera": {
+    "subject": "Workspace.kuzezedev.Humanoid",
+    "type": "Custom",
+    "minZoom": 4,
+    "maxZoom": 14
+  },
+  "serverErrorsObserved": [],
+  "limits": [
+    "Movement and jump verified with controlled Humanoid input; physical keyboard path unverified after native user-input guard",
+    "No mobile/controller/multiplayer or obstacle/hiding tests",
+    "Imported legacy R6 clips play and motors move; final cat gait/art requires human review",
+    "Prototype uses the source white cat; Orange/Black skins and selection not implemented",
+    "No Mom, house, rounds, abilities, progression or reward systems in this step"
+  ],
+  "cleanup": {
+    "temporaryDemoScriptsPaused": 19,
+    "restored": 19,
+    "restorationMatchesBaseline": true,
+    "markersRemaining": 0,
+    "runtimeFixturesRemaining": false
+  },
+  "finalMode": "Edit",
+  "published": false,
+  "cloudSaveVerified": false,
+  "respawn": {
+    "currentPrototype": "cat-movement-v1",
+    "health": 100,
+    "result": {
+      "Player": "kuzezedev",
+      "Health": 100,
+      "Prototype": "cat-movement-v1",
+      "Done": true,
+      "Rig": "R6",
+      "NewCharacter": true
+    },
+    "errors": []
+  },
+  "cameraAfterRespawn": {
+    "subjectMatches": true,
+    "cameraType": "Custom",
+    "health": 100,
+    "prototype": "cat-movement-v1"
+  },
+  "localCheckpoint": "baseline, setup/restore workflow and configuration files; no full place binary saved",
+  "nativeSaveAttempt": "Download a Copy did not complete; native popup target guard stopped the attempt",
+  "initialProbe": "PlayerScripts.PlayerModule was absent in this Studio client; a waiting dependency probe was abandoned and replaced with a dependency-free runtime measurement",
+  "finalReadback": {
+    "prototypeChildren": 12,
+    "prototype": "cat-movement-v1",
+    "sourceModelParts": 12,
+    "settings": {
+      "CharacterWalkSpeed": 10,
+      "CharacterJumpPower": 50,
+      "CameraMaxZoomDistance": 14,
+      "LoadCharacterAppearance": false,
+      "CameraMinZoomDistance": 4,
+      "CharacterUseJumpPower": true
+    },
+    "restoreMarkersRemaining": 0,
+    "sourceAnimateUnchanged": true,
+    "sourcePreserved": true,
+    "packScripts": {
+      "1": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.ServerScriptService.UIPackServer"
+      },
+      "2": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.ServerScriptService.LeaderboardService"
+      },
+      "3": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.Roll.RollButton.RollEffects"
+      },
+      "4": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.Roll.RollButton.RollClickParticles"
+      },
+      "5": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.Roll.RollButton.ButtonBackground.InnerStroke.InnerStrokeAnimation"
+      },
+      "6": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.Roll.RollSpinner.SpinnerController"
+      },
+      "7": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.Roll.RollSpinner.GlowPulse"
+      },
+      "8": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.HUDController"
+      },
+      "9": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.PanelController"
+      },
+      "10": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.ServerSetup"
+      },
+      "11": {
+        "enabled": false,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.ServerSetup.HUDServer"
+      },
+      "12": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.Settings.SettingsController"
+      },
+      "13": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterGui.MainHUD.ShopMenu.ShopMenuController"
+      },
+      "14": {
+        "enabled": true,
+        "path": "Workspace.UIverse UI Pack.StarterPlayer - StarterPlayerScripts.UIPackClient"
+      },
+      "15": {
+        "enabled": false,
+        "path": "Workspace.UIverse UI Pack.README - START HERE"
+      },
+      "16": {
+        "enabled": true,
+        "path": "Workspace.UIverse Limited Store (Free).1 ➜ StarterGui.LimitedStore.StoreController"
+      },
+      "17": {
+        "enabled": true,
+        "path": "Workspace.UIverse Limited Store (Free).3 ➜ ServerScriptService.LimitedStoreDemo"
+      },
+      "18": {
+        "enabled": false,
+        "path": "Workspace.UIverse Limited Store (Free).READ ME"
+      },
+      "19": {
+        "enabled": true,
+        "path": "Workspace.UIverse Limited Store (Free).Installer"
+      }
+    },
+    "serverStorageQAFixture": false
+  }
+}

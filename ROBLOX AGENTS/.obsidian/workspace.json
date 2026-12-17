@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "0751c015259443d0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ed7691601e25f8f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5577ec0f6c00fd7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Game Projects/ANIME SOCCER/Sessions/2026-11-07 - Stadium field expansion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-07 - Stadium field expansion"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e57cf6935f7b0dc1",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbb92609a6fb6380",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c20cab04e25780b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f582b37020f56a4c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bd7586f6cf6044cd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "59d88e9b1b221b61",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e71539ffc158624",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e79c0bc31f7a08f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f6ad176e75e1856d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3937813c2402e95b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "217daf51bab48ef4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "dfac741406d9f481",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "4a3c648d6edb8f08",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5577ec0f6c00fd7b",
+  "lastOpenFiles": [
+    "00 - Knowledge Management/Development Log.md",
+    "05 - Shared Templates/Bug Report Template.md",
+    "Master Index.md",
+    "01 - Game Projects/Upgrade Your Robot/Decisions/2026-10-27 - Initial concept and design boundaries.md",
+    "01 - Game Projects/Upgrade Your Robot/Decisions",
+    "01 - Game Projects/Upgrade Your Robot/Visual References.md",
+    "01 - Game Projects/Upgrade Your Robot/Open Questions.md",
+    "01 - Game Projects/Upgrade Your Robot/Current State.md",
+    "01 - Game Projects/Upgrade Your Robot/UI UX Documentation.md",
+    "01 - Game Projects/Upgrade Your Robot/Game Design Document.md",
+    "01 - Game Projects/Upgrade Your Robot/Project Overview.md",
+    "01 - Game Projects/Upgrade Your Robot",
+    "Untitled.canvas",
+    "Untitled.base",
+    "2026-10-27.md",
+    "01 - Game Projects/Fight a Pet/Attachments/Ride Audit 2026-10-16/001-idle.jpg",
+    "Welcome.md",
+    "01 - Game Projects/Fight a Pet/Project Overview.md",
+    "00 - Knowledge Management/Vault Guide.md",
+    "00 - Knowledge Management/Knowledge Maintenance Workflow.md",
+    "00 - Knowledge Management/Knowledge Audit Log.md",
+    "00 - Knowledge Management/Decision Log.md",
+    "01 - Game Projects/Fight a Pet/Known Issues and Bugs.md",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/110-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/110-before-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/110-attempt2.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/110-attempt1.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/109-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/108-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/107-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/126-walk.jpg",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/126-attempt1.jpg",
+    "01 - Game Projects/Fight a Pet/Systems/Core Gameplay Loop.md",
+    "01 - Game Projects/Fight a Pet/Riding Review - Epic 2026-10-17.md",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-mantis-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/verification.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-puffer-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-parrot-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-nautilus-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-koala-kooka-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Attachments/Riding by Rarity 2026-10-17/Epic/uncommon-jelly-r6-results.json",
+    "01 - Game Projects/Fight a Pet/Systems/Backpack and Capacity Upgrades.md",
+    "01 - Game Projects/Fight a Pet/Development Roadmap.md",
+    "01 - Game Projects/Fight a Pet/Feature Backlog.md",
+    "01 - Game Projects/Fight a Pet/Game Design Document.md",
+    "01 - Game Projects/Fight a Pet/Map Presentation Fix 2026-10-17.md",
+    "01 - Game Projects/Fight a Pet/Decisions/2026-10-16 - Uniform hatch animations.md"
+  ]
+}

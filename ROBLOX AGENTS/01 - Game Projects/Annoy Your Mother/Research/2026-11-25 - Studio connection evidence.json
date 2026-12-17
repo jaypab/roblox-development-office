@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-25",
+  "placeName": "Annoy your mom",
+  "placeId": 105169976116855,
+  "universeId": 10778948306,
+  "mode": "Edit",
+  "inspection": "read only; no runtime playback test",
+  "cat": {
+    "path": "Workspace.Cat",
+    "rigType": "R6",
+    "primaryPart": "HumanoidRootPart",
+    "baseParts": 9,
+    "motor6Ds": 6,
+    "animationReferences": 9,
+    "animateScript": "Workspace.Cat.Animate",
+    "animateScriptEnabled": true,
+    "starterCharacterAssigned": false
+  },
+  "ui": {
+    "importRoots": [
+      "Workspace.UIverse UI Pack",
+      "Workspace.UIverse Limited Store (Free)"
+    ],
+    "liveStarterGuiHasMainHUD": false
+  },
+  "limits": [
+    "Workspace search limited to 90 results; no full-place audit",
+    "No animation loading, locomotion, gameplay or device tests",
+    "UI models imported; runtime UI installation not verified or performed"
+  ],
+  "gameChanges": false
+}

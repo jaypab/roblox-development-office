@@ -1,0 +1,1 @@
+{"content":[{"type":"text","text":"{\"cases\":[{\"Mutation\":\"Normal\",\"Species\":\"Swordfish\",\"Passed\":true,\"RiderError\":0},{\"Mutation\":\"Gold\",\"Species\":\"Swordfish\",\"Passed\":true,\"RiderError\":2.384185791015625e-7},{\"Mutation\":\"Diamond\",\"Species\":\"Swordfish\",\"Passed\":true,\"RiderError\":2.384185791015625e-7}],\"passed\":true}"}],"isError":false}

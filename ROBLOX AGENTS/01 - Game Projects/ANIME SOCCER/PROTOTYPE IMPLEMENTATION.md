@@ -1,0 +1,155 @@
+---
+type: system
+scope: project
+project: Blade Strikers
+status: active
+created: 2026-10-30
+updated: 2026-10-30
+tags:
+  - roblox
+  - project/blade-strikers
+---
+
+# Blade Strikers Prototype 0.1.1
+
+Built on 30 October 2026 in place 98732023665160 using GDD 0.1. The user authorized
+development, then requested a larger stadium and faster running with animation.
+The user deleted an unrelated morph pack that had produced FaceRemover errors.
+
+## Implemented systems
+
+- Namespaced shared/server/client Luau, replicated state and rate-limited action remotes.
+- Fifteen-second mode vote; six or ten random players from the whole server and equal teams.
+- Unselected players remain in the lobby, cannot act on the match ball and do not substitute.
+- Three-second kickoff, 240 seconds of regulation and first-goal overtime without a cap.
+- Goal detection checks the swept full-ball crossing, mouth width and crossbar height.
+- Three-second goal reset pauses regulation; eight-second results then a new vote.
+- Server-owned free ball; press F near/facing a loose/incoming ball to claim it.
+- Possessed ball follows automatically. Swing challenges knock opponents' balls loose.
+- Left mouse charge is measured on the server. A tap passes; hold/release shoots.
+- Character-facing aim, movement-direction dash, position/range/line-of-sight validation.
+- Custom Shift toggle with centered cursor, camera offset and character-facing update.
+- Session-only Fire, Water and Beast selection; cloned source effects and bounded client bursts.
+- Preserved Wooden_Sword mesh as an initial cosmetic sword and procedural swing presentation.
+- Match/vote/waiting/style/charge/cooldown/possession HUD and two stadium scoreboards.
+- 300 x 176 stud turf, four six-row covered stands, static audience and four floodlight towers.
+- Separate enlarged lobby. Boundaries and spawns use the enlarged field.
+- Running at 32 studs/second; installed avatar run clip 913376220 plays at Movement priority.
+  Playback follows speed and fades out when idle/in air.
+
+## Documented prototype choices
+
+These resolve implementation details for testing; they are not new permanent GDD rules.
+Vote ties choose randomly among currently available modes. If 5v5 becomes unavailable,
+3v3 is eligible with at least six players; below six the server waits. An empty team
+cancels the match without forfeit currency. Partial disconnects continue without
+substitutions. Deaths respawn the same participant. Late arrivals wait until next round.
+
+A free-ball sword swing strikes it directly and never claims possession. F claims it;
+a second F does not toggle control off. A 0.12-second release interval separates a
+knock-loose/shot from the next claim. Teammate-owned balls are not knocked loose.
+No-input dash uses character facing. Styles change in the lobby, with a Studio practice
+exception. Practice exists only in Studio with fewer than six players and is labeled;
+it is not a real 3v3/5v5 match. At six arrivals practice returns to official voting.
+
+Action defaults: 8-stud strike range, 7-stud control range, 0.65-second control cooldown,
+0.45-second swing cooldown, 0.18-second tap threshold, 1.15-second full charge,
+55-stud/second passes, 125-stud/second maximum shots, 3.8-stud dribble distance and
+78-stud/second dash for 0.2 seconds with 2.5-second recharge. These need human balance
+tests. A normal 32-stud/second run is always available; no separate sprint key is added.
+
+The server supports bounded optional BS_ Experience Config values for balance, with
+local fallbacks. No Creator Hub config or experiment was created. Missing/unavailable
+configs do not block startup. Balance snapshots are adopted between rounds.
+
+## Verification and evidence
+
+Forty isolated production MatchService/MatchRules checks passed for both modes,
+whole-server selection, surplus waiting, timer/reset flow, overtime, fallback modes
+and empty-team cancellation. Nineteen isolated BallService checks passed for control,
+dribbling, challenges, tap/charge limits, wall checks and swept goal boundaries.
+Both sets were rerun after field enlargement using current settings.
+
+Live single-client evidence includes F possession, tap launch near 55, charged launch
+near 125, directional Q dash, actual Fire/Water/Beast selections with live effect roots,
+score changes and goal resets. Shift Lock was checked on the live character; the
+account's native preference was Classic, so the prototype owns the toggle.
+Running samples measured 32 studs/second with the 0.625-second run clip playing at
+approximately 1.333x and full animation weight. It stopped when movement stopped.
+The latest output after the user deleted the morph pack contains prototype-ready and
+existing plugin messages, with no gameplay-script errors.
+
+Raw evidence is in exports/qa/verification-results.json and final session evidence.
+Fixture player pools and clocks do not establish real multi-client concurrency.
+Sources were compiled during installation and matched against workspace files.
+
+## Preservation and limitations
+
+Original MainHUD (1627 descendants), Lootbox (249), Roll (168), all 48 sword models and
+the original baseplate/spawn are in ServerStorage.BladeStrikersArchive. Original VFX
+library remains at 3839 descendants in ReplicatedStorage. No original UI script source
+was rewritten. The pre-polish world/scripts are retained in the archive. The generated
+arena has 1174 descendants; crowd figures are static parts without Humanoid AI.
+
+Still required: six- and ten-client playtests, possession races under latency, physical
+goal-edge checks in competition, movement/charge balance, lower-end device profiling,
+final sword-body animation/grip polish and final environment art. Current run-animation
+evidence is R15; R6 fallback and cross-client animation replication remain unverified.
+All-world persistence should be revisited as content grows. Shops, crates, currency,
+inventory persistence and monetization remain outside this milestone. No public
+release was performed. Studio save dispatch and completion evidence are recorded
+separately; a successful script write is not proof of cloud save completion.
+
+## Primary API references
+
+Checked 30 October 2026: [client-server validation](https://create.roblox.com/docs/scripting/security/client-server-boundary),
+[network ownership](https://create.roblox.com/docs/physics/network-ownership),
+[model streaming](https://create.roblox.com/docs/reference/engine/enums/ModelStreamingMode),
+[mouse behavior](https://create.roblox.com/docs/reference/engine/classes/UserInputService),
+[animation loading and replication](https://create.roblox.com/docs/reference/engine/classes/Animator/LoadAnimation),
+and [animation priority](https://create.roblox.com/docs/reference/engine/enums/AnimationPriority).
+
+Session: [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Playable prototype larger stadium and animated running]] · Accepted direction: [[01 - Game Projects/ANIME SOCCER/Decisions/2026-10-30 - Larger arena and faster animated running]].
+
+## [2026-10-30] Lightweight practice development
+Prototype **0.1.3** adds one-client AI practice: 2 default bots, 5 or off selectable. 49 match, 26 ball and 9 live bot lifecycle checks passed; 13 sources matched/compiled. **No further multi-client launches on this PC**, per the user after lag. Real client networking remains unverified. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Lightweight AI practice bots and gameplay fixes]] · [[01 - Game Projects/ANIME SOCCER/Decisions/2026-10-30 - Use practice bots after local client test lag]].
+
+## [2026-10-30] session | Body action presentation
+Prototype **0.1.4** layers strike/control/dash/charge body poses over running and idle, supporting the observed AnimationConstraint R15 player and Motor6D bots. 13 live presentation checks, 28 ball checks and 14 source/compile matches passed. Single-client bot testing remains the constraint. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Body action animation and pose cleanup]].
+
+## [2026-10-30] session | Charge input recovery
+Prototype **0.1.5** adds charge-input recovery and a shared four-second timeout: 16 charge, 49 match and 31 ball controlled checks passed; 15 sources compiled in Edit and seven changed/new sources matched their runtime copies. Real menu/focus/respawn integration remains unverified after an inconclusive automated input pass and detected user interaction. Single-client Play was left running, its temporary probe removed and timeout restored to four. This pass has not dispatched a cloud save. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Charge input recovery and one-client sample]].
+
+## [2026-10-30] session | Server character recovery
+Prototype **0.1.6** fixes server character-removal cleanup and idempotent sword equip. 22 isolated actor checks, 12 real one-client respawn checks, 49 match checks and 31 ball checks passed; all 15 sources compiled/matched. Waiting isolation and actual server respawn have evidence. Fixtures removed; Studio Edit / normal Test restored. Save to Roblox dispatched without publishing; cloud reopening not verified. Menu/focus input and real client networking remain open. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Waiting isolation and server character recovery]].
+
+## [2026-10-30] session | Starter style verification
+Build 0.1.6 starter styles passed 41 client effect/cleanup checks and 21 production server style-route checks; all nine real action events reached the one client. Equal-charge shot speeds matched across Fire, Water and Beast. Selected Fire/Water strike and Beast dash renders were inspected; full visual timing/input and real networking remain open. Production sources were unchanged. Temporary probes removed, bots restored to two, Fire selected, camera restored and Play ended. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Starter style action verification]].
+
+## [2026-10-30] session | Finite motion validation
+Build **0.1.7** rejects non-finite motion and invalid horizontal aim before competitive actions, and handles possession removed during validation. 25 spatial, 49 match, 32 ball, 22 actor and 21 style-route checks passed before the pause; normal one-client/two-bot practice observed 80 finite samples. On resume all 16 current sources compiled and exactly matched local files. Test evidence and HANDOFF.md now persisted. Save attempts were stopped by user-input guards, so cloud save dispatch remains pending. No multi-client launches, public release or changes to the observed preview rig. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Finite motion validation and resumed handoff]].
+
+## [2026-10-30] session | Match clock transitions
+Build **0.1.8** fixes results/overtime retaining old regulation time and restores four minutes for the next lobby/vote. Old copied source fails the new assertion; patched copy passes 59 controlled match checks. All 16 installed sources compile/match. User requested keeping Play running; no Play/Stop or native input was issued. Studio independently reported Edit before guarded installation. Rendered HUD validation and cloud save remain pending. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Match result and next-round clock fix]].
+
+## [2026-10-30] session | Sword charge hold refinement
+R15 held charge now uses a coiled eight-joint upper-body pose with breathing, smooth entry/recovery and an outgoing blend into the soccer swing. **22 live one-client checks**, 24 export-pose matches and two compiled/exact source matches passed. Runtime requires no uploaded ID; exportable BladeStriker_SwingHold is saved in the place. No place-save/publish claim; other-client visibility and human visual approval remain open. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-30 - Sword charge hold refinement]].
+
+
+## [2026-10-31] session | Uploaded animations and core-loop verification
+Permanent run **120898143155843** and swing **99983066858791** installed; hold **106147365412395** recorded while the verified gameplay FK sampler is retained. **70 one-client assertions + 17 controlled timing assertions passed** with the uploaded IDs; 20 sources compile/match after normalizing only line endings/trailing whitespace. The preceding same-day pass closed actual focus-loss cancellation and rendered clock/HUD gaps (171 controlled + 85 runtime assertions). Initial failed/inconclusive attempts remain in evidence. Studio Edit, no fixtures, no multi-client test or native UI action in the upload pass. **Cloud save/reopen, real-player transport, human feel/effect review and profiling remain open.** This supersedes earlier pending-ID/focus/clock-render claims at this stated single-client scope. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-31 - Uploaded animations and core loop verification]].
+
+
+## [2026-10-31] session | Per-style slash facing and bounded profile
+Slash placement now uses per-style yaw: **Fire/Water 180 degrees, Beast zero**. User confirmed "Yes, Beast looks correct" after the Beast-specific adjustment. **76 isolated geometry/actual-clone assertions passed; 20 sources compile/match**, no fixtures remain in Edit. The preceding 180-second sample cleared transient effects after recovery but actual bots peaked at five and focus/inputs changed; no controlled performance claim. Every future breathing/style must get its own facing check. Cloud save, real networking, full visual review and long-session/device tests remain open. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-31 - Per-style slash facing and bounded practice profile]]; [[01 - Game Projects/ANIME SOCCER/Decisions/2026-10-31 - Verify slash facing separately for every style]].
+
+
+## [2026-10-31] session | Visible starter effects and save follow-up
+Ctrl+S dispatched successfully; Studio tab returned to plain Blade Strikers. Independent cloud reopen remains unverified. **Nine staged early/mid/late captures reviewed**, showing all nine starter style/action combinations on light/dark surfaces: visible bursts and fading tails, no persistent late particle cloud. This closes the blank-capture limitation at staged-template scope; moving/crowded gameplay review remains open. All 20 sources compile and exactly match the slash checkpoint; preview fixtures removed, Edit retained, no extra clients or publish. User cannot arrange real-client testers yet and requests continued local checks. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-31 - Visible starter effects and save follow-up]].
+
+
+## [2026-10-31] session | Running slash, pursuit and authored dash
+User gameplay feedback implemented: **0.10 s server contact window**, **27 carrier / 32 ordinary speed**, authored **0.36 s R15 dash**, per-style direction-aligned dash VFX with neutral fallback. Original swing/hold/run preserved. **171 regressions, eight new contact/speed checks and 22 live dash checks passed**; final timing 17 rerun and 70 export poses match (max coefficient error 1.788e-7). All 21 sources compile; seven changed/new sources match disk. Numbers remain prototype tuning awaiting feel feedback. No publish/multi-client launch; latest cloud save/reopen not yet verified. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-31 - Running slash pursuit and authored dash]].
+
+## [2026-10-31] session | Replacement run and swing IDs
+Applied user replacement run **101098393425688** and swing **76720034641773**. Actual swing is **0.3 s**, Contact **5/30 s**; server timing follows it and client action lifetime uses the registry. Hold **106147365412395** preserved. **21 live checks + 25 server fixture checks passed**; three sources compile/match. No publishing or place save/reopen claim; second-client visibility remains open. [[01 - Game Projects/ANIME SOCCER/Sessions/2026-10-31 - Replacement run and swing animation IDs]].

@@ -1,0 +1,267 @@
+[
+  {
+    "class": "AlignOrientation",
+    "props": {
+      "AttributesSerialize": "",
+      "Name": "GuardianTurner",
+      "SerializedOverrides": ""
+    },
+    "path": "Workspace.Volcano.VolcanoIsland.SleepingVolkaris.RootPart.GuardianTurner",
+    "values": {
+      "AlignType": {
+        "t": 18,
+        "v": 5
+      },
+      "Attachment0": {
+        "t": 19,
+        "v": 28408
+      },
+      "Attachment1": {
+        "t": 19,
+        "v": -1
+      },
+      "CFrame": {
+        "t": 16,
+        "v": [
+          0.0,
+          0.0,
+          0.0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "Color": {
+        "t": 11,
+        "v": 23
+      },
+      "DefinesCapabilities": {
+        "t": 2,
+        "v": false
+      },
+      "Enabled": {
+        "t": 2,
+        "v": false
+      },
+      "MaxAngularVelocity": {
+        "t": 4,
+        "v": 4.188790321350098
+      },
+      "MaxTorque": {
+        "t": 4,
+        "v": Infinity
+      },
+      "Mode": {
+        "t": 18,
+        "v": 0
+      },
+      "Name": {
+        "t": 1,
+        "v": "GuardianTurner"
+      },
+      "PrimaryAxisOnly": {
+        "t": 2,
+        "v": false
+      },
+      "ReactionTorqueEnabled": {
+        "t": 2,
+        "v": false
+      },
+      "Responsiveness": {
+        "t": 4,
+        "v": 25.0
+      },
+      "RigidityEnabled": {
+        "t": 2,
+        "v": false
+      },
+      "Visible": {
+        "t": 2,
+        "v": false
+      }
+    },
+    "id": 28406,
+    "parent": 28363
+  },
+  {
+    "class": "AlignPosition",
+    "props": {
+      "AttributesSerialize": "",
+      "Name": "GuardianMover",
+      "SerializedOverrides": ""
+    },
+    "path": "Workspace.Volcano.VolcanoIsland.SleepingVolkaris.RootPart.GuardianMover",
+    "values": {
+      "ApplyAtCenterOfMass": {
+        "t": 2,
+        "v": false
+      },
+      "Attachment0": {
+        "t": 19,
+        "v": 28408
+      },
+      "Attachment1": {
+        "t": 19,
+        "v": -1
+      },
+      "Color": {
+        "t": 11,
+        "v": 194
+      },
+      "DefinesCapabilities": {
+        "t": 2,
+        "v": false
+      },
+      "Enabled": {
+        "t": 2,
+        "v": false
+      },
+      "ForceLimitMode": {
+        "t": 18,
+        "v": 0
+      },
+      "ForceRelativeTo": {
+        "t": 18,
+        "v": 2
+      },
+      "MaxAxesForce": {
+        "t": 14,
+        "v": [
+          10000.0,
+          10000.0,
+          10000.0
+        ]
+      },
+      "MaxForce": {
+        "t": 4,
+        "v": Infinity
+      },
+      "MaxVelocity": {
+        "t": 4,
+        "v": 85.0
+      },
+      "Mode": {
+        "t": 18,
+        "v": 0
+      },
+      "Name": {
+        "t": 1,
+        "v": "GuardianMover"
+      },
+      "Position": {
+        "t": 14,
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "ReactionForceEnabled": {
+        "t": 2,
+        "v": false
+      },
+      "Responsiveness": {
+        "t": 4,
+        "v": 25.0
+      },
+      "RigidityEnabled": {
+        "t": 2,
+        "v": false
+      },
+      "Visible": {
+        "t": 2,
+        "v": false
+      }
+    },
+    "id": 28407,
+    "parent": 28363
+  },
+  {
+    "class": "RigidConstraint",
+    "props": {
+      "AttributesSerialize": "",
+      "Name": "AccessoryRigidConstraint",
+      "SerializedOverrides": ""
+    },
+    "path": "Workspace.Functionals.InviteFriend.Bacons.GirlBacon.Kate Hair.Handle.AccessoryRigidConstraint",
+    "values": {
+      "Attachment0": {
+        "t": 19,
+        "v": 748
+      },
+      "Attachment1": {
+        "t": 19,
+        "v": 775
+      },
+      "Color": {
+        "t": 11,
+        "v": 194
+      },
+      "DefinesCapabilities": {
+        "t": 2,
+        "v": false
+      },
+      "Enabled": {
+        "t": 2,
+        "v": true
+      },
+      "Name": {
+        "t": 1,
+        "v": "AccessoryRigidConstraint"
+      },
+      "Visible": {
+        "t": 2,
+        "v": false
+      }
+    },
+    "id": 747,
+    "parent": 744
+  },
+  {
+    "class": "RigidConstraint",
+    "props": {
+      "AttributesSerialize": "",
+      "Name": "AccessoryRigidConstraint",
+      "SerializedOverrides": ""
+    },
+    "path": "Workspace.Functionals.InviteFriend.Bacons.BoyBacon.Pal Hair.Handle.AccessoryRigidConstraint",
+    "values": {
+      "Attachment0": {
+        "t": 19,
+        "v": 954
+      },
+      "Attachment1": {
+        "t": 19,
+        "v": 1001
+      },
+      "Color": {
+        "t": 11,
+        "v": 194
+      },
+      "DefinesCapabilities": {
+        "t": 2,
+        "v": false
+      },
+      "Enabled": {
+        "t": 2,
+        "v": true
+      },
+      "Name": {
+        "t": 1,
+        "v": "AccessoryRigidConstraint"
+      },
+      "Visible": {
+        "t": 2,
+        "v": false
+      }
+    },
+    "id": 953,
+    "parent": 952
+  }
+]

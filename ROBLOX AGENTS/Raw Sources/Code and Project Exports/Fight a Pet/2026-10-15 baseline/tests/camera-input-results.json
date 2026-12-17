@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Fallback camera active"
+    },
+    {
+      "passed": true,
+      "name": "Right drag locks pointer"
+    },
+    {
+      "passed": true,
+      "name": "Mouse horizontally rotates view"
+    },
+    {
+      "passed": true,
+      "name": "Horizontal orbit preserves pitch"
+    },
+    {
+      "passed": true,
+      "name": "Mouse vertically rotates view"
+    },
+    {
+      "passed": true,
+      "name": "Camera can look behind the player"
+    },
+    {
+      "passed": true,
+      "name": "Full 360-degree orbit returns to heading"
+    },
+    {
+      "passed": true,
+      "name": "Camera can look above horizon"
+    },
+    {
+      "passed": true,
+      "name": "Camera pitches down without flipping"
+    },
+    {
+      "passed": true,
+      "name": "Heading restored"
+    },
+    {
+      "passed": true,
+      "name": "Release restores cursor"
+    },
+    {
+      "passed": true,
+      "name": "Released pointer does not rotate camera"
+    },
+    {
+      "passed": true,
+      "name": "Scroll wheel zooms in"
+    },
+    {
+      "passed": true,
+      "name": "Scroll wheel zooms back out"
+    }
+  ]
+}

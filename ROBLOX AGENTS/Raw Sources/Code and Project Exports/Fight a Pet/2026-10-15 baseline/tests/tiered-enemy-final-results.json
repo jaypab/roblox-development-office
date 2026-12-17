@@ -1,0 +1,3531 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "StandardMobs tier 1 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Capybara"
+    },
+    {
+      "passed": true,
+      "name": "Classified Capybara"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Capybara"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cow"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cow"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cow"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Frog"
+    },
+    {
+      "passed": true,
+      "name": "Classified Frog"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Frog"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Classified Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Pony"
+    },
+    {
+      "passed": true,
+      "name": "Classified Pony"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Pony"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Classified Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Classified Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Goat"
+    },
+    {
+      "passed": true,
+      "name": "Classified Goat"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Goat"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Classified GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Classified Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Classified Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Classified Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Snail"
+    },
+    {
+      "passed": true,
+      "name": "Classified Snail"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Snail"
+    },
+    {
+      "passed": true,
+      "name": "StandardMobs tier 2 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Aardvark"
+    },
+    {
+      "passed": true,
+      "name": "Classified Aardvark"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Aardvark"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Australian Cattle Dog"
+    },
+    {
+      "passed": true,
+      "name": "Classified Australian Cattle Dog"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Australian Cattle Dog"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Binturong"
+    },
+    {
+      "passed": true,
+      "name": "Classified Binturong"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Binturong"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Boston Terrier"
+    },
+    {
+      "passed": true,
+      "name": "Classified Boston Terrier"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Boston Terrier"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Boxfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Boxfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Boxfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Caracal"
+    },
+    {
+      "passed": true,
+      "name": "Classified Caracal"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Caracal"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cavalier King Charles Spaniel"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cavalier King Charles Spaniel"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cavalier King Charles Spaniel"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog ChowChow"
+    },
+    {
+      "passed": true,
+      "name": "Classified ChowChow"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk ChowChow"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog CoralGoby"
+    },
+    {
+      "passed": true,
+      "name": "Classified CoralGoby"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk CoralGoby"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Crab"
+    },
+    {
+      "passed": true,
+      "name": "Classified Crab"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Crab"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Classified Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog English Bulldog"
+    },
+    {
+      "passed": true,
+      "name": "Classified English Bulldog"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk English Bulldog"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Fossa"
+    },
+    {
+      "passed": true,
+      "name": "Classified Fossa"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Fossa"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Classified GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Great Dane"
+    },
+    {
+      "passed": true,
+      "name": "Classified Great Dane"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Great Dane"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog HoneyBadger"
+    },
+    {
+      "passed": true,
+      "name": "Classified HoneyBadger"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk HoneyBadger"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Jackal"
+    },
+    {
+      "passed": true,
+      "name": "Classified Jackal"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Jackal"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Koala"
+    },
+    {
+      "passed": true,
+      "name": "Classified Koala"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Koala"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Kookaburra"
+    },
+    {
+      "passed": true,
+      "name": "Classified Kookaburra"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Kookaburra"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Nautilus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Nautilus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Nautilus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Owl"
+    },
+    {
+      "passed": true,
+      "name": "Classified Owl"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Owl"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Papillon"
+    },
+    {
+      "passed": true,
+      "name": "Classified Papillon"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Papillon"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Seahorse"
+    },
+    {
+      "passed": true,
+      "name": "Classified Seahorse"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Seahorse"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Turtle"
+    },
+    {
+      "passed": true,
+      "name": "Classified Turtle"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Turtle"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Wrasse"
+    },
+    {
+      "passed": true,
+      "name": "Classified Wrasse"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Wrasse"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Anteater"
+    },
+    {
+      "passed": true,
+      "name": "Classified Anteater"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Anteater"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Badger"
+    },
+    {
+      "passed": true,
+      "name": "Classified Badger"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Badger"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Bat"
+    },
+    {
+      "passed": true,
+      "name": "Classified Bat"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Bat"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cat"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cat"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cat"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GoldenRetriver"
+    },
+    {
+      "passed": true,
+      "name": "Classified GoldenRetriver"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GoldenRetriver"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Parrot"
+    },
+    {
+      "passed": true,
+      "name": "Classified Parrot"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Parrot"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog BichonFrise"
+    },
+    {
+      "passed": true,
+      "name": "Classified BichonFrise"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk BichonFrise"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Llama"
+    },
+    {
+      "passed": true,
+      "name": "Classified Llama"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Llama"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Maltese"
+    },
+    {
+      "passed": true,
+      "name": "Classified Maltese"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Maltese"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Classified Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog barracuda"
+    },
+    {
+      "passed": true,
+      "name": "Classified barracuda"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk barracuda"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog trumpet"
+    },
+    {
+      "passed": true,
+      "name": "Classified trumpet"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk trumpet"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Butterflyfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Butterflyfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Butterflyfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Goldfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Goldfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Goldfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Lizard"
+    },
+    {
+      "passed": true,
+      "name": "Classified Lizard"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Lizard"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Regal"
+    },
+    {
+      "passed": true,
+      "name": "Classified Regal"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Regal"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog pufferfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified pufferfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk pufferfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog stingray"
+    },
+    {
+      "passed": true,
+      "name": "Classified stingray"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk stingray"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cuttlefish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cuttlefish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cuttlefish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog FangtoothFish"
+    },
+    {
+      "passed": true,
+      "name": "Classified FangtoothFish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk FangtoothFish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GoblinShark"
+    },
+    {
+      "passed": true,
+      "name": "Classified GoblinShark"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GoblinShark"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog LeafySeaDragon"
+    },
+    {
+      "passed": true,
+      "name": "Classified LeafySeaDragon"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk LeafySeaDragon"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MantisShrimp"
+    },
+    {
+      "passed": true,
+      "name": "Classified MantisShrimp"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MantisShrimp"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Akita"
+    },
+    {
+      "passed": true,
+      "name": "Classified Akita"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Akita"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog DumboOctopus"
+    },
+    {
+      "passed": true,
+      "name": "Classified DumboOctopus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk DumboOctopus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Mandarinfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Mandarinfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Mandarinfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Surgeonfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Surgeonfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Surgeonfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Tanuki"
+    },
+    {
+      "passed": true,
+      "name": "Classified Tanuki"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Tanuki"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog archerfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified archerfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk archerfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog cowfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified cowfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk cowfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog hawkfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified hawkfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk hawkfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog sailfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified sailfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk sailfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog tuna"
+    },
+    {
+      "passed": true,
+      "name": "Classified tuna"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk tuna"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Classified wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "StandardMobs tier 3 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Classified Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Bull"
+    },
+    {
+      "passed": true,
+      "name": "Classified Bull"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Bull"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cassowary"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cassowary"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cassowary"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Elephant"
+    },
+    {
+      "passed": true,
+      "name": "Classified Elephant"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Elephant"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Emu"
+    },
+    {
+      "passed": true,
+      "name": "Classified Emu"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Emu"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Classified Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Gorilla"
+    },
+    {
+      "passed": true,
+      "name": "Classified Gorilla"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Gorilla"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Horse"
+    },
+    {
+      "passed": true,
+      "name": "Classified Horse"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Horse"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Hyena"
+    },
+    {
+      "passed": true,
+      "name": "Classified Hyena"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Hyena"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Kangaroo"
+    },
+    {
+      "passed": true,
+      "name": "Classified Kangaroo"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Kangaroo"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Classified Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Seal"
+    },
+    {
+      "passed": true,
+      "name": "Classified Seal"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Seal"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Serval"
+    },
+    {
+      "passed": true,
+      "name": "Classified Serval"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Serval"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Shark"
+    },
+    {
+      "passed": true,
+      "name": "Classified Shark"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Shark"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Shoebill"
+    },
+    {
+      "passed": true,
+      "name": "Classified Shoebill"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Shoebill"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog TripleCobra"
+    },
+    {
+      "passed": true,
+      "name": "Classified TripleCobra"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk TripleCobra"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Bear"
+    },
+    {
+      "passed": true,
+      "name": "Classified Bear"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Bear"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Lion"
+    },
+    {
+      "passed": true,
+      "name": "Classified Lion"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Lion"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Snake"
+    },
+    {
+      "passed": true,
+      "name": "Classified Snake"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Snake"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Classified Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Polar Bear"
+    },
+    {
+      "passed": true,
+      "name": "Classified Polar Bear"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Polar Bear"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog SecretaryBird"
+    },
+    {
+      "passed": true,
+      "name": "Classified SecretaryBird"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk SecretaryBird"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Classified Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Yak"
+    },
+    {
+      "passed": true,
+      "name": "Classified Yak"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Yak"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Swordfish"
+    },
+    {
+      "passed": true,
+      "name": "Classified Swordfish"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Swordfish"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Classified Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Crocodile"
+    },
+    {
+      "passed": true,
+      "name": "Classified Crocodile"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Crocodile"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Whale"
+    },
+    {
+      "passed": true,
+      "name": "Classified Whale"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Whale"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Classified Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Zebra"
+    },
+    {
+      "passed": true,
+      "name": "StandardMobs tier 4 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog ARGENTAVIS"
+    },
+    {
+      "passed": true,
+      "name": "Classified ARGENTAVIS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk ARGENTAVIS"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog AZHDARCHID"
+    },
+    {
+      "passed": true,
+      "name": "Classified AZHDARCHID"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk AZHDARCHID"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Classified SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GARGOYLE_BAT"
+    },
+    {
+      "passed": true,
+      "name": "Classified GARGOYLE_BAT"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GARGOYLE_BAT"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Classified GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Classified HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Kappa"
+    },
+    {
+      "passed": true,
+      "name": "Classified Kappa"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Kappa"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Kitsune"
+    },
+    {
+      "passed": true,
+      "name": "Classified Kitsune"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Kitsune"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MICRORAPTOR"
+    },
+    {
+      "passed": true,
+      "name": "Classified MICRORAPTOR"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MICRORAPTOR"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Classified MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Mamoth"
+    },
+    {
+      "passed": true,
+      "name": "Classified Mamoth"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Mamoth"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Mosasaurus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Mosasaurus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Mosasaurus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Classified PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PLESIOSAUR"
+    },
+    {
+      "passed": true,
+      "name": "Classified PLESIOSAUR"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PLESIOSAUR"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PTERANODON"
+    },
+    {
+      "passed": true,
+      "name": "Classified PTERANODON"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PTERANODON"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PTERODACTYL"
+    },
+    {
+      "passed": true,
+      "name": "Classified PTERODACTYL"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PTERODACTYL"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Classified QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog ROC"
+    },
+    {
+      "passed": true,
+      "name": "Classified ROC"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk ROC"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog STEGOSAURUS"
+    },
+    {
+      "passed": true,
+      "name": "Classified STEGOSAURUS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk STEGOSAURUS"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog STYMPHALIANBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Classified STYMPHALIANBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk STYMPHALIANBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Spinosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Spinosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Spinosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Classified Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Unicorn"
+    },
+    {
+      "passed": true,
+      "name": "Classified Unicorn"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Unicorn"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog YI_QI"
+    },
+    {
+      "passed": true,
+      "name": "Classified YI_QI"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk YI_QI"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Ankylosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Ankylosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Ankylosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Classified PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog PREHISTORIC_MOTH"
+    },
+    {
+      "passed": true,
+      "name": "Classified PREHISTORIC_MOTH"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk PREHISTORIC_MOTH"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Classified DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Jackalope"
+    },
+    {
+      "passed": true,
+      "name": "Classified Jackalope"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Jackalope"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Raiju"
+    },
+    {
+      "passed": true,
+      "name": "Classified Raiju"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Raiju"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Gallimimus"
+    },
+    {
+      "passed": true,
+      "name": "Classified Gallimimus"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Gallimimus"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog SIMURGH"
+    },
+    {
+      "passed": true,
+      "name": "Classified SIMURGH"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk SIMURGH"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog ARCHAEOPTERYX"
+    },
+    {
+      "passed": true,
+      "name": "Classified ARCHAEOPTERYX"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk ARCHAEOPTERYX"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Classified CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog QILIN"
+    },
+    {
+      "passed": true,
+      "name": "Classified QILIN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk QILIN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog THUNDERBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Classified THUNDERBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk THUNDERBIRD"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Velicoraptor"
+    },
+    {
+      "passed": true,
+      "name": "Classified Velicoraptor"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Velicoraptor"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog WINGED_IMP"
+    },
+    {
+      "passed": true,
+      "name": "Classified WINGED_IMP"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk WINGED_IMP"
+    },
+    {
+      "passed": true,
+      "name": "BossMobs tier 1 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Classified Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MINOTAUR"
+    },
+    {
+      "passed": true,
+      "name": "Classified MINOTAUR"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MINOTAUR"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Classified CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "BossMobs tier 2 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Bunyip"
+    },
+    {
+      "passed": true,
+      "name": "Classified Bunyip"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Bunyip"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Dullahan"
+    },
+    {
+      "passed": true,
+      "name": "Classified Dullahan"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Dullahan"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog GRIFFIN"
+    },
+    {
+      "passed": true,
+      "name": "Classified GRIFFIN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk GRIFFIN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog CHIREMA"
+    },
+    {
+      "passed": true,
+      "name": "Classified CHIREMA"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk CHIREMA"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Classified COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Classified MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog SPHINX"
+    },
+    {
+      "passed": true,
+      "name": "Classified SPHINX"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk SPHINX"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Fenrir"
+    },
+    {
+      "passed": true,
+      "name": "Classified Fenrir"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Fenrir"
+    },
+    {
+      "passed": true,
+      "name": "BossMobs tier 3 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Classified HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Classified KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog WYVERN"
+    },
+    {
+      "passed": true,
+      "name": "Classified WYVERN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk WYVERN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Amphiptere"
+    },
+    {
+      "passed": true,
+      "name": "Classified Amphiptere"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Amphiptere"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog MEGALODON"
+    },
+    {
+      "passed": true,
+      "name": "Classified MEGALODON"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk MEGALODON"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog Lindworm"
+    },
+    {
+      "passed": true,
+      "name": "Classified Lindworm"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk Lindworm"
+    },
+    {
+      "passed": true,
+      "name": "BossMobs tier 4 populated"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog LEVIATHAN"
+    },
+    {
+      "passed": true,
+      "name": "Classified LEVIATHAN"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk LEVIATHAN"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog T-Rex"
+    },
+    {
+      "passed": true,
+      "name": "Classified T-Rex"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk T-Rex"
+    },
+    {
+      "passed": true,
+      "name": "Normal catalog CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Classified CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Authored idle and distinct walk CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Scanned full normal pack",
+      "detail": 164
+    },
+    {
+      "passed": true,
+      "name": "Mutation variants rejected",
+      "detail": 330
+    },
+    {
+      "passed": true,
+      "name": "KRAKEN boss-only"
+    },
+    {
+      "passed": true,
+      "name": "CERBERUS boss-only"
+    },
+    {
+      "passed": true,
+      "name": "LEVIATHAN boss-only"
+    },
+    {
+      "passed": true,
+      "name": "MINOTAUR boss-only"
+    },
+    {
+      "passed": true,
+      "name": "CLASSICDRAGON boss-only"
+    },
+    {
+      "passed": true,
+      "name": "WYVERN boss-only"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry Gold"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry Diamond"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry Gold Snail"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry DiamondDragon"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry Snail_Gold"
+    },
+    {
+      "passed": true,
+      "name": "Reject variant ancestry Snail (Golden)"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 1"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 2"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 10"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 11"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 20"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 21"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 30"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 31"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 100"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 1000"
+    },
+    {
+      "passed": true,
+      "name": "Unbounded finite scaling 10001"
+    },
+    {
+      "passed": true,
+      "name": "Seeded selections remain in active tiers"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 1"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 1 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 1 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 1 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 1 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 1 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 1 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 1 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 1 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 1 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 1 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 1 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 1 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 1 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 1 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 1 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 1 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 1 Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 1 Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 1 Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 1 Chicken"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 1"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 1"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 2"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 2 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 2 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 2 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 2 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 2 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 2 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 2 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 2 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 2 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 2 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 2 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 2 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 2 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 2"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 2"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 3"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 3 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 3 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 3 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 3 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 3 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 3 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 3 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 3 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 3 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 3 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 3 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 3 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 3 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 3 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 3 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 3 GuiennaPig"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 3 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 3 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 3 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 3 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 3"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 3"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 4"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 4 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 4 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 4 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 4 Bunny"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 4 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 4 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 4 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 4 Cow"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 4 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 4 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 4 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 4 Pony"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 4 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 4 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 4 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 4 Hamster"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 4 Goat"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 4 Goat"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 4 Goat"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 4 Goat"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 4"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 4"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 5"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 5 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 5 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 5 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 5 Pigeon"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 5 Muscovy Duck"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 5 CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 5 CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 5 CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 5 CERBERUS"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 5"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 5"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 5"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 10"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10 Frog"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10 Quokka"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10 Snail"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10 Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10 Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10 Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10 Chupacabra"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 10"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 10"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 10"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 11"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 11 wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 11 wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 11 wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 11 wobbegong"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 11 Crab"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 11 Crab"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 11 Crab"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 11 Crab"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 11 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 11 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 11 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 11 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 11 Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 11 Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 11 Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 11 Anglerfish"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 11 Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 11 Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 11 Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 11 Dingo"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 11"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 11"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 15"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 15 Akita"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 15 Akita"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 15 Akita"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 15 Akita"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 15 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 15 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 15 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 15 Lionfish"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 15 Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 15 Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 15 Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 15 Moorish idol"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 15 Llama"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 15 Llama"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 15 Llama"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 15 Llama"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 15 COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 15 COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 15 COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 15 COCKATRICE"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 15"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 15"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 15"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 20"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 20 Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 20 Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 20 Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 20 Jellyfish"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 20 GiantIsopod"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 20 Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 20 Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 20 Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 20 Blobfish"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 20 MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 20 MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 20 MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 20 MANTICORE"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 20"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 20"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 20"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 21"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 21 Whale"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 21 Whale"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 21 Whale"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 21 Whale"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 21 Lion"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 21 Lion"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 21 Lion"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 21 Lion"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 21 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 21 Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 21 Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 21 Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 21 Zebra"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 21"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 21"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 25"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 25 Yak"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 25 Yak"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 25 Yak"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 25 Yak"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 25 Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 25 Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 25 Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 25 Albatross"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 25 Snake"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 25 Snake"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 25 Snake"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 25 Snake"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 25 Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 25 Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 25 Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 25 Tiger"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 25 HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 25 HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 25 HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 25 HYDRA"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 25"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 25"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 25"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 30"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 30 Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 30 Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 30 Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 30 Ostrich"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 30 Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 30 Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 30 Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 30 Giraffee"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 30 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 30 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 30 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 30 Cobra"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 30 Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 30 Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 30 Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 30 Wolf"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 30 KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 30 KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 30 KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 30 KRAKEN"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 30"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 30"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 30"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 31"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 31 Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 31 Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 31 Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 31 Brachiosaurus"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 31 PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 31 PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 31 PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 31 PEGASUS"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 31 Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 31 Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 31 Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 31 Triceratops"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 31 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 31"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 31"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 35"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 35 GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 35 GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 35 GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 35 GARUDA"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 35 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 35 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 35 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 35 PREHISTORIC_DRAGONFLY"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 35 SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 35 SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 35 SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 35 SABER_TOOTHED_TIGER"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 35 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 35 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 35 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 35 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 35 CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 35 CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 35 CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 35 CLASSICDRAGON"
+    },
+    {
+      "passed": true,
+      "name": "Boss scale tag and center 35"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 35"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 35"
+    },
+    {
+      "passed": true,
+      "name": "Exactly five enemies stage 10001"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10001 MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10001 MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10001 MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10001 MOTHMAN"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10001 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10001 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10001 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10001 HARPY"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10001 CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10001 CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10001 CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10001 CALADRIUS"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10001 DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10001 DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10001 DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10001 DIMETRODON"
+    },
+    {
+      "passed": true,
+      "name": "Correct source and tier 10001 QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Per-enemy stats 10001 QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Floor and center-back placement 10001 QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Animator and procedural idle 10001 QUETZALCOATLUS"
+    },
+    {
+      "passed": true,
+      "name": "Spread formation 10001"
+    },
+    {
+      "passed": true,
+      "name": "Wave composition 10001"
+    },
+    {
+      "passed": true,
+      "name": "Navigation enters Walk"
+    },
+    {
+      "passed": true,
+      "name": "Boss alive keeps barrier closed"
+    },
+    {
+      "passed": true,
+      "name": "Last boss death clears stage"
+    }
+  ]
+}

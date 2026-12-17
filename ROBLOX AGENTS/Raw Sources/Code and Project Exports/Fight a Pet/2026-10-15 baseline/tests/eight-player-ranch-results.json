@@ -1,0 +1,259 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Eight garden areas"
+    },
+    {
+      "passed": true,
+      "name": "Exactly eight spawn locations",
+      "detail": 8
+    },
+    {
+      "passed": true,
+      "name": "Four pet beds per garden",
+      "detail": 32
+    },
+    {
+      "passed": true,
+      "name": "Real player assigned a home"
+    },
+    {
+      "passed": true,
+      "name": "Assignment is idempotent"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 1"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 1"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 1"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 1 -900001"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 1 -900001"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 1 -900001"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 1 -900001"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 2"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 2"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 2"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 2 -900002"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 2 -900002"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 2 -900002"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 2 -900002"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 3"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 3"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 3"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 3 -900003"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 3 -900003"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 3 -900003"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 3 -900003"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 4"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 4"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 4"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 4 -900004"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 4 -900004"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 4 -900004"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 4 -900004"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 5"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 5"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 5"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 5 -900005"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 5 -900005"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 5 -900005"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 5 -900005"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 6"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 6"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 6"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 6 -900006"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 6 -900006"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 6 -900006"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 6 -900006"
+    },
+    {
+      "passed": true,
+      "name": "Unique plot allocation 7"
+    },
+    {
+      "passed": true,
+      "name": "Spawn belongs to owner 7"
+    },
+    {
+      "passed": true,
+      "name": "Garden renders four owned pets 7"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 7 -900007"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 7 -900007"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 7 -900007"
+    },
+    {
+      "passed": true,
+      "name": "Pet remains inside assigned garden 7 -900007"
+    },
+    {
+      "passed": true,
+      "name": "Ninth allocation rejected"
+    },
+    {
+      "passed": true,
+      "name": "Leaving clears garden and ownership"
+    },
+    {
+      "passed": true,
+      "name": "Freed plot reused"
+    },
+    {
+      "passed": true,
+      "name": "Courtyard vendor reachable on mount"
+    },
+    {
+      "passed": true,
+      "name": "Temple garden wing reachable on mount"
+    },
+    {
+      "passed": true,
+      "name": "Run starts from expanded hub"
+    },
+    {
+      "passed": true,
+      "name": "Extraction returns to assigned spawn",
+      "detail": {
+        "inRun": false,
+        "distance": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Death respawns at assigned spawn"
+    }
+  ]
+}

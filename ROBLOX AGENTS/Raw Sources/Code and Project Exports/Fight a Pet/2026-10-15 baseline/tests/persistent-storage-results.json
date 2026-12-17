@@ -1,0 +1,48 @@
+{
+  "cleaned": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Load actual persistent test profile"
+    },
+    {
+      "passed": true,
+      "name": "Competing session lease rejected"
+    },
+    {
+      "passed": true,
+      "name": "Extraction commit saved to DataStore"
+    },
+    {
+      "passed": true,
+      "name": "Repeated extraction commit is idempotent"
+    },
+    {
+      "passed": true,
+      "name": "Save and release lease",
+      "detail": "table: 0xb328b672c8de7a75"
+    },
+    {
+      "passed": true,
+      "name": "Reload released profile"
+    },
+    {
+      "passed": true,
+      "name": "Egg recovered after reload"
+    },
+    {
+      "passed": true,
+      "name": "Shards and garden power recovered"
+    },
+    {
+      "passed": true,
+      "name": "Transaction history recovered"
+    },
+    {
+      "passed": true,
+      "name": "Release recovered profile",
+      "detail": "table: 0x078bd62ae26b5cd6"
+    }
+  ],
+  "passed": true
+}

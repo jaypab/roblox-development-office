@@ -1,0 +1,421 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Streaming enabled"
+    },
+    {
+      "passed": true,
+      "name": "Temple layout version"
+    },
+    {
+      "passed": true,
+      "name": "Eight gardens retained"
+    },
+    {
+      "passed": true,
+      "name": "Eight spawns retained"
+    },
+    {
+      "passed": true,
+      "name": "All functional zones present"
+    },
+    {
+      "passed": true,
+      "name": "FightAPetAtmosphere installed"
+    },
+    {
+      "passed": true,
+      "name": "FightAPetBloom installed"
+    },
+    {
+      "passed": true,
+      "name": "FightAPetDepth installed"
+    },
+    {
+      "passed": true,
+      "name": "FightAPetColor installed"
+    },
+    {
+      "passed": true,
+      "name": "Only two base templates"
+    },
+    {
+      "passed": true,
+      "name": "Rectangular base floor"
+    },
+    {
+      "passed": true,
+      "name": "Circular base floor"
+    },
+    {
+      "passed": true,
+      "name": "Hallways have solid doorway shoulders"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 1"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 1"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 2"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 2"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 3"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 3"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 4"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 4"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 5"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 5"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 6"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 6"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 7"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 7"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 8"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 8"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 9"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 9"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 10"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 10"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 11"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 11"
+    },
+    {
+      "passed": true,
+      "name": "Biome selector 12"
+    },
+    {
+      "passed": true,
+      "name": "Every fifth room is circular 12"
+    },
+    {
+      "passed": true,
+      "name": "Named boss themes"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 1"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 1"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 1"
+    },
+    {
+      "passed": true,
+      "name": "Forest trees and grass"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 2"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 2"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 2"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 3"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 3"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 3"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 4"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 4"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 4"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 5"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 5"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 5"
+    },
+    {
+      "passed": true,
+      "name": "Ruin vines and circular arena"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 6"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 6"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 6"
+    },
+    {
+      "passed": true,
+      "name": "Desert material cacti and haze"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 7"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 7"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 7"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 8"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 8"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 8"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 9"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 9"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 9"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 10"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 10"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 10"
+    },
+    {
+      "passed": true,
+      "name": "Oasis water and palms"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 11"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 11"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 11"
+    },
+    {
+      "passed": true,
+      "name": "Three-room memory window 12"
+    },
+    {
+      "passed": true,
+      "name": "Room aligns on Z 12"
+    },
+    {
+      "passed": true,
+      "name": "Doorways physically connect 12"
+    },
+    {
+      "passed": true,
+      "name": "High-stage generation remains bounded"
+    },
+    {
+      "passed": true,
+      "name": "Barrier initially blocks"
+    },
+    {
+      "passed": true,
+      "name": "Shatter opens barrier immediately"
+    },
+    {
+      "passed": true,
+      "name": "Barrier particle and sound effects created once"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 1"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 2"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 3"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 4"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 5"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 6"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 7"
+    },
+    {
+      "passed": true,
+      "name": "Separate reusable lane 8"
+    },
+    {
+      "passed": true,
+      "name": "Ninth active run denied"
+    },
+    {
+      "passed": true,
+      "name": "Freed lanes released"
+    },
+    {
+      "passed": true,
+      "name": "Natural mob defeat opens stage one gate"
+    },
+    {
+      "passed": true,
+      "name": "Cannot advance far from exit"
+    },
+    {
+      "passed": true,
+      "name": "Physical Z crossing advances stage"
+    },
+    {
+      "passed": true,
+      "name": "Transition does not teleport to room center"
+    },
+    {
+      "passed": true,
+      "name": "Live biome room 5"
+    },
+    {
+      "passed": true,
+      "name": "Boss movement uses circular bounds"
+    },
+    {
+      "passed": true,
+      "name": "Live biome room 6"
+    },
+    {
+      "passed": true,
+      "name": "Live biome room 10"
+    },
+    {
+      "passed": true,
+      "name": "Mount cannot cross beside doorway"
+    },
+    {
+      "passed": true,
+      "name": "Mount can cross through doorway"
+    },
+    {
+      "passed": true,
+      "name": "Circular entrance keeps forward position"
+    },
+    {
+      "passed": true,
+      "name": "Circular boundary excludes square corners"
+    }
+  ]
+}

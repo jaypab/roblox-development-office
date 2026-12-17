@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "status": "blocked before gameplay assertions",
+  "attempts": 2,
+  "requestedClients": 2,
+  "connectedClients": 0,
+  "addPlayersRequestSucceeded": true,
+  "gameplayAssertionsExecuted": 0,
+  "reason": "StudioTestService launched the test but no simulated clients joined before the deadline.",
+  "cleanup": "Temporary Edit-mode test script removed."
+}

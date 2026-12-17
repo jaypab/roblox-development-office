@@ -1,0 +1,1 @@
+{"content":[{"type":"text","text":"{\"cases\":[{\"Mutation\":\"Normal\",\"Species\":\"Cuttlefish\",\"Passed\":true,\"RiderError\":2.384185791015625e-7},{\"Mutation\":\"Gold\",\"Species\":\"Cuttlefish\",\"Passed\":true,\"RiderError\":0},{\"Mutation\":\"Diamond\",\"Species\":\"Cuttlefish\",\"Passed\":true,\"RiderError\":0}],\"passed\":true}"}],"isError":false}

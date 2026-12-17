@@ -1,0 +1,222 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Cat",
+      "passed": true,
+      "changeDegrees": 1.177693233205333
+    },
+    {
+      "missingBones": [],
+      "bone": "joint11",
+      "phase": "Walk",
+      "species": "Cat",
+      "passed": true,
+      "changeDegrees": 38.49584091697314
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Cat",
+      "passed": true,
+      "changeDegrees": 1.1102984760043477
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Bunny",
+      "passed": true,
+      "changeDegrees": 1.2354307432501548
+    },
+    {
+      "missingBones": [],
+      "bone": "joint11",
+      "phase": "Walk",
+      "species": "Bunny",
+      "passed": true,
+      "changeDegrees": 39.418708756868575
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Bunny",
+      "passed": true,
+      "changeDegrees": 1.2026842550481749
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Wolf",
+      "passed": true,
+      "changeDegrees": 1.064592024017386
+    },
+    {
+      "missingBones": [],
+      "bone": "joint11",
+      "phase": "Walk",
+      "species": "Wolf",
+      "passed": true,
+      "changeDegrees": 50.20350573933243
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Wolf",
+      "passed": true,
+      "changeDegrees": 1.0910981739172072
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Lion",
+      "passed": true,
+      "changeDegrees": 1.1473949409339794
+    },
+    {
+      "missingBones": [],
+      "bone": "joint11",
+      "phase": "Walk",
+      "species": "Lion",
+      "passed": true,
+      "changeDegrees": 26.859481562001484
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Lion",
+      "passed": true,
+      "changeDegrees": 1.0275536156956995
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Bear",
+      "passed": true,
+      "changeDegrees": 1.164324632008914
+    },
+    {
+      "missingBones": [],
+      "bone": "joint11",
+      "phase": "Walk",
+      "species": "Bear",
+      "passed": true,
+      "changeDegrees": 15.84708047827801
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Bear",
+      "passed": true,
+      "changeDegrees": 1.2182040456680305
+    },
+    {
+      "missingBones": [],
+      "bone": "joint14",
+      "phase": "Idle",
+      "species": "GRIFFIN",
+      "passed": true,
+      "changeDegrees": 0.9799868976552611
+    },
+    {
+      "missingBones": [],
+      "bone": "joint7",
+      "phase": "Walk",
+      "species": "GRIFFIN",
+      "passed": true,
+      "changeDegrees": 26.880909572975106
+    },
+    {
+      "missingBones": [],
+      "bone": "joint14",
+      "phase": "ReturnedIdle",
+      "species": "GRIFFIN",
+      "passed": true,
+      "changeDegrees": 1.061278315052872
+    },
+    {
+      "missingBones": [],
+      "bone": "Neck",
+      "phase": "Idle",
+      "species": "T-Rex",
+      "passed": true,
+      "changeDegrees": 1.0773818734033522
+    },
+    {
+      "missingBones": [],
+      "bone": "L_Leg",
+      "phase": "Walk",
+      "species": "T-Rex",
+      "passed": true,
+      "changeDegrees": 49.2570839920842
+    },
+    {
+      "missingBones": [],
+      "bone": "Neck",
+      "phase": "ReturnedIdle",
+      "species": "T-Rex",
+      "passed": true,
+      "changeDegrees": 1.0260289894069057
+    },
+    {
+      "missingBones": [],
+      "bone": "joint14",
+      "phase": "Idle",
+      "species": "CLASSICDRAGON",
+      "passed": true,
+      "changeDegrees": 1.043427402213632
+    },
+    {
+      "missingBones": [],
+      "bone": "joint7",
+      "phase": "Walk",
+      "species": "CLASSICDRAGON",
+      "passed": true,
+      "changeDegrees": 33.50073233164605
+    },
+    {
+      "missingBones": [],
+      "bone": "joint14",
+      "phase": "ReturnedIdle",
+      "species": "CLASSICDRAGON",
+      "passed": true,
+      "changeDegrees": 1.0950367384690716
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Idle",
+      "species": "Chupacabra",
+      "passed": true,
+      "changeDegrees": 0.8877931109601349
+    },
+    {
+      "externalWalkLength": 0.800000011920929,
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "Walk",
+      "species": "Chupacabra",
+      "passed": true,
+      "changeDegrees": 20.20018030992787
+    },
+    {
+      "missingBones": [],
+      "bone": "joint9",
+      "phase": "ReturnedIdle",
+      "species": "Chupacabra",
+      "passed": true,
+      "changeDegrees": 0.9695481274476603
+    }
+  ]
+}

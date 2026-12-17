@@ -1,0 +1,246 @@
+{
+  "assets": {
+    "PetModels": 9,
+    "VFX": 0,
+    "EggModels": 1
+  },
+  "stages": [
+    {
+      "exists": true,
+      "name": "Stage1",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage2",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage3",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage4",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage5",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage6",
+      "gate": true
+    },
+    {
+      "exists": true,
+      "name": "Stage7",
+      "gate": true
+    }
+  ],
+  "scripts": [
+    {
+      "hash": 62256490,
+      "path": "ReplicatedStorage.Config.StageConfig",
+      "bytes": 871
+    },
+    {
+      "hash": 3006180343,
+      "path": "ReplicatedStorage.Config.RarityConfig",
+      "bytes": 877
+    },
+    {
+      "hash": 3065418554,
+      "path": "ReplicatedStorage.Config.PetStatsConfig",
+      "bytes": 337
+    },
+    {
+      "hash": 3654047534,
+      "path": "ReplicatedStorage.Config.UIConfig",
+      "bytes": 415
+    },
+    {
+      "hash": 3604386997,
+      "path": "ReplicatedStorage.Config.PetAnimationConfig",
+      "bytes": 1625
+    },
+    {
+      "hash": 2587611776,
+      "path": "ServerScriptService.WorldBuilder",
+      "bytes": 5519
+    },
+    {
+      "hash": 4074443666,
+      "path": "ServerScriptService.ServerMain",
+      "bytes": 8177
+    },
+    {
+      "hash": 4289428171,
+      "path": "ServerScriptService.CombatServer.CombatValidator",
+      "bytes": 559
+    },
+    {
+      "hash": 1678297352,
+      "path": "ServerScriptService.CombatServer.MountManager",
+      "bytes": 5898
+    },
+    {
+      "hash": 3891200294,
+      "path": "ServerScriptService.CombatServer.RunSessionManager",
+      "bytes": 2113
+    },
+    {
+      "hash": 3662260536,
+      "path": "ServerScriptService.CombatServer.DungeonEngine",
+      "bytes": 9115
+    },
+    {
+      "hash": 2904432721,
+      "path": "ServerScriptService.HubServer.InventoryManager",
+      "bytes": 3105
+    },
+    {
+      "hash": 1918494981,
+      "path": "ServerScriptService.HubServer.HatchService",
+      "bytes": 1270
+    },
+    {
+      "hash": 3850469782,
+      "path": "StarterPlayer.StarterPlayerScripts.ClientMain",
+      "bytes": 2095
+    },
+    {
+      "hash": 2717084304,
+      "path": "StarterPlayer.StarterPlayerScripts.CombatClient.DungeonHUDController",
+      "bytes": 7944
+    },
+    {
+      "hash": 152627776,
+      "path": "StarterPlayer.StarterPlayerScripts.CombatClient.PetMountClient",
+      "bytes": 6290
+    },
+    {
+      "hash": 1663390212,
+      "path": "StarterPlayer.StarterPlayerScripts.CombatClient.RadialFXRenderer",
+      "bytes": 1303
+    },
+    {
+      "hash": 756517413,
+      "path": "StarterPlayer.StarterPlayerScripts.CombatClient.PetAnimator",
+      "bytes": 3446
+    },
+    {
+      "hash": 1110159847,
+      "path": "StarterPlayer.StarterPlayerScripts.HubClient.InventoryUIController",
+      "bytes": 3930
+    },
+    {
+      "hash": 3205157009,
+      "path": "StarterPlayer.StarterPlayerScripts.HubClient.HatchingAnimations",
+      "bytes": 1411
+    }
+  ],
+  "GameId": 10770940074,
+  "remotes": {
+    "CollectEgg": "RemoteEvent",
+    "Dismount": "RemoteEvent",
+    "SetGarden": "RemoteEvent",
+    "OpenInventory": "RemoteEvent",
+    "EnterDungeon": "RemoteEvent",
+    "PetDamaged": "RemoteEvent",
+    "HatchEgg": "RemoteEvent",
+    "RequestExtract": "RemoteEvent",
+    "MountInput": "RemoteEvent",
+    "CombatPulse": "RemoteEvent",
+    "EquipPet": "RemoteEvent",
+    "NextStage": "RemoteEvent",
+    "HatchResult": "RemoteEvent",
+    "RunEnded": "RemoteEvent",
+    "StateChanged": "RemoteEvent",
+    "Notice": "RemoteEvent",
+    "RequestState": "RemoteEvent"
+  },
+  "PlaceId": 138632412329123,
+  "world": {
+    "RanchGround": [
+      30,
+      0
+    ],
+    "GardenPlot2": [
+      64,
+      36
+    ],
+    "ShopGround": [
+      -80,
+      0
+    ],
+    "ShopPost": [
+      -61,
+      22
+    ],
+    "IncubatorGlass": [
+      -5,
+      -34
+    ],
+    "PreviewDungeon": "Folder",
+    "RanchFence": [
+      30,
+      80
+    ],
+    "GardenPlot4": [
+      64,
+      58
+    ],
+    "TreeCrown": [
+      34,
+      69
+    ],
+    "ShopCounter": [
+      -80,
+      22
+    ],
+    "DisplayEgg": [
+      -5,
+      -34
+    ],
+    "Garden": [
+      52,
+      48
+    ],
+    "DungeonGate": [
+      104,
+      0
+    ],
+    "ShopRoof": [
+      -80,
+      22
+    ],
+    "GardenPlot3": [
+      40,
+      58
+    ],
+    "GardenPlot1": [
+      40,
+      36
+    ],
+    "Sign": [
+      98,
+      0
+    ],
+    "RanchPath": [
+      30,
+      0
+    ],
+    "Egg Incubator": [
+      -5,
+      -34
+    ],
+    "TreeTrunk": [
+      -35,
+      -67
+    ]
+  }
+}

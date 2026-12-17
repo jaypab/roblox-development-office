@@ -1,0 +1,3530 @@
+{
+  "passed": true,
+  "date": "2026-10-18",
+  "species": 164,
+  "variants": 492,
+  "keepers": 131,
+  "candidates": 33,
+  "meshBlockers": 0,
+  "r6Cases": 168,
+  "checks": [
+    {
+      "name": "vault exact evidence Australian Cattle Dog 001-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Australian Cattle Dog 001-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Australian Cattle Dog",
+      "passed": true
+    },
+    {
+      "name": "species report Australian Cattle Dog",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Boston Terrier 002-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Boston Terrier 002-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Boston Terrier",
+      "passed": true
+    },
+    {
+      "name": "species report Boston Terrier",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bunny 003-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bunny 003-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Bunny",
+      "passed": true
+    },
+    {
+      "name": "species report Bunny",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Capybara 004-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Capybara 004-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Capybara 004-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Capybara",
+      "passed": true
+    },
+    {
+      "name": "species report Capybara",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cat 005-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cat 005-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cat",
+      "passed": true
+    },
+    {
+      "name": "species report Cat",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chicken 006-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chicken 006-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chicken 006-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chicken 006-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Chicken",
+      "passed": true
+    },
+    {
+      "name": "species report Chicken",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cow 007-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cow 007-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cow",
+      "passed": true
+    },
+    {
+      "name": "species report Cow",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence English Bulldog 008-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence English Bulldog 008-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary English Bulldog",
+      "passed": true
+    },
+    {
+      "name": "species report English Bulldog",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Frog 009-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Frog 009-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Frog 009-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Frog",
+      "passed": true
+    },
+    {
+      "name": "species report Frog",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goat 010-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goat 010-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Goat",
+      "passed": true
+    },
+    {
+      "name": "species report Goat",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GoldenRetriver 011-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GoldenRetriver 011-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GoldenRetriver",
+      "passed": true
+    },
+    {
+      "name": "species report GoldenRetriver",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goldfish 012-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goldfish 012-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goldfish 012-before-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Goldfish 012-seat-attempt-muted.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Goldfish",
+      "passed": true
+    },
+    {
+      "name": "species report Goldfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GuiennaPig 013-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GuiennaPig 013-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GuiennaPig 013-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GuiennaPig 013-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GuiennaPig 013-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GuiennaPig",
+      "passed": true
+    },
+    {
+      "name": "species report GuiennaPig",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hamster 014-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hamster 014-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hamster 014-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hamster 014-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hamster 014-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Hamster",
+      "passed": true
+    },
+    {
+      "name": "species report Hamster",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Muscovy Duck 015-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Muscovy Duck 015-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Muscovy Duck 015-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Muscovy Duck 015-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Muscovy Duck 015-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Muscovy Duck",
+      "passed": true
+    },
+    {
+      "name": "species report Muscovy Duck",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pigeon 016-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pigeon 016-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pigeon 016-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pigeon 016-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pigeon 016-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Pigeon",
+      "passed": true
+    },
+    {
+      "name": "species report Pigeon",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pony 017-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pony 017-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Pony 017-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Pony",
+      "passed": true
+    },
+    {
+      "name": "species report Pony",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Quokka 018-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Quokka 018-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Quokka 018-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Quokka",
+      "passed": true
+    },
+    {
+      "name": "species report Quokka",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Snail 019-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Snail 019-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Snail",
+      "passed": true
+    },
+    {
+      "name": "species report Snail",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Aardvark 020-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Aardvark 020-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Aardvark",
+      "passed": true
+    },
+    {
+      "name": "species report Aardvark",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Akita 021-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Akita 021-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Akita",
+      "passed": true
+    },
+    {
+      "name": "species report Akita",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Anglerfish 022-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Anglerfish 022-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Anglerfish",
+      "passed": true
+    },
+    {
+      "name": "species report Anglerfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Anteater 023-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Anteater 023-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Anteater",
+      "passed": true
+    },
+    {
+      "name": "species report Anteater",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Badger 024-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Badger 024-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Badger",
+      "passed": true
+    },
+    {
+      "name": "species report Badger",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bat 025-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bat 025-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bat 025-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bat 025-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Bat",
+      "passed": true
+    },
+    {
+      "name": "species report Bat",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence BichonFrise 026-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence BichonFrise 026-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary BichonFrise",
+      "passed": true
+    },
+    {
+      "name": "species report BichonFrise",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Binturong 027-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Binturong 027-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Binturong",
+      "passed": true
+    },
+    {
+      "name": "species report Binturong",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Blobfish 028-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Blobfish 028-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Blobfish",
+      "passed": true
+    },
+    {
+      "name": "species report Blobfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Boxfish 029-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Boxfish 029-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Boxfish",
+      "passed": true
+    },
+    {
+      "name": "species report Boxfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Butterflyfish 030-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Butterflyfish 030-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Butterflyfish 030-overhead-verified.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Butterflyfish 030-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Butterflyfish",
+      "passed": true
+    },
+    {
+      "name": "species report Butterflyfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Caracal 031-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Caracal 031-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Caracal",
+      "passed": true
+    },
+    {
+      "name": "species report Caracal",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cavalier King Charles Spaniel 032-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cavalier King Charles Spaniel 032-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cavalier King Charles Spaniel",
+      "passed": true
+    },
+    {
+      "name": "species report Cavalier King Charles Spaniel",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ChowChow 033-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ChowChow 033-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ChowChow 033-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ChowChow 033-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary ChowChow",
+      "passed": true
+    },
+    {
+      "name": "species report ChowChow",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CoralGoby 034-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CoralGoby 034-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary CoralGoby",
+      "passed": true
+    },
+    {
+      "name": "species report CoralGoby",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Crab 035-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Crab 035-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Crab",
+      "passed": true
+    },
+    {
+      "name": "species report Crab",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cuttlefish 036-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cuttlefish 036-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cuttlefish 036-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cuttlefish 036-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cuttlefish",
+      "passed": true
+    },
+    {
+      "name": "species report Cuttlefish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Dingo 037-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Dingo 037-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Dingo",
+      "passed": true
+    },
+    {
+      "name": "species report Dingo",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DumboOctopus 038-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DumboOctopus 038-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DumboOctopus 038-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DumboOctopus 038-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DumboOctopus 038-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary DumboOctopus",
+      "passed": true
+    },
+    {
+      "name": "species report DumboOctopus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Fossa 039-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Fossa 039-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Fossa 039-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Fossa",
+      "passed": true
+    },
+    {
+      "name": "species report Fossa",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GiantIsopod 040-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GiantIsopod 040-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GiantIsopod",
+      "passed": true
+    },
+    {
+      "name": "species report GiantIsopod",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Great Dane 041-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Great Dane 041-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Great Dane 041-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Great Dane",
+      "passed": true
+    },
+    {
+      "name": "species report Great Dane",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HoneyBadger 042-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HoneyBadger 042-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HoneyBadger 042-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary HoneyBadger",
+      "passed": true
+    },
+    {
+      "name": "species report HoneyBadger",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jackal 043-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jackal 043-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jackal 043-preload-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Jackal",
+      "passed": true
+    },
+    {
+      "name": "species report Jackal",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jackalope 044-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jackalope 044-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Jackalope",
+      "passed": true
+    },
+    {
+      "name": "species report Jackalope",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jellyfish 045-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jellyfish 045-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jellyfish 045-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Jellyfish 045-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Jellyfish",
+      "passed": true
+    },
+    {
+      "name": "species report Jellyfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Koala 046-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Koala 046-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Koala 046-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Koala 046-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Koala 046-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Koala",
+      "passed": true
+    },
+    {
+      "name": "species report Koala",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kookaburra 047-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kookaburra 047-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kookaburra 047-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kookaburra 047-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kookaburra 047-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Kookaburra",
+      "passed": true
+    },
+    {
+      "name": "species report Kookaburra",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LeafySeaDragon 048-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LeafySeaDragon 048-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LeafySeaDragon 048-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LeafySeaDragon 048-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary LeafySeaDragon",
+      "passed": true
+    },
+    {
+      "name": "species report LeafySeaDragon",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lionfish 049-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lionfish 049-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lionfish 049-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lionfish 049-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Lionfish",
+      "passed": true
+    },
+    {
+      "name": "species report Lionfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lizard 050-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lizard 050-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Lizard",
+      "passed": true
+    },
+    {
+      "name": "species report Lizard",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Llama 051-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Llama 051-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Llama",
+      "passed": true
+    },
+    {
+      "name": "species report Llama",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Maltese 052-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Maltese 052-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Maltese",
+      "passed": true
+    },
+    {
+      "name": "species report Maltese",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mandarinfish 053-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mandarinfish 053-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mandarinfish 053-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Mandarinfish",
+      "passed": true
+    },
+    {
+      "name": "species report Mandarinfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MantisShrimp 054-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MantisShrimp 054-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MantisShrimp 054-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MantisShrimp 054-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MantisShrimp 054-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MantisShrimp",
+      "passed": true
+    },
+    {
+      "name": "species report MantisShrimp",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Moorish idol 055-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Moorish idol 055-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Moorish idol 055-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Moorish idol",
+      "passed": true
+    },
+    {
+      "name": "species report Moorish idol",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Nautilus 056-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Nautilus 056-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Nautilus 056-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Nautilus 056-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Nautilus",
+      "passed": true
+    },
+    {
+      "name": "species report Nautilus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Owl 057-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Owl 057-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Owl 057-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Owl 057-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Owl",
+      "passed": true
+    },
+    {
+      "name": "species report Owl",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Papillon 058-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Papillon 058-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Papillon",
+      "passed": true
+    },
+    {
+      "name": "species report Papillon",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Parrot 059-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Parrot 059-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Parrot 059-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Parrot 059-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Parrot",
+      "passed": true
+    },
+    {
+      "name": "species report Parrot",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Regal 060-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Regal 060-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Regal 060-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Regal 060-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Regal",
+      "passed": true
+    },
+    {
+      "name": "species report Regal",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seahorse 061-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seahorse 061-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seahorse 061-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Seahorse",
+      "passed": true
+    },
+    {
+      "name": "species report Seahorse",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Surgeonfish 062-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Surgeonfish 062-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Surgeonfish",
+      "passed": true
+    },
+    {
+      "name": "species report Surgeonfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tanuki 063-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tanuki 063-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tanuki 063-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tanuki 063-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tanuki 063-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Tanuki",
+      "passed": true
+    },
+    {
+      "name": "species report Tanuki",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Turtle 064-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Turtle 064-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Turtle",
+      "passed": true
+    },
+    {
+      "name": "species report Turtle",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wrasse 065-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wrasse 065-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Wrasse",
+      "passed": true
+    },
+    {
+      "name": "species report Wrasse",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence archerfish 066-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence archerfish 066-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary archerfish",
+      "passed": true
+    },
+    {
+      "name": "species report archerfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence barracuda 067-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence barracuda 067-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary barracuda",
+      "passed": true
+    },
+    {
+      "name": "species report barracuda",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence cowfish 068-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence cowfish 068-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary cowfish",
+      "passed": true
+    },
+    {
+      "name": "species report cowfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence hawkfish 069-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence hawkfish 069-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary hawkfish",
+      "passed": true
+    },
+    {
+      "name": "species report hawkfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence pufferfish 070-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence pufferfish 070-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence pufferfish 070-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence pufferfish 070-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary pufferfish",
+      "passed": true
+    },
+    {
+      "name": "species report pufferfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence sailfish 071-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence sailfish 071-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence sailfish 071-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence sailfish 071-attempt1-overhead.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary sailfish",
+      "passed": true
+    },
+    {
+      "name": "species report sailfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence stingray 072-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence stingray 072-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary stingray",
+      "passed": true
+    },
+    {
+      "name": "species report stingray",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence trumpet 073-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence trumpet 073-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary trumpet",
+      "passed": true
+    },
+    {
+      "name": "species report trumpet",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence tuna 074-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence tuna 074-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary tuna",
+      "passed": true
+    },
+    {
+      "name": "species report tuna",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence wobbegong 075-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence wobbegong 075-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary wobbegong",
+      "passed": true
+    },
+    {
+      "name": "species report wobbegong",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Albatross 076-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Albatross 076-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Albatross",
+      "passed": true
+    },
+    {
+      "name": "species report Albatross",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bear 077-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bear 077-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Bear",
+      "passed": true
+    },
+    {
+      "name": "species report Bear",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bull 078-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bull 078-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Bull",
+      "passed": true
+    },
+    {
+      "name": "species report Bull",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cassowary 079-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cassowary 079-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cassowary 079-before-mesh-retry.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cassowary final-mesh-retry-2026-10-18.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cassowary",
+      "passed": true
+    },
+    {
+      "name": "species report Cassowary",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cobra 080-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cobra 080-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Cobra 080-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Cobra",
+      "passed": true
+    },
+    {
+      "name": "species report Cobra",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Crocodile 081-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Crocodile 081-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Crocodile",
+      "passed": true
+    },
+    {
+      "name": "species report Crocodile",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Elephant 082-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Elephant 082-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Elephant",
+      "passed": true
+    },
+    {
+      "name": "species report Elephant",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Emu 083-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Emu 083-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Emu 083-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Emu 083-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Emu 083-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Emu",
+      "passed": true
+    },
+    {
+      "name": "species report Emu",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence FangtoothFish 084-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence FangtoothFish 084-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary FangtoothFish",
+      "passed": true
+    },
+    {
+      "name": "species report FangtoothFish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Giraffee 085-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Giraffee 085-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Giraffee",
+      "passed": true
+    },
+    {
+      "name": "species report Giraffee",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GoblinShark 086-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GoblinShark 086-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GoblinShark",
+      "passed": true
+    },
+    {
+      "name": "species report GoblinShark",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gorilla 087-attempt3-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Gorilla",
+      "passed": true
+    },
+    {
+      "name": "species report Gorilla",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Horse 088-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Horse 088-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Horse 088-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Horse 088-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Horse",
+      "passed": true
+    },
+    {
+      "name": "species report Horse",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hyena 089-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hyena 089-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hyena 089-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Hyena 089-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Hyena",
+      "passed": true
+    },
+    {
+      "name": "species report Hyena",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kangaroo 090-attempt2-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Kangaroo",
+      "passed": true
+    },
+    {
+      "name": "species report Kangaroo",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lion 091-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lion 091-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lion 091-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lion 091-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Lion",
+      "passed": true
+    },
+    {
+      "name": "species report Lion",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Ostrich 092-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Ostrich 092-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Ostrich",
+      "passed": true
+    },
+    {
+      "name": "species report Ostrich",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Polar Bear 093-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Polar Bear 093-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Polar Bear",
+      "passed": true
+    },
+    {
+      "name": "species report Polar Bear",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seal 094-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seal 094-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seal 094-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seal 094-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Seal 094-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Seal",
+      "passed": true
+    },
+    {
+      "name": "species report Seal",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SecretaryBird 095-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SecretaryBird 095-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SecretaryBird 095-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SecretaryBird 095-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SecretaryBird 095-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary SecretaryBird",
+      "passed": true
+    },
+    {
+      "name": "species report SecretaryBird",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Serval 096-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Serval 096-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Serval 096-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Serval 096-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Serval",
+      "passed": true
+    },
+    {
+      "name": "species report Serval",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark 097-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark 097-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark 097-before-mesh-retry.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark 097-before-seat-fix.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark 097-mesh-resolved-seat-attempt.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shark final-mesh-retry-2026-10-18.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Shark",
+      "passed": true
+    },
+    {
+      "name": "species report Shark",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shoebill 098-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shoebill 098-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shoebill 098-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shoebill 098-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Shoebill 098-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Shoebill",
+      "passed": true
+    },
+    {
+      "name": "species report Shoebill",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Snake 099-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Snake 099-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Snake",
+      "passed": true
+    },
+    {
+      "name": "species report Snake",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Swordfish 100-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Swordfish 100-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Swordfish 100-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Swordfish 100-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Swordfish 100-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Swordfish",
+      "passed": true
+    },
+    {
+      "name": "species report Swordfish",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tiger 101-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Tiger 101-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Tiger",
+      "passed": true
+    },
+    {
+      "name": "species report Tiger",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence TripleCobra 102-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence TripleCobra 102-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence TripleCobra 102-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary TripleCobra",
+      "passed": true
+    },
+    {
+      "name": "species report TripleCobra",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Whale 103-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Whale 103-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Whale 103-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Whale 103-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Whale 103-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Whale",
+      "passed": true
+    },
+    {
+      "name": "species report Whale",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wolf 104-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wolf 104-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wolf 104-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wolf 104-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Wolf 104-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Wolf",
+      "passed": true
+    },
+    {
+      "name": "species report Wolf",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Yak 105-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Yak 105-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Yak 105-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Yak 105-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Yak 105-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Yak",
+      "passed": true
+    },
+    {
+      "name": "species report Yak",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Zebra 106-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Zebra 106-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Zebra 106-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Zebra 106-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Zebra",
+      "passed": true
+    },
+    {
+      "name": "species report Zebra",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bunyip 107-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Bunyip 107-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Bunyip",
+      "passed": true
+    },
+    {
+      "name": "species report Bunyip",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CERBERUS 108-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CERBERUS 108-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary CERBERUS",
+      "passed": true
+    },
+    {
+      "name": "species report CERBERUS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CHIREMA 109-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CHIREMA 109-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary CHIREMA",
+      "passed": true
+    },
+    {
+      "name": "species report CHIREMA",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence COCKATRICE 110-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence COCKATRICE 110-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence COCKATRICE 110-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence COCKATRICE 110-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence COCKATRICE 110-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary COCKATRICE",
+      "passed": true
+    },
+    {
+      "name": "species report COCKATRICE",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chupacabra 111-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chupacabra 111-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chupacabra 111-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chupacabra 111-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Chupacabra 111-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Chupacabra",
+      "passed": true
+    },
+    {
+      "name": "species report Chupacabra",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Fenrir 112-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Fenrir 112-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Fenrir",
+      "passed": true
+    },
+    {
+      "name": "species report Fenrir",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARUDA 113-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARUDA 113-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARUDA 113-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GARUDA",
+      "passed": true
+    },
+    {
+      "name": "species report GARUDA",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HARPY 114-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HARPY 114-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HARPY 114-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary HARPY",
+      "passed": true
+    },
+    {
+      "name": "species report HARPY",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kappa 115-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kappa 115-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kappa 115-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kappa 115-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kappa 115-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Kappa",
+      "passed": true
+    },
+    {
+      "name": "species report Kappa",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kitsune 116-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kitsune 116-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kitsune 116-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kitsune 116-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Kitsune 116-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Kitsune",
+      "passed": true
+    },
+    {
+      "name": "species report Kitsune",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-attempt2-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MANTICORE 117-attempt3-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MANTICORE",
+      "passed": true
+    },
+    {
+      "name": "species report MANTICORE",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MINOTAUR 118-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MINOTAUR 118-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MINOTAUR 118-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MINOTAUR 118-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MINOTAUR",
+      "passed": true
+    },
+    {
+      "name": "species report MINOTAUR",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ROC 119-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ROC 119-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ROC 119-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary ROC",
+      "passed": true
+    },
+    {
+      "name": "species report ROC",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Raiju 120-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Raiju 120-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Raiju 120-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Raiju 120-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Raiju",
+      "passed": true
+    },
+    {
+      "name": "species report Raiju",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SIMURGH 121-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SIMURGH 121-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SIMURGH 121-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary SIMURGH",
+      "passed": true
+    },
+    {
+      "name": "species report SIMURGH",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SPHINX 122-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SPHINX 122-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary SPHINX",
+      "passed": true
+    },
+    {
+      "name": "species report SPHINX",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STYMPHALIANBIRD 123-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STYMPHALIANBIRD 123-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STYMPHALIANBIRD 123-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary STYMPHALIANBIRD",
+      "passed": true
+    },
+    {
+      "name": "species report STYMPHALIANBIRD",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence THUNDERBIRD 124-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence THUNDERBIRD 124-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence THUNDERBIRD 124-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary THUNDERBIRD",
+      "passed": true
+    },
+    {
+      "name": "species report THUNDERBIRD",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Unicorn 125-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Unicorn 125-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Unicorn 125-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Unicorn 125-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Unicorn",
+      "passed": true
+    },
+    {
+      "name": "species report Unicorn",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WINGED_IMP 126-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WINGED_IMP 126-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WINGED_IMP 126-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary WINGED_IMP",
+      "passed": true
+    },
+    {
+      "name": "species report WINGED_IMP",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARCHAEOPTERYX 127-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARCHAEOPTERYX 127-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARCHAEOPTERYX 127-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary ARCHAEOPTERYX",
+      "passed": true
+    },
+    {
+      "name": "species report ARCHAEOPTERYX",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARGENTAVIS 128-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARGENTAVIS 128-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence ARGENTAVIS 128-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary ARGENTAVIS",
+      "passed": true
+    },
+    {
+      "name": "species report ARGENTAVIS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence AZHDARCHID 129-attempt2-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary AZHDARCHID",
+      "passed": true
+    },
+    {
+      "name": "species report AZHDARCHID",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Ankylosaurus 130-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Ankylosaurus 130-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Ankylosaurus",
+      "passed": true
+    },
+    {
+      "name": "species report Ankylosaurus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Brachiosaurus 131-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Brachiosaurus 131-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Brachiosaurus",
+      "passed": true
+    },
+    {
+      "name": "species report Brachiosaurus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DIMETRODON 132-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DIMETRODON 132-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence DIMETRODON 132-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary DIMETRODON",
+      "passed": true
+    },
+    {
+      "name": "species report DIMETRODON",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gallimimus 133-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Gallimimus 133-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Gallimimus",
+      "passed": true
+    },
+    {
+      "name": "species report Gallimimus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MEGALODON 134-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MEGALODON 134-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MEGALODON 134-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MEGALODON 134-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MEGALODON",
+      "passed": true
+    },
+    {
+      "name": "species report MEGALODON",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MICRORAPTOR 135-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MICRORAPTOR 135-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MICRORAPTOR 135-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MICRORAPTOR",
+      "passed": true
+    },
+    {
+      "name": "species report MICRORAPTOR",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mamoth 136-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Mamoth",
+      "passed": true
+    },
+    {
+      "name": "species report Mamoth",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mosasaurus 137-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Mosasaurus 137-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Mosasaurus",
+      "passed": true
+    },
+    {
+      "name": "species report Mosasaurus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PLESIOSAUR 138-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PLESIOSAUR 138-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PLESIOSAUR 138-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PLESIOSAUR 138-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PLESIOSAUR 138-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PLESIOSAUR",
+      "passed": true
+    },
+    {
+      "name": "species report PLESIOSAUR",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_DRAGONFLY 139-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_DRAGONFLY 139-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_DRAGONFLY 139-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_DRAGONFLY 139-attempt1-retake.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_DRAGONFLY 139-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PREHISTORIC_DRAGONFLY",
+      "passed": true
+    },
+    {
+      "name": "species report PREHISTORIC_DRAGONFLY",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_MOTH 140-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_MOTH 140-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_MOTH 140-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_MOTH 140-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PREHISTORIC_MOTH 140-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PREHISTORIC_MOTH",
+      "passed": true
+    },
+    {
+      "name": "species report PREHISTORIC_MOTH",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERANODON 141-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERANODON 141-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERANODON 141-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERANODON 141-attempt1-retake.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERANODON 141-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PTERANODON",
+      "passed": true
+    },
+    {
+      "name": "species report PTERANODON",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERODACTYL 142-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERODACTYL 142-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERODACTYL 142-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PTERODACTYL 142-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PTERODACTYL",
+      "passed": true
+    },
+    {
+      "name": "species report PTERODACTYL",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QUETZALCOATLUS 143-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QUETZALCOATLUS 143-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QUETZALCOATLUS 143-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QUETZALCOATLUS 143-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary QUETZALCOATLUS",
+      "passed": true
+    },
+    {
+      "name": "species report QUETZALCOATLUS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SABER_TOOTHED_TIGER 144-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence SABER_TOOTHED_TIGER 144-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary SABER_TOOTHED_TIGER",
+      "passed": true
+    },
+    {
+      "name": "species report SABER_TOOTHED_TIGER",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STEGOSAURUS 145-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STEGOSAURUS 145-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence STEGOSAURUS 145-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary STEGOSAURUS",
+      "passed": true
+    },
+    {
+      "name": "species report STEGOSAURUS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Spinosaurus 146-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Spinosaurus 146-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Spinosaurus 146-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Spinosaurus 146-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Spinosaurus",
+      "passed": true
+    },
+    {
+      "name": "species report Spinosaurus",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-attempt4.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence T-Rex 147-attempt4-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary T-Rex",
+      "passed": true
+    },
+    {
+      "name": "species report T-Rex",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Triceratops 148-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Triceratops 148-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Triceratops 148-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Triceratops 148-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Triceratops 148-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Triceratops",
+      "passed": true
+    },
+    {
+      "name": "species report Triceratops",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Velicoraptor 149-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Velicoraptor 149-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Velicoraptor",
+      "passed": true
+    },
+    {
+      "name": "species report Velicoraptor",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence YI_QI 150-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence YI_QI 150-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence YI_QI 150-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence YI_QI 150-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence YI_QI 150-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary YI_QI",
+      "passed": true
+    },
+    {
+      "name": "species report YI_QI",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Amphiptere 151-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Amphiptere 151-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Amphiptere",
+      "passed": true
+    },
+    {
+      "name": "species report Amphiptere",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GRIFFIN 152-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GRIFFIN 152-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GRIFFIN",
+      "passed": true
+    },
+    {
+      "name": "species report GRIFFIN",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HYDRA 153-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HYDRA 153-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence HYDRA 153-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary HYDRA",
+      "passed": true
+    },
+    {
+      "name": "species report HYDRA",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence KRAKEN 154-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence KRAKEN 154-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence KRAKEN 154-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence KRAKEN 154-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary KRAKEN",
+      "passed": true
+    },
+    {
+      "name": "species report KRAKEN",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lindworm 155-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lindworm 155-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lindworm 155-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Lindworm 155-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Lindworm",
+      "passed": true
+    },
+    {
+      "name": "species report Lindworm",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LEVIATHAN 156-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LEVIATHAN 156-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence LEVIATHAN 156-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary LEVIATHAN",
+      "passed": true
+    },
+    {
+      "name": "species report LEVIATHAN",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CALADRIUS 157-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CALADRIUS 157-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CALADRIUS 157-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary CALADRIUS",
+      "passed": true
+    },
+    {
+      "name": "species report CALADRIUS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-attempt2-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence PEGASUS 158-attempt3-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary PEGASUS",
+      "passed": true
+    },
+    {
+      "name": "species report PEGASUS",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QILIN 159-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence QILIN 159-result.json",
+      "passed": true
+    },
+    {
+      "name": "rendered primary QILIN",
+      "passed": true
+    },
+    {
+      "name": "species report QILIN",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Dullahan 160-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Dullahan 160-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence Dullahan 160-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary Dullahan",
+      "passed": true
+    },
+    {
+      "name": "species report Dullahan",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARGOYLE_BAT 161-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARGOYLE_BAT 161-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence GARGOYLE_BAT 161-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary GARGOYLE_BAT",
+      "passed": true
+    },
+    {
+      "name": "species report GARGOYLE_BAT",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MOTHMAN 162-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MOTHMAN 162-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence MOTHMAN 162-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary MOTHMAN",
+      "passed": true
+    },
+    {
+      "name": "species report MOTHMAN",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence CLASSICDRAGON 163-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary CLASSICDRAGON",
+      "passed": true
+    },
+    {
+      "name": "species report CLASSICDRAGON",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-result.json",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-before-walk.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-attempt1.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-attempt1-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-attempt2.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-attempt3.jpg",
+      "passed": true
+    },
+    {
+      "name": "vault exact evidence WYVERN 164-attempt3-reverse.jpg",
+      "passed": true
+    },
+    {
+      "name": "rendered primary WYVERN",
+      "passed": true
+    },
+    {
+      "name": "species report WYVERN",
+      "passed": true
+    },
+    {
+      "name": "summary saved",
+      "passed": true
+    },
+    {
+      "name": "HYDRA user decision",
+      "passed": true
+    }
+  ],
+  "summary": "C:\\roblox stuff\\AI BRAIN\\ROBLOX\\ROBLOX AGENTS\\01 - Game Projects\\Fight a Pet\\Riding Suitability Summary 2026-10-18.md",
+  "scope": "Controlled rarity-ordered riding suitability review; art caveats documented. No pet deletions."
+}

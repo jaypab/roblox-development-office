@@ -1,0 +1,16 @@
+# Skill shop preview using imported Crates art — 5 November 2026
+
+The user accepted the skill-card layout but rejected the foreign dark modal design. They supplied a current Style Crates screenshot, highlighted banner/border differences from Backpack, and identified the imported Crates GUI as the desired source. This supersedes the generic appearance of SkillShopConcept-v1. The existing approval gate remains: preview first, no live menu/shop/pricing configuration yet.
+
+Read-only inspection found the library copy at ReplicatedStorage.BladeStrikersAssets.GUI.CrateShop.Main.Background. Its title uses position (-0.02485,-0.09380), size (0.54180,0.24664), and Fit; the copied Backpack frontend instead uses a different header rectangle. Shared texture IDs alone do not establish the same appearance. This preview preserves the imported art's aspect ratios: glass panel 1024×489, title 746×154, square diamond close 141×141, card 411×600 and gold Buy button 364×86.
+
+Five exact textures were retrieved from their inspected existing image IDs and saved non-destructively under assets/ui/SkillShopConcept-v2/MenuArt. Source IDs and hashes are in manifest.json. Banner 122400951708524, panel 135006543697918, close 90772670885009, card 135547426622548, Buy 105125520796347. Public delivery refused two coin candidates and the MainHUD tab texture (401/403); no authentication bypass or asset-ID substitution was attempted. The preview uses COINS text and the imported gold Buy art for its tab controls. The successful five original files are unchanged.
+
+tools/build_skill_shop_crates_concept.py adapts the existing roblox-ui renderer with native Fit/ImageColor3 behavior for these owned textures. No skill/tool source was modified. The same rectangle/asset/tint fields are emitted to the model/Luau artifacts. The seven previously generated circular skill PNGs are reused unchanged; their future Roblox IDs remain pending. Main title is SKILL SHOP, with the original cyan arrow/halftone/glow shape, red diamond close, translucent angular glass backing, rectangular halftone/sunburst card borders, colored titles and native gold/green-tinted action art.
+
+Two review images show the content at two scroll positions while retaining the imported panel/card proportions: assets/ui/SkillShopConcept-v2/build/BladeStrikersSkillShopCratesPage1.png (skills 1–4) and Page2.png (skills 5–7). They represent one proposed scrollable menu, not two implemented pages or a working scroll controller. JSON, model and Luau transports are local preview artifacts only. Font rendering is a local approximation of the source GothamSSm bold face. Layout checks at 1280×720 and 1920×1080 passed with zero failures/warnings; informational fixed-reference offsets remain. Both images were visually reviewed. No mobile or native Studio render is claimed.
+
+No live player menus, Backpack, profiles, prices, ownership rules, skill mechanics or image bindings were modified. Studio Play/Stop, purchases, uploads and publishing were not invoked. The user's report that some existing menus do not match the imported assets remains an implementation/audit follow-up; this pass corrects only the preview. Admin UIverse permissions/kit were not restyled. Prices stay provisional and revised menu approval remains pending.
+
+
+[[01 - Game Projects/ANIME SOCCER/SYSTEMS INDEX]]

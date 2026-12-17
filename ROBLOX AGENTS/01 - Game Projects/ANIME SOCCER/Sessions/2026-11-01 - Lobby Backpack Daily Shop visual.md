@@ -1,0 +1,9 @@
+# Lobby Backpack, Daily Login and Robux Shop visual — 1 November 2026
+
+User revised the visual concept: combine sword/style management into Backpack with separate tabs; add Daily Login and a shop for Robux items. This continues the image-first design stage. No live UI/game/purchase/profile code was changed.
+
+Built-in image_gen edited LobbyConcept/BladeStrikers_Waiting_Lobby_v1.png, preserving the MainHUD-inspired visual language. Final preview assets/ui/LobbyConcept/BladeStrikers_Waiting_Lobby_v2_Backpack.png shows Backpack open on Swords, adjacent Styles tab, equipped Wooden Sword, locked Iron/Katana examples, read-only loadout, waiting rules and coin wallet. Left menu is Backpack, Daily Login, Shop (Robux) and Settings. Separate Swords/Styles/Crates menu buttons and duplicate settings access were removed. Styles-tab contents are not displayed in this Swords view. Original v1 preserved.
+
+Daily Login and Robux Shop are menu-entry concepts only. Rewards, schedules, eligibility, product catalogue, prices, purchase types and receipt handling remain unspecified and unimplemented. No claim of working purchases, Robux ownership, login claims or persistence. The request adds these features to the design direction; it is not a purchase/publication authorization. No gameplay advantages are assigned to sword/style rarity. Illustrative coin/player counts remain mock values.
+
+Prompt summary: edit v1 lobby with four updated MainHUD-style navigation tiles; central gold/navy Backpack with Swords/Styles tabs, only current fitted sword examples, compact read-only loadout and waiting status. No invented prices, daily reward amounts, ability/health UI or arena HUD. Native image tool used. Final image visually inspected; runtime, responsive-layout and interactions are not verified. Await design feedback before implementation.

@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "All cards fit Rarity_Common at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Uncommon at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Rare at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Epic at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Legendary at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Mythic at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Ancient at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Divine at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Void at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Celestial at HUD scale 0.7",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Common at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Uncommon at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Rare at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Epic at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Legendary at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Mythic at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Ancient at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Divine at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Void at HUD scale 1",
+      "passed": true
+    },
+    {
+      "name": "All cards fit Rarity_Celestial at HUD scale 1",
+      "passed": true
+    }
+  ]
+}
